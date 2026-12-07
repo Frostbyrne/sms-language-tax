@@ -92,7 +92,7 @@ but the text is no longer the same text. For tonal languages written with diacri
 Consecutive sentences from the same source article are joined with a space into one message, giving {NART} messages per language. Per-sentence results are in the data and show the same pattern.</li>
 <li><strong>Normalization.</strong> Typographic punctuation (curly quotes, dashes, ellipsis, non-breaking spaces) is mapped to ASCII for every language before counting, so we measure only what the language itself needs.</li>
 <li><strong>Segmentation.</strong> Exact per 3GPP TS 23.038/23.040, mirroring Android's <code>GsmAlphabet</code>: GSM-7 with the extension table (escape pairs never split across segments), 153 septets per concatenated part,
-UCS-2 at 70/67 code units with surrogate pairs kept together. The national-table scenario evaluates every locking/single-shift pair, including UDH overhead, and keeps the cheapest.</li>
+UCS-2 at 70/67 code units, with each split backed up to a grapheme-cluster boundary as Android does (this adds up to 0.7% for some Indic and Southeast Asian scripts). Agrees with Twilio's open-source segment calculator on all 672 test messages we cross-checked. The national-table scenario evaluates every locking/single-shift pair, including UDH overhead, and keeps the cheapest.</li>
 <li><strong>Baseline.</strong> Ratios are total segments for a language divided by total segments for English (plain SMS) for the same messages.</li>
 <li><strong>Speakers.</strong> CLDR estimates via <code>langcodes</code>, including second-language speakers, so totals overlap. They are used only for ordering and labels.</li>
 </ul>

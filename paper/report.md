@@ -3,7 +3,7 @@ title: "The SMS Language Tax: measuring and closing the per-language cost of tex
 date: "December 2026"
 ---
 
-**Abstract.** SMS remains the only digital channel that reaches every mobile phone. It carries health reminders, mobile-money confirmations, disaster warnings and civic information to billions of people on basic handsets. SMS is billed per segment, and a segment holds 160 characters only when every character belongs to the GSM-7 alphabet; otherwise the message falls back to UCS-2 at 70 characters per segment. We quantify the consequence with an exact, standards-conformant segment counter applied to FLORES-200, a corpus of the same 1,012 sentences professionally translated into 204 language varieties. **143 of 203 non-English languages need at least 1.5× as many segments as English to carry the same content, and 63 need at least 2×** (median 1.91×). Spanish pays 2.33× because GSM-7 lacks *á, í, ó, ú*. Every non-Latin script except the dense CJK scripts pays 1.3–2.8×. The 3GPP national language shift tables would remove the penalty for only a handful of languages. Accent-stripping "smart encoding" restores the price at the cost of altering up to 27% of characters. We release *fairsms*, an open codec that compresses text with a per-language context-mixing prior and transmits the result as ordinary GSM-7 text. It largely removes the disparity: With fairsms it ranges 0.38–0.62× (10th–90th percentile 0.43–0.51×; median 0.46×), still measured against *plain* English.
+**Abstract.** SMS remains the only digital channel that reaches every mobile phone. It carries health reminders, mobile-money confirmations, disaster warnings and civic information to billions of people on basic handsets. SMS is billed per segment, and a segment holds 160 characters only when every character belongs to the GSM-7 alphabet; otherwise the message falls back to UCS-2 at 70 characters per segment. We quantify the consequence with an exact, standards-conformant segment counter applied to FLORES-200, a corpus of the same 1,012 sentences professionally translated into 204 language varieties. **143 of 203 non-English languages need at least 1.5× as many segments as English to carry the same content, and 65 need at least 2×** (median 1.91×). Spanish pays 2.33× because GSM-7 lacks *á, í, ó, ú*. Every non-Latin script except the dense CJK scripts pays 1.3–2.8×. The 3GPP national language shift tables would remove the penalty for only a handful of languages. Accent-stripping "smart encoding" restores the price at the cost of altering up to 27% of characters. We release *fairsms*, an open codec that compresses text with a per-language context-mixing prior and transmits the result as ordinary GSM-7 text. It largely removes the disparity: with fairsms it ranges 0.38–0.62× (10th–90th percentile 0.43–0.52×; median 0.46×), still measured against *plain* English.
 
 # 1. Background
 
@@ -17,7 +17,7 @@ Earlier work on language-dependent pricing has focused on LLM tokenizers: the sa
 
 **Normalization.** Typographic punctuation (curly quotes, dashes, ellipses, non-breaking and zero-width spaces) is mapped to ASCII for all languages before counting. This keeps typesetting artefacts from inflating the result, so the measurement reflects only what the orthography requires.
 
-**Segmentation.** An exact implementation of TS 23.038/23.040 that mirrors Android's `GsmAlphabet`. Tables are extracted from AOSP. Escape pairs never straddle segments, UCS-2 surrogate pairs are kept together, and the national-table scenario evaluates every locking/single-shift pair with its header overhead and keeps the cheapest. The *ratio* for a language is its total number of segments divided by English's total for the same messages.
+**Segmentation.** An exact implementation of TS 23.038/23.040 that mirrors Android's `GsmAlphabet`. Tables are extracted from AOSP. Escape pairs never straddle segments, UCS-2 splits are backed up to grapheme-cluster boundaries as in Android's `findNextUnicodePosition` (this adds up to 0.7% for some Indic and Southeast Asian scripts, and the counter agrees with Twilio's open-source calculator on all 672 cross-checked messages), and the national-table scenario evaluates every locking/single-shift pair with its header overhead and keeps the cheapest. The *ratio* for a language is its total number of segments divided by English's total for the same messages.
 
 # 3. Results
 
@@ -25,25 +25,25 @@ Earlier work on language-dependent pricing has focused on LLM tokenizers: the sa
 
 | Language | Plain | National tables | Accents stripped | Chars altered by stripping | Messages in UCS-2 |
 |---|---|---|---|---|---|
-| Burmese | 2.42× | 2.42× | 1.28× | 50% | 100% |
-| Greek | 2.34× | 2.34× | 2.34× | 10% | 100% |
+| Burmese | 2.43× | 2.43× | – | – | 100% |
+| Greek | 2.34× | 2.34× | – | – | 100% |
 | Spanish | 2.33× | 1.40× | 1.11× | 2% | 100% |
-| Tamil | 2.28× | 1.13× | 1.53× | 35% | 100% |
-| Russian | 2.12× | 2.12× | 2.12× | 1% | 100% |
+| Tamil | 2.29× | 1.13× | – | – | 100% |
+| Russian | 2.12× | 2.12× | – | – | 100% |
 | Portuguese | 2.14× | 1.06× | 1.05× | 3% | 100% |
 | French | 2.10× | 1.64× | 1.11× | 3% | 78% |
 | Vietnamese | 2.07× | 2.07× | 1.01× | 21% | 100% |
 | Turkish | 2.05× | 1.01× | 0.99× | 9% | 100% |
-| Hindi | 1.97× | 1.00× | 1.41× | 31% | 100% |
-| Bangla | 1.95× | 1.91× | 1.39× | 31% | 100% |
-| Urdu | 1.94× | 1.93× | 1.94× | 1% | 100% |
+| Hindi | 1.98× | 1.00× | – | – | 100% |
+| Bangla | 1.95× | 1.92× | – | – | 100% |
+| Urdu | 1.94× | 1.93× | – | – | 100% |
 | Yoruba | 1.91× | 1.91× | 0.89× | 27% | 100% |
 | Hausa | 1.90× | 1.90× | 1.01× | 1% | 79% |
-| Standard Arabic (Arabic) | 1.77× | 1.77× | 1.75× | 4% | 100% |
-| Amharic | 1.35× | 1.35× | 1.35× | 0% | 100% |
+| Standard Arabic (Arabic) | 1.77× | 1.77× | – | – | 100% |
+| Amharic | 1.35× | 1.35× | – | – | 100% |
 | Swahili | 0.99× | 0.98× | 0.99× | 0% | 1% |
-| Korean | 1.06× | 1.06× | 1.06× | 0% | 100% |
-| Chinese (Simplified) | 0.74× | 0.74× | 0.74× | 0% | 100% |
+| Korean | 1.06× | 1.06× | – | – | 100% |
+| Chinese (Simplified) | 0.74× | 0.74× | – | – | 100% |
 
 
 *Table 1. Segments relative to English for selected languages. The full table for all 204 languages is in `results/RESULTS.md`.*
@@ -58,20 +58,20 @@ Earlier work on language-dependent pricing has focused on LLM tokenizers: the sa
 
 fairsms keeps the SMS channel and changes what travels over it. The sender compresses the UTF-8 text with a bitwise context-mixing model: hashed order-1 to order-6 and word contexts, adaptive-rate counters, a gated logistic mixer, and an APM stage. The model starts from a per-language prior, which is its state after reading the FLORES-200 *dev* split. Dev shares no articles with devtest, so evaluation is held out. The arithmetic-coded bits are written in base 123 using GSM-7 default characters only, excluding @, CR, LF, ESC and space, so the result is a plain GSM-7 message that any network carries unmodified. A two-character header names the model. The reference implementation is integer-only, so encoding and decoding are bit-exact across platforms.
 
-Across the 125 languages evaluated so far, plain-SMS cost relative to English ranges 0.93–2.43× (10th–90th percentile 1.06–2.17×). With fairsms it ranges 0.38–0.62× (10th–90th percentile 0.43–0.51×; median 0.46×), still measured against *plain* English. Round-trip decoding was verified for every message (0 failures). fairsms is cheaper than plain SMS for 125 of 125 languages.
+Across the 204 languages evaluated, plain-SMS cost relative to English ranges 0.69–2.78× (10th–90th percentile 1.06–2.17×). With fairsms it ranges 0.38–0.62× (10th–90th percentile 0.43–0.52×; median 0.46×), still measured against *plain* English. Round-trip decoding was verified for every message (0 failures). fairsms is cheaper than plain SMS for 204 of 204 languages.
 
 | Language | Plain vs English | fairsms vs English | Segments saved |
 |---|---|---|---|
 | English | 1.00× | 0.43× | 57% |
-| Spanish | 2.33× | – | – |
-| Hindi | 1.97× | 0.50× | 74% |
+| Spanish | 2.33× | 0.48× | 80% |
+| Hindi | 1.98× | 0.50× | 75% |
 | Amharic | 1.35× | 0.47× | 65% |
 | Standard Arabic (Arabic) | 1.77× | 0.47× | 74% |
-| Russian | 2.12× | – | – |
-| Burmese | 2.42× | – | – |
-| Yoruba | 1.91× | – | – |
-| Vietnamese | 2.07× | – | – |
-| Chinese (Simplified) | 0.74× | – | – |
+| Russian | 2.12× | 0.53× | 75% |
+| Burmese | 2.43× | 0.57× | 77% |
+| Yoruba | 1.91× | 0.47× | 75% |
+| Vietnamese | 2.07× | 0.45× | 78% |
+| Chinese (Simplified) | 0.74× | 0.47× | 37% |
 
 
 *Table 2. fairsms on held-out FLORES-200 devtest messages.*

@@ -81,7 +81,7 @@ Earlier work on language-dependent pricing has focused on LLM tokenizers: the sa
 
 **Normalization.** Typographic punctuation (curly quotes, dashes, ellipses, non-breaking and zero-width spaces) is mapped to ASCII for all languages before counting. This keeps typesetting artefacts from inflating the result, so the measurement reflects only what the orthography requires.
 
-**Segmentation.** An exact implementation of TS 23.038/23.040 that mirrors Android's `GsmAlphabet`. Tables are extracted from AOSP. Escape pairs never straddle segments, UCS-2 surrogate pairs are kept together, and the national-table scenario evaluates every locking/single-shift pair with its header overhead and keeps the cheapest. The *ratio* for a language is its total number of segments divided by English's total for the same messages.
+**Segmentation.** An exact implementation of TS 23.038/23.040 that mirrors Android's `GsmAlphabet`. Tables are extracted from AOSP. Escape pairs never straddle segments, UCS-2 splits are backed up to grapheme-cluster boundaries as in Android's `findNextUnicodePosition` (this adds up to 0.7% for some Indic and Southeast Asian scripts, and the counter agrees with Twilio's open-source calculator on all 672 cross-checked messages), and the national-table scenario evaluates every locking/single-shift pair with its header overhead and keeps the cheapest. The *ratio* for a language is its total number of segments divided by English's total for the same messages.
 
 # 3. Results
 

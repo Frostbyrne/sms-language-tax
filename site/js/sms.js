@@ -36,16 +36,27 @@ function gsmFor(s, lock, shift) {
   return { segments: splitCount(cost, MAX_SEPTETS - udh), septets, lock, shift, udhSeptets: udh };
 }
 
+// UCS-2 splitting mirrors AOSP SmsMessageBase.findNextUnicodePosition: each part holds up to 67 UTF-16 units and,
+// if that position is not a grapheme-cluster boundary (ICU BreakIterator), the split backs up to the preceding boundary.
+const graphemes = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('und', { granularity: 'grapheme' }) : null;
 function ucs2(s) {
-  // UTF-16 code units; do not split surrogate pairs across segments
-  const cost = [];
-  for (let i = 0; i < s.length; i++) {
-    const c = s.charCodeAt(i);
-    if (c >= 0xd800 && c <= 0xdbff && i + 1 < s.length) { cost.push(2); i++; } else cost.push(1);
-  }
   const units = s.length;
   if (units <= 70) return { segments: 1, units };
-  return { segments: splitCount(cost, 67), units };
+  let bounds = null;
+  if (graphemes) { bounds = new Uint8Array(units + 1); for (const g of graphemes.segment(s)) bounds[g.index] = 1; bounds[units] = 1; }
+  let pos = 0, n = 0;
+  while (pos < units) {
+    let next = Math.min(pos + 67, units);
+    if (next < units) {
+      if (bounds && !bounds[next]) {
+        let b = next - 1; while (b > pos && !bounds[b]) b--;
+        if (b > pos) next = b;
+        else if (s.charCodeAt(next - 1) >= 0xd800 && s.charCodeAt(next - 1) <= 0xdbff) next -= 1;
+      } else if (!bounds && s.charCodeAt(next - 1) >= 0xd800 && s.charCodeAt(next - 1) <= 0xdbff) next -= 1;
+    }
+    pos = next; n++;
+  }
+  return { segments: n, units };
 }
 
 /**

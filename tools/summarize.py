@@ -44,4 +44,4 @@ json.dump(rows, open('results/summary.json','w'), ensure_ascii=False, indent=0)
 print(f"{'code':10} {'name':22} {'spk(M)':>7} {'art':>5} {'sent':>5} {'nat':>5} {'strip':>5} {'ucs2%':>5} {'codec':>5}")
 for x in rows[:40] + [None] + rows[-15:]:
     if x is None: print('...'); continue
-    print(f"{x['code']:10} {x['name'][:22]:22} {x['speakers']/1e6:7.1f} {x['ratio_art']:5.2f} {x['ratio_sent']:5.2f} {x['ratio_nat_art']:5.2f} {x['ratio_strip_art']:5.2f} {100*x['ucs2_frac']:5.0f} {x.get('ratio_codec_art',float('nan')):5.2f}")
+    print(f"{x['code']:10} {x['name'][:22]:22} {x['speakers']/1e6:7.1f} {x['ratio_art']:5.2f} {x['ratio_sent']:5.2f} {x['ratio_nat_art']:5.2f} {(x['ratio_strip_art'] or float('nan')):5.2f} {100*x['ucs2_frac']:5.0f} {x.get('ratio_codec_art',float('nan')):5.2f}")

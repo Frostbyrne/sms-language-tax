@@ -5,12 +5,12 @@
 "script": "Mymr",
 "speakers": 3748858,
 "weight": 3748858,
-"ratio_sent": 2.607905138339921,
-"ratio_art": 2.7728971962616824,
-"ratio_nat_art": 2.7728971962616824,
-"ratio_strip_art": 1.4149532710280375,
+"ratio_sent": 2.615810276679842,
+"ratio_art": 2.7822429906542054,
+"ratio_nat_art": 2.7822429906542054,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.51357615718814,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8868943901402465,
@@ -49,13 +49,20 @@
 ]
 ],
 "tables": null,
-"seg_art": 2967,
-"seg_sent": 3299,
-"seg_nat_art": 2967,
-"seg_strip_art": 1514,
+"seg_art": 2977,
+"seg_sent": 3309,
+"seg_nat_art": 2977,
+"seg_strip_art": null,
 "chars": 188240,
 "utf16": 188240,
-"utf8": 522128
+"utf8": 522128,
+"seg_codec_art": 641,
+"seg_codec_sent": 1029,
+"ratio_codec_art": 0.5990654205607476,
+"codec_saving_art": 0.784682566341955,
+"model_gz_bytes": 685053,
+"roundtrip_fail": 0,
+"codec_chars_art": 78205
 },
 {
 "code": "tum_Latn",
@@ -113,7 +120,14 @@
 "seg_strip_art": 1287,
 "chars": 172572,
 "utf16": 172572,
-"utf8": 174853
+"utf8": 174853,
+"seg_codec_art": 514,
+"seg_codec_sent": 1019,
+"ratio_codec_art": 0.4803738317757009,
+"codec_saving_art": 0.8099815157116451,
+"model_gz_bytes": 872118,
+"roundtrip_fail": 0,
+"codec_chars_art": 58911
 },
 {
 "code": "dzo_Tibt",
@@ -121,12 +135,12 @@
 "script": "Tibt",
 "speakers": 418555,
 "weight": 418555,
-"ratio_sent": 2.318577075098814,
-"ratio_art": 2.426168224299065,
-"ratio_nat_art": 2.426168224299065,
-"ratio_strip_art": 1.8925233644859814,
+"ratio_sent": 2.325691699604743,
+"ratio_art": 2.433644859813084,
+"ratio_nat_art": 2.433644859813084,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.2286903173529752,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.9630801429550573,
@@ -165,17 +179,17 @@
 ]
 ],
 "tables": null,
-"seg_art": 2596,
-"seg_sent": 2933,
-"seg_nat_art": 2596,
-"seg_strip_art": 2025,
+"seg_art": 2604,
+"seg_sent": 2942,
+"seg_nat_art": 2604,
+"seg_strip_art": null,
 "chars": 163408,
 "utf16": 163408,
 "utf8": 478158,
 "seg_codec_art": 572,
 "seg_codec_sent": 1018,
 "ratio_codec_art": 0.5345794392523364,
-"codec_saving_art": 0.7796610169491526,
+"codec_saving_art": 0.7803379416282642,
 "model_gz_bytes": 446337,
 "roundtrip_fail": 0,
 "codec_chars_art": 66058
@@ -186,12 +200,12 @@
 "script": "Mymr",
 "speakers": 37171608,
 "weight": 37171608,
-"ratio_sent": 2.3051383399209486,
-"ratio_art": 2.418691588785047,
-"ratio_nat_art": 2.418691588785047,
-"ratio_strip_art": 1.2813084112149533,
+"ratio_sent": 2.3138339920948616,
+"ratio_art": 2.4317757009345793,
+"ratio_nat_art": 2.4317757009345793,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.49926174496644293,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.9264933902885965,
@@ -230,13 +244,20 @@
 ]
 ],
 "tables": null,
-"seg_art": 2588,
-"seg_sent": 2916,
-"seg_nat_art": 2588,
-"seg_strip_art": 1371,
+"seg_art": 2602,
+"seg_sent": 2927,
+"seg_nat_art": 2602,
+"seg_strip_art": null,
 "chars": 163169,
 "utf16": 163169,
-"utf8": 465514
+"utf8": 465514,
+"seg_codec_art": 610,
+"seg_codec_sent": 1023,
+"ratio_codec_art": 0.5700934579439252,
+"codec_saving_art": 0.765564950038432,
+"model_gz_bytes": 597716,
+"roundtrip_fail": 0,
+"codec_chars_art": 72381
 },
 {
 "code": "ell_Grek",
@@ -247,9 +268,9 @@
 "ratio_sent": 2.2569169960474307,
 "ratio_art": 2.3420560747663552,
 "ratio_nat_art": 2.3420560747663552,
-"ratio_strip_art": 2.3420560747663552,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.09683951551854655,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8172496181609618,
@@ -291,7 +312,7 @@
 "seg_art": 2506,
 "seg_sent": 2855,
 "seg_nat_art": 2506,
-"seg_strip_art": 2506,
+"seg_strip_art": null,
 "chars": 157789,
 "utf16": 157789,
 "utf8": 287451,
@@ -363,7 +384,82 @@
 "seg_strip_art": 1184,
 "chars": 157043,
 "utf16": 157043,
-"utf8": 159943
+"utf8": 159943,
+"seg_codec_art": 510,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4766355140186916,
+"codec_saving_art": 0.795016077170418,
+"model_gz_bytes": 887810,
+"roundtrip_fail": 0,
+"codec_chars_art": 58857
+},
+{
+"code": "tam_Taml",
+"name": "Tamil",
+"script": "Taml",
+"speakers": 90608137,
+"weight": 90608137,
+"ratio_sent": 2.217391304347826,
+"ratio_art": 2.291588785046729,
+"ratio_nat_art": 1.1271028037383177,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8677484865983662,
+"triggers": [
+[
+"்",
+22185
+],
+[
+"க",
+10869
+],
+[
+"ு",
+9888
+],
+[
+"ி",
+8899
+],
+[
+"த",
+8227
+],
+[
+"ப",
+6689
+],
+[
+"ம",
+5861
+],
+[
+"ட",
+5385
+]
+],
+"tables": {
+"Tamil/Bengali": 138,
+"Tamil/Default": 141
+},
+"seg_art": 2452,
+"seg_sent": 2805,
+"seg_nat_art": 1206,
+"seg_strip_art": null,
+"chars": 154123,
+"utf16": 154123,
+"utf8": 421599,
+"seg_codec_art": 554,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.5177570093457944,
+"codec_saving_art": 0.7740619902120718,
+"model_gz_bytes": 564208,
+"roundtrip_fail": 0,
+"codec_chars_art": 64819
 },
 {
 "code": "kik_Latn",
@@ -429,67 +525,6 @@
 "model_gz_bytes": 869124,
 "roundtrip_fail": 0,
 "codec_chars_art": 58629
-},
-{
-"code": "tam_Taml",
-"name": "Tamil",
-"script": "Taml",
-"speakers": 90608137,
-"weight": 90608137,
-"ratio_sent": 2.208695652173913,
-"ratio_art": 2.2822429906542054,
-"ratio_nat_art": 1.1271028037383177,
-"ratio_strip_art": 1.5345794392523364,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.3513677576008059,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8677484865983662,
-"triggers": [
-[
-"்",
-22185
-],
-[
-"க",
-10869
-],
-[
-"ு",
-9888
-],
-[
-"ி",
-8899
-],
-[
-"த",
-8227
-],
-[
-"ப",
-6689
-],
-[
-"ம",
-5861
-],
-[
-"ட",
-5385
-]
-],
-"tables": {
-"Tamil/Bengali": 138,
-"Tamil/Default": 141
-},
-"seg_art": 2442,
-"seg_sent": 2794,
-"seg_nat_art": 1206,
-"seg_strip_art": 1642,
-"chars": 154123,
-"utf16": 154123,
-"utf8": 421599
 },
 {
 "code": "gle_Latn",
@@ -617,7 +652,14 @@
 "seg_strip_art": 1160,
 "chars": 151110,
 "utf16": 151110,
-"utf8": 154896
+"utf8": 154896,
+"seg_codec_art": 469,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4383177570093458,
+"codec_saving_art": 0.8047460449625312,
+"model_gz_bytes": 834759,
+"roundtrip_fail": 0,
+"codec_chars_art": 52960
 },
 {
 "code": "mal_Mlym",
@@ -625,12 +667,12 @@
 "script": "Mlym",
 "speakers": 45922588,
 "weight": 45922588,
-"ratio_sent": 2.1462450592885376,
-"ratio_art": 2.216822429906542,
-"ratio_nat_art": 1.855140186915888,
-"ratio_strip_art": 1.4822429906542056,
+"ratio_sent": 2.158102766798419,
+"ratio_art": 2.2411214953271026,
+"ratio_nat_art": 1.8691588785046729,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.35336492006690523,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8784954732951197,
@@ -671,20 +713,85 @@
 "tables": {
 "Malayalam/Malayalam": 105
 },
-"seg_art": 2372,
-"seg_sent": 2715,
-"seg_nat_art": 1985,
-"seg_strip_art": 1586,
+"seg_art": 2398,
+"seg_sent": 2730,
+"seg_nat_art": 2000,
+"seg_strip_art": null,
 "chars": 149336,
 "utf16": 149336,
 "utf8": 411721,
 "seg_codec_art": 601,
 "seg_codec_sent": 1021,
 "ratio_codec_art": 0.5616822429906542,
-"codec_saving_art": 0.7466273187183812,
+"codec_saving_art": 0.7493744787322769,
 "model_gz_bytes": 645798,
 "roundtrip_fail": 0,
 "codec_chars_art": 70821
+},
+{
+"code": "bod_Tibt",
+"name": "Tibetan",
+"script": "Tibt",
+"speakers": 3061778,
+"weight": 3061778,
+"ratio_sent": 2.1462450592885376,
+"ratio_art": 2.2186915887850467,
+"ratio_nat_art": 2.2186915887850467,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9809554006921629,
+"triggers": [
+[
+"་",
+35940
+],
+[
+"ས",
+9328
+],
+[
+"ི",
+8564
+],
+[
+"ག",
+7588
+],
+[
+"ད",
+7420
+],
+[
+"ོ",
+6977
+],
+[
+"ར",
+5696
+],
+[
+"ན",
+5210
+]
+],
+"tables": null,
+"seg_art": 2374,
+"seg_sent": 2715,
+"seg_nat_art": 2374,
+"seg_strip_art": null,
+"chars": 148231,
+"utf16": 148231,
+"utf8": 439045,
+"seg_codec_art": 535,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.5,
+"codec_saving_art": 0.7746419545071609,
+"model_gz_bytes": 512849,
+"roundtrip_fail": 0,
+"codec_chars_art": 63224
 },
 {
 "code": "ron_Latn",
@@ -742,72 +849,14 @@
 "seg_strip_art": 1141,
 "chars": 148607,
 "utf16": 148607,
-"utf8": 156615
-},
-{
-"code": "bod_Tibt",
-"name": "Tibetan",
-"script": "Tibt",
-"speakers": 3061778,
-"weight": 3061778,
-"ratio_sent": 2.1446640316205534,
-"ratio_art": 2.214018691588785,
-"ratio_nat_art": 2.214018691588785,
-"ratio_strip_art": 1.7112149532710281,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.23869365287147987,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.9809554006921629,
-"triggers": [
-[
-"་",
-35940
-],
-[
-"ས",
-9328
-],
-[
-"ི",
-8564
-],
-[
-"ག",
-7588
-],
-[
-"ད",
-7420
-],
-[
-"ོ",
-6977
-],
-[
-"ར",
-5696
-],
-[
-"ན",
-5210
-]
-],
-"tables": null,
-"seg_art": 2369,
-"seg_sent": 2713,
-"seg_nat_art": 2369,
-"seg_strip_art": 1831,
-"chars": 148231,
-"utf16": 148231,
-"utf8": 439045,
-"seg_codec_art": 535,
-"seg_codec_sent": 1016,
-"ratio_codec_art": 0.5,
-"codec_saving_art": 0.774166314900802,
-"model_gz_bytes": 512849,
+"utf8": 156615,
+"seg_codec_art": 511,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.47757009345794393,
+"codec_saving_art": 0.784479122733024,
+"model_gz_bytes": 905640,
 "roundtrip_fail": 0,
-"codec_chars_art": 63224
+"codec_chars_art": 60122
 },
 {
 "code": "bel_Cyrl",
@@ -818,9 +867,9 @@
 "ratio_sent": 2.1367588932806325,
 "ratio_art": 2.1990654205607476,
 "ratio_nat_art": 2.1990654205607476,
-"ratio_strip_art": 2.1990654205607476,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.030865525540869423,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.828310058036227,
@@ -862,7 +911,7 @@
 "seg_art": 2353,
 "seg_sent": 2703,
 "seg_nat_art": 2353,
-"seg_strip_art": 2353,
+"seg_strip_art": null,
 "chars": 148011,
 "utf16": 148011,
 "utf8": 270612,
@@ -933,7 +982,14 @@
 "seg_strip_art": 1170,
 "chars": 152744,
 "utf16": 152744,
-"utf8": 153868
+"utf8": 153868,
+"seg_codec_art": 455,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4252336448598131,
+"codec_saving_art": 0.8062180579216354,
+"model_gz_bytes": 813587,
+"roundtrip_fail": 0,
+"codec_chars_art": 51332
 },
 {
 "code": "als_Latn",
@@ -999,6 +1055,71 @@
 "model_gz_bytes": 892577,
 "roundtrip_fail": 0,
 "codec_chars_art": 58849
+},
+{
+"code": "khm_Khmr",
+"name": "Khmer",
+"script": "Khmr",
+"speakers": 15186693,
+"weight": 15186693,
+"ratio_sent": 2.116205533596838,
+"ratio_art": 2.1841121495327105,
+"ratio_nat_art": 2.1841121495327105,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9153493676277625,
+"triggers": [
+[
+"ា",
+11644
+],
+[
+"្",
+11214
+],
+[
+"ន",
+8779
+],
+[
+"រ",
+7492
+],
+[
+"ក",
+6136
+],
+[
+"ប",
+5772
+],
+[
+"ស",
+4845
+],
+[
+"ម",
+4422
+]
+],
+"tables": null,
+"seg_art": 2337,
+"seg_sent": 2677,
+"seg_nat_art": 2337,
+"seg_strip_art": null,
+"chars": 145563,
+"utf16": 145563,
+"utf8": 412025,
+"seg_codec_art": 668,
+"seg_codec_sent": 1031,
+"ratio_codec_art": 0.6242990654205608,
+"codec_saving_art": 0.7141634574240479,
+"model_gz_bytes": 734660,
+"roundtrip_fail": 0,
+"codec_chars_art": 81061
 },
 {
 "code": "mri_Latn",
@@ -1143,9 +1264,9 @@
 "ratio_sent": 2.0988142292490117,
 "ratio_art": 2.174766355140187,
 "ratio_nat_art": 2.174766355140187,
-"ratio_strip_art": 2.174766355140187,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.0017929332524354578,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8478102989942174,
@@ -1187,7 +1308,7 @@
 "seg_art": 2327,
 "seg_sent": 2655,
 "seg_nat_art": 2327,
-"seg_strip_art": 2327,
+"seg_strip_art": null,
 "chars": 145956,
 "utf16": 145956,
 "utf8": 269653,
@@ -1341,9 +1462,9 @@
 "ratio_sent": 2.1122529644268773,
 "ratio_art": 2.1710280373831776,
 "ratio_nat_art": 2.1710280373831776,
-"ratio_strip_art": 2.1710280373831776,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.0196868924588151,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8197704711237865,
@@ -1385,75 +1506,17 @@
 "seg_art": 2323,
 "seg_sent": 2672,
 "seg_nat_art": 2323,
-"seg_strip_art": 2323,
+"seg_strip_art": null,
 "chars": 145864,
 "utf16": 145864,
-"utf8": 265445
-},
-{
-"code": "khm_Khmr",
-"name": "Khmer",
-"script": "Khmr",
-"speakers": 15186693,
-"weight": 15186693,
-"ratio_sent": 2.1059288537549405,
-"ratio_art": 2.1682242990654204,
-"ratio_nat_art": 2.1682242990654204,
-"ratio_strip_art": 1.4383177570093457,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.3587638590782944,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.9153493676277625,
-"triggers": [
-[
-"ា",
-11644
-],
-[
-"្",
-11214
-],
-[
-"ន",
-8779
-],
-[
-"រ",
-7492
-],
-[
-"ក",
-6136
-],
-[
-"ប",
-5772
-],
-[
-"ស",
-4845
-],
-[
-"ម",
-4422
-]
-],
-"tables": null,
-"seg_art": 2320,
-"seg_sent": 2664,
-"seg_nat_art": 2320,
-"seg_strip_art": 1539,
-"chars": 145563,
-"utf16": 145563,
-"utf8": 412025,
-"seg_codec_art": 668,
-"seg_codec_sent": 1031,
-"ratio_codec_art": 0.6242990654205608,
-"codec_saving_art": 0.7120689655172414,
-"model_gz_bytes": 734660,
+"utf8": 265445,
+"seg_codec_art": 539,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.5037383177570094,
+"codec_saving_art": 0.7679724494188549,
+"model_gz_bytes": 772552,
 "roundtrip_fail": 0,
-"codec_chars_art": 81061
+"codec_chars_art": 63969
 },
 {
 "code": "ltz_Latn",
@@ -1662,9 +1725,9 @@
 "ratio_sent": 2.0782608695652174,
 "ratio_art": 2.1457943925233645,
 "ratio_nat_art": 2.1457943925233645,
-"ratio_strip_art": 2.1457943925233645,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 1.382523520181387e-05,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8516174304532697,
@@ -1706,7 +1769,7 @@
 "seg_art": 2296,
 "seg_sent": 2629,
 "seg_nat_art": 2296,
-"seg_strip_art": 2296,
+"seg_strip_art": null,
 "chars": 143932,
 "utf16": 143932,
 "utf8": 389079,
@@ -1724,7 +1787,7 @@
 "script": "Latn",
 "speakers": 711407,
 "weight": 711407,
-"ratio_sent": 2.0616600790513835,
+"ratio_sent": 2.0640316205533598,
 "ratio_art": 2.1392523364485982,
 "ratio_nat_art": 2.1392523364485982,
 "ratio_strip_art": 0.9710280373831776,
@@ -1769,12 +1832,19 @@
 ],
 "tables": null,
 "seg_art": 2289,
-"seg_sent": 2608,
+"seg_sent": 2611,
 "seg_nat_art": 2289,
 "seg_strip_art": 1039,
 "chars": 142765,
 "utf16": 142765,
-"utf8": 175194
+"utf8": 175194,
+"seg_codec_art": 479,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.44766355140186914,
+"codec_saving_art": 0.7907383136740935,
+"model_gz_bytes": 870569,
+"roundtrip_fail": 0,
+"codec_chars_art": 56076
 },
 {
 "code": "por_Latn",
@@ -1837,7 +1907,14 @@
 "seg_strip_art": 1126,
 "chars": 143487,
 "utf16": 143487,
-"utf8": 147483
+"utf8": 147483,
+"seg_codec_art": 490,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.45794392523364486,
+"codec_saving_art": 0.7859327217125383,
+"model_gz_bytes": 887674,
+"roundtrip_fail": 0,
+"codec_chars_art": 56399
 },
 {
 "code": "kbp_Latn",
@@ -1982,9 +2059,9 @@
 "ratio_sent": 2.0695652173913044,
 "ratio_art": 2.121495327102804,
 "ratio_nat_art": 2.121495327102804,
-"ratio_strip_art": 2.121495327102804,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.011258375517234137,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.830593401643959,
@@ -2026,10 +2103,17 @@
 "seg_art": 2270,
 "seg_sent": 2618,
 "seg_nat_art": 2270,
-"seg_strip_art": 2270,
+"seg_strip_art": null,
 "chars": 142096,
 "utf16": 142096,
-"utf8": 260125
+"utf8": 260125,
+"seg_codec_art": 563,
+"seg_codec_sent": 1020,
+"ratio_codec_art": 0.5261682242990654,
+"codec_saving_art": 0.7519823788546256,
+"model_gz_bytes": 785544,
+"roundtrip_fail": 0,
+"codec_chars_art": 66379
 },
 {
 "code": "ydd_Hebr",
@@ -2040,9 +2124,9 @@
 "ratio_sent": 2.056126482213439,
 "ratio_art": 2.116822429906542,
 "ratio_nat_art": 2.116822429906542,
-"ratio_strip_art": 2.116822429906542,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8105706993076023,
@@ -2084,10 +2168,17 @@
 "seg_art": 2265,
 "seg_sent": 2601,
 "seg_nat_art": 2265,
-"seg_strip_art": 2265,
+"seg_strip_art": null,
 "chars": 141826,
 "utf16": 141826,
-"utf8": 256789
+"utf8": 256789,
+"seg_codec_art": 498,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4654205607476635,
+"codec_saving_art": 0.7801324503311258,
+"model_gz_bytes": 669725,
+"roundtrip_fail": 0,
+"codec_chars_art": 57346
 },
 {
 "code": "oci_Latn",
@@ -2149,7 +2240,14 @@
 "seg_strip_art": 1158,
 "chars": 150651,
 "utf16": 150651,
-"utf8": 154476
+"utf8": 154476,
+"seg_codec_art": 499,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4663551401869159,
+"codec_saving_art": 0.7793011941618753,
+"model_gz_bytes": 887992,
+"roundtrip_fail": 0,
+"codec_chars_art": 57261
 },
 {
 "code": "tuk_Latn",
@@ -2207,7 +2305,14 @@
 "seg_strip_art": 1095,
 "chars": 140258,
 "utf16": 140258,
-"utf8": 154528
+"utf8": 154528,
+"seg_codec_art": 490,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.45794392523364486,
+"codec_saving_art": 0.7828014184397163,
+"model_gz_bytes": 918086,
+"roundtrip_fail": 0,
+"codec_chars_art": 56354
 },
 {
 "code": "uig_Arab",
@@ -2218,9 +2323,9 @@
 "ratio_sent": 2.038735177865613,
 "ratio_art": 2.105607476635514,
 "ratio_nat_art": 2.105607476635514,
-"ratio_strip_art": 2.105607476635514,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.031010990878703758,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8593150480149775,
@@ -2262,10 +2367,17 @@
 "seg_art": 2253,
 "seg_sent": 2579,
 "seg_nat_art": 2253,
-"seg_strip_art": 2253,
+"seg_strip_art": null,
 "chars": 140477,
 "utf16": 140477,
-"utf8": 261199
+"utf8": 261199,
+"seg_codec_art": 500,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4672897196261682,
+"codec_saving_art": 0.7780736795383932,
+"model_gz_bytes": 734790,
+"roundtrip_fail": 0,
+"codec_chars_art": 58247
 },
 {
 "code": "fra_Latn",
@@ -2345,9 +2457,9 @@
 "ratio_sent": 2.0324110671936757,
 "ratio_art": 2.0897196261682245,
 "ratio_nat_art": 2.0897196261682245,
-"ratio_strip_art": 2.0897196261682245,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8206879779114599,
@@ -2389,10 +2501,17 @@
 "seg_art": 2236,
 "seg_sent": 2571,
 "seg_nat_art": 2236,
-"seg_strip_art": 2236,
+"seg_strip_art": null,
 "chars": 139801,
 "utf16": 139801,
-"utf8": 369267
+"utf8": 369267,
+"seg_codec_art": 530,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4953271028037383,
+"codec_saving_art": 0.762969588550984,
+"model_gz_bytes": 539186,
+"roundtrip_fail": 0,
+"codec_chars_art": 62151
 },
 {
 "code": "pol_Latn",
@@ -2450,7 +2569,14 @@
 "seg_strip_art": 1075,
 "chars": 139493,
 "utf16": 139493,
-"utf8": 147761
+"utf8": 147761,
+"seg_codec_art": 525,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.49065420560747663,
+"codec_saving_art": 0.7648902821316614,
+"model_gz_bytes": 928037,
+"roundtrip_fail": 0,
+"codec_chars_art": 61458
 },
 {
 "code": "knc_Latn",
@@ -2577,7 +2703,82 @@
 "seg_strip_art": 1072,
 "chars": 139174,
 "utf16": 139174,
-"utf8": 142249
+"utf8": 142249,
+"seg_codec_art": 468,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4373831775700935,
+"codec_saving_art": 0.7896629213483146,
+"model_gz_bytes": 875033,
+"roundtrip_fail": 0,
+"codec_chars_art": 53245
+},
+{
+"code": "kan_Knda",
+"name": "Kannada",
+"script": "Knda",
+"speakers": 52137810,
+"weight": 52137810,
+"ratio_sent": 2.008695652173913,
+"ratio_art": 2.075700934579439,
+"ratio_nat_art": 1.7074766355140187,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8590560301143767,
+"triggers": [
+[
+"್",
+12054
+],
+[
+"ಿ",
+8920
+],
+[
+"ು",
+7514
+],
+[
+"ರ",
+6904
+],
+[
+"ಾ",
+6206
+],
+[
+"ದ",
+5852
+],
+[
+"ನ",
+5585
+],
+[
+"ತ",
+5383
+]
+],
+"tables": {
+"Kannada/Bengali": 40,
+"Kannada/Default": 66
+},
+"seg_art": 2221,
+"seg_sent": 2541,
+"seg_nat_art": 1827,
+"seg_strip_art": null,
+"chars": 138140,
+"utf16": 138140,
+"utf8": 375476,
+"seg_codec_art": 574,
+"seg_codec_sent": 1020,
+"ratio_codec_art": 0.5364485981308411,
+"codec_saving_art": 0.7415578568212517,
+"model_gz_bytes": 636436,
+"roundtrip_fail": 0,
+"codec_chars_art": 67624
 },
 {
 "code": "vie_Latn",
@@ -2635,75 +2836,14 @@
 "seg_strip_art": 1078,
 "chars": 138595,
 "utf16": 138595,
-"utf8": 183402
-},
-{
-"code": "kan_Knda",
-"name": "Kannada",
-"script": "Knda",
-"speakers": 52137810,
-"weight": 52137810,
-"ratio_sent": 2.0047430830039525,
-"ratio_art": 2.0700934579439254,
-"ratio_nat_art": 1.7046728971962617,
-"ratio_strip_art": 1.4037383177570093,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.33939708191101703,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8590560301143767,
-"triggers": [
-[
-"್",
-12054
-],
-[
-"ಿ",
-8920
-],
-[
-"ು",
-7514
-],
-[
-"ರ",
-6904
-],
-[
-"ಾ",
-6206
-],
-[
-"ದ",
-5852
-],
-[
-"ನ",
-5585
-],
-[
-"ತ",
-5383
-]
-],
-"tables": {
-"Kannada/Bengali": 40,
-"Kannada/Default": 66
-},
-"seg_art": 2215,
-"seg_sent": 2536,
-"seg_nat_art": 1824,
-"seg_strip_art": 1502,
-"chars": 138140,
-"utf16": 138140,
-"utf8": 375476,
-"seg_codec_art": 574,
-"seg_codec_sent": 1020,
-"ratio_codec_art": 0.5364485981308411,
-"codec_saving_art": 0.7408577878103837,
-"model_gz_bytes": 636436,
+"utf8": 183402,
+"seg_codec_art": 481,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.44953271028037384,
+"codec_saving_art": 0.7832356917530419,
+"model_gz_bytes": 861267,
 "roundtrip_fail": 0,
-"codec_chars_art": 67624
+"codec_chars_art": 54253
 },
 {
 "code": "scn_Latn",
@@ -2763,7 +2903,14 @@
 "seg_strip_art": 1069,
 "chars": 138571,
 "utf16": 138571,
-"utf8": 144008
+"utf8": 144008,
+"seg_codec_art": 491,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4588785046728972,
+"codec_saving_art": 0.7781292363307727,
+"model_gz_bytes": 885233,
+"roundtrip_fail": 0,
+"codec_chars_art": 56825
 },
 {
 "code": "hun_Latn",
@@ -2841,9 +2988,9 @@
 "ratio_sent": 2.017391304347826,
 "ratio_art": 2.061682242990654,
 "ratio_nat_art": 2.061682242990654,
-"ratio_strip_art": 2.061682242990654,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.004142699394473033,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8139538258383759,
@@ -2885,7 +3032,7 @@
 "seg_art": 2206,
 "seg_sent": 2552,
 "seg_nat_art": 2206,
-"seg_strip_art": 2206,
+"seg_strip_art": null,
 "chars": 137826,
 "utf16": 137826,
 "utf8": 250012,
@@ -2898,6 +3045,74 @@
 "codec_chars_art": 61516
 },
 {
+"code": "mni_Beng",
+"name": "Manipuri",
+"script": "Beng",
+"speakers": 1568600,
+"weight": 1568600,
+"ratio_sent": 2.0063241106719367,
+"ratio_art": 2.0598130841121494,
+"ratio_nat_art": 2.0504672897196263,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8446089644739054,
+"triggers": [
+[
+"া",
+13331
+],
+[
+"ন",
+7706
+],
+[
+"ম",
+7072
+],
+[
+"ি",
+6935
+],
+[
+"্",
+6163
+],
+[
+"ব",
+4749
+],
+[
+"ক",
+4215
+],
+[
+"দ",
+4195
+]
+],
+"tables": {
+"Bengali/Gujarati": 2,
+"Bengali/Bengali": 1
+},
+"seg_art": 2204,
+"seg_sent": 2538,
+"seg_nat_art": 2194,
+"seg_strip_art": null,
+"chars": 136829,
+"utf16": 136829,
+"utf8": 367963,
+"seg_codec_art": 527,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.49252336448598133,
+"codec_saving_art": 0.7608892921960073,
+"model_gz_bytes": 592765,
+"roundtrip_fail": 0,
+"codec_chars_art": 61674
+},
+{
 "code": "mkd_Cyrl",
 "name": "Macedonian",
 "script": "Cyrl",
@@ -2906,9 +3121,9 @@
 "ratio_sent": 1.9976284584980237,
 "ratio_art": 2.0579439252336447,
 "ratio_nat_art": 2.0579439252336447,
-"ratio_strip_art": 2.0579439252336447,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.003413732877206657,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.818729276556843,
@@ -2950,10 +3165,17 @@
 "seg_art": 2202,
 "seg_sent": 2527,
 "seg_nat_art": 2202,
-"seg_strip_art": 2202,
+"seg_strip_art": null,
 "chars": 137827,
 "utf16": 137827,
-"utf8": 250681
+"utf8": 250681,
+"seg_codec_art": 527,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.49252336448598133,
+"codec_saving_art": 0.7606721162579473,
+"model_gz_bytes": 724801,
+"roundtrip_fail": 0,
+"codec_chars_art": 60442
 },
 {
 "code": "szl_Latn",
@@ -3011,7 +3233,14 @@
 "seg_strip_art": 1065,
 "chars": 137389,
 "utf16": 137389,
-"utf8": 145473
+"utf8": 145473,
+"seg_codec_art": 514,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.4803738317757009,
+"codec_saving_art": 0.7661510464058234,
+"model_gz_bytes": 924309,
+"roundtrip_fail": 0,
+"codec_chars_art": 60562
 },
 {
 "code": "khk_Cyrl",
@@ -3022,9 +3251,9 @@
 "ratio_sent": 2.0031620553359684,
 "ratio_art": 2.0495327102803738,
 "ratio_nat_art": 2.0495327102803738,
-"ratio_strip_art": 2.0495327102803738,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.037149388584491454,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8380756434950096,
@@ -3066,7 +3295,7 @@
 "seg_art": 2193,
 "seg_sent": 2534,
 "seg_nat_art": 2193,
-"seg_strip_art": 2193,
+"seg_strip_art": null,
 "chars": 137064,
 "utf16": 137064,
 "utf8": 251934,
@@ -3139,75 +3368,14 @@
 "seg_strip_art": 1058,
 "chars": 135772,
 "utf16": 135772,
-"utf8": 147813
-},
-{
-"code": "mni_Beng",
-"name": "Manipuri",
-"script": "Beng",
-"speakers": 1568600,
-"weight": 1568600,
-"ratio_sent": 1.9968379446640316,
-"ratio_art": 2.0448598130841122,
-"ratio_nat_art": 2.0355140186915888,
-"ratio_strip_art": 1.4205607476635513,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.33662877622702786,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8446089644739054,
-"triggers": [
-[
-"া",
-13331
-],
-[
-"ন",
-7706
-],
-[
-"ম",
-7072
-],
-[
-"ি",
-6935
-],
-[
-"্",
-6163
-],
-[
-"ব",
-4749
-],
-[
-"ক",
-4215
-],
-[
-"দ",
-4195
-]
-],
-"tables": {
-"Bengali/Gujarati": 2,
-"Bengali/Bengali": 1
-},
-"seg_art": 2188,
-"seg_sent": 2526,
-"seg_nat_art": 2178,
-"seg_strip_art": 1520,
-"chars": 136829,
-"utf16": 136829,
-"utf8": 367963,
-"seg_codec_art": 527,
-"seg_codec_sent": 1016,
-"ratio_codec_art": 0.49252336448598133,
-"codec_saving_art": 0.7591407678244972,
-"model_gz_bytes": 592765,
+"utf8": 147813,
+"seg_codec_art": 490,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.45794392523364486,
+"codec_saving_art": 0.7765617875056999,
+"model_gz_bytes": 912389,
 "roundtrip_fail": 0,
-"codec_chars_art": 61674
+"codec_chars_art": 56007
 },
 {
 "code": "ast_Latn",
@@ -3279,6 +3447,73 @@
 "codec_chars_art": 54894
 },
 {
+"code": "ory_Orya",
+"name": "Odia",
+"script": "Orya",
+"speakers": 45092160,
+"weight": 45092160,
+"ratio_sent": 1.9849802371541503,
+"ratio_art": 2.0364485981308413,
+"ratio_nat_art": 1.4934579439252336,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8397226239477881,
+"triggers": [
+[
+"ା",
+10449
+],
+[
+"୍",
+10308
+],
+[
+"ର",
+9370
+],
+[
+"ି",
+8623
+],
+[
+"କ",
+6140
+],
+[
+"େ",
+4981
+],
+[
+"ବ",
+4579
+],
+[
+"ନ",
+4239
+]
+],
+"tables": {
+"Oriya/Oriya": 158
+},
+"seg_art": 2179,
+"seg_sent": 2511,
+"seg_nat_art": 1598,
+"seg_strip_art": null,
+"chars": 134835,
+"utf16": 134835,
+"utf8": 361283,
+"seg_codec_art": 556,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.5196261682242991,
+"codec_saving_art": 0.744837081229922,
+"model_gz_bytes": 647418,
+"roundtrip_fail": 0,
+"codec_chars_art": 65380
+},
+{
 "code": "kaz_Cyrl",
 "name": "Kazakh",
 "script": "Cyrl",
@@ -3287,9 +3522,9 @@
 "ratio_sent": 1.983399209486166,
 "ratio_art": 2.0317757009345794,
 "ratio_nat_art": 2.0317757009345794,
-"ratio_strip_art": 2.0317757009345794,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.01409309225504164,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 0.9990118577075099,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8451803448148558,
@@ -3331,7 +3566,7 @@
 "seg_art": 2174,
 "seg_sent": 2509,
 "seg_nat_art": 2174,
-"seg_strip_art": 2174,
+"seg_strip_art": null,
 "chars": 135435,
 "utf16": 135435,
 "utf8": 249902,
@@ -3352,9 +3587,9 @@
 "ratio_sent": 1.975494071146245,
 "ratio_art": 2.0308411214953273,
 "ratio_nat_art": 2.0308411214953273,
-"ratio_strip_art": 2.0308411214953273,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.01281891358423281,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8445541194523135,
@@ -3396,7 +3631,7 @@
 "seg_art": 2173,
 "seg_sent": 2499,
 "seg_nat_art": 2173,
-"seg_strip_art": 2173,
+"seg_strip_art": null,
 "chars": 135552,
 "utf16": 135552,
 "utf8": 250040,
@@ -3414,9 +3649,9 @@
 "script": "Latn",
 "speakers": 3674275,
 "weight": 3674275,
-"ratio_sent": 1.9889328063241107,
-"ratio_art": 2.02803738317757,
-"ratio_nat_art": 2.02803738317757,
+"ratio_sent": 1.9897233201581028,
+"ratio_art": 2.0299065420560747,
+"ratio_nat_art": 2.0299065420560747,
 "ratio_strip_art": 1.9551401869158878,
 "ucs2_frac": 1,
 "strip_altered_frac": 0.20004065867046147,
@@ -3458,9 +3693,9 @@
 ]
 ],
 "tables": null,
-"seg_art": 2170,
-"seg_sent": 2516,
-"seg_nat_art": 2170,
+"seg_art": 2172,
+"seg_sent": 2517,
+"seg_nat_art": 2172,
 "seg_strip_art": 2092,
 "chars": 135280,
 "utf16": 135280,
@@ -3468,70 +3703,10 @@
 "seg_codec_art": 526,
 "seg_codec_sent": 1016,
 "ratio_codec_art": 0.491588785046729,
-"codec_saving_art": 0.7576036866359447,
+"codec_saving_art": 0.7578268876611418,
 "model_gz_bytes": 905313,
 "roundtrip_fail": 0,
 "codec_chars_art": 61526
-},
-{
-"code": "ory_Orya",
-"name": "Odia",
-"script": "Orya",
-"speakers": 45092160,
-"weight": 45092160,
-"ratio_sent": 1.9778656126482212,
-"ratio_art": 2.0233644859813085,
-"ratio_nat_art": 1.4878504672897197,
-"ratio_strip_art": 1.4317757009345795,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.3139236220993987,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8397226239477881,
-"triggers": [
-[
-"ା",
-10449
-],
-[
-"୍",
-10308
-],
-[
-"ର",
-9370
-],
-[
-"ି",
-8623
-],
-[
-"କ",
-6140
-],
-[
-"େ",
-4981
-],
-[
-"ବ",
-4579
-],
-[
-"ନ",
-4239
-]
-],
-"tables": {
-"Oriya/Oriya": 158
-},
-"seg_art": 2165,
-"seg_sent": 2502,
-"seg_nat_art": 1592,
-"seg_strip_art": 1532,
-"chars": 134835,
-"utf16": 134835,
-"utf8": 361283
 },
 {
 "code": "ukr_Cyrl",
@@ -3542,9 +3717,9 @@
 "ratio_sent": 1.9731225296442687,
 "ratio_art": 2.022429906542056,
 "ratio_nat_art": 2.022429906542056,
-"ratio_strip_art": 2.022429906542056,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.014434346646158851,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8269096370314196,
@@ -3586,10 +3761,86 @@
 "seg_art": 2164,
 "seg_sent": 2496,
 "seg_nat_art": 2164,
-"seg_strip_art": 2164,
+"seg_strip_art": null,
 "chars": 134502,
 "utf16": 134502,
-"utf8": 245726
+"utf8": 245726,
+"seg_codec_art": 544,
+"seg_codec_sent": 1018,
+"ratio_codec_art": 0.508411214953271,
+"codec_saving_art": 0.7486136783733826,
+"model_gz_bytes": 774840,
+"roundtrip_fail": 0,
+"codec_chars_art": 63759
+},
+{
+"code": "mar_Deva",
+"name": "Marathi",
+"script": "Deva",
+"speakers": 98639100,
+"weight": 98639100,
+"ratio_sent": 1.9715415019762845,
+"ratio_art": 2.0177570093457944,
+"ratio_nat_art": 1.1168224299065421,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8346591420766668,
+"triggers": [
+[
+"ा",
+13183
+],
+[
+"्",
+8968
+],
+[
+"र",
+6287
+],
+[
+"े",
+5965
+],
+[
+"त",
+5668
+],
+[
+"य",
+5075
+],
+[
+"क",
+4733
+],
+[
+"ी",
+4240
+]
+],
+"tables": {
+"Hindi/Hindi": 48,
+"Hindi/Bengali": 91,
+"Hindi/Default": 112
+},
+"seg_art": 2159,
+"seg_sent": 2494,
+"seg_nat_art": 1195,
+"seg_strip_art": null,
+"chars": 133252,
+"utf16": 133252,
+"utf8": 355696,
+"seg_codec_art": 561,
+"seg_codec_sent": 1019,
+"ratio_codec_art": 0.5242990654205607,
+"codec_saving_art": 0.7401574803149606,
+"model_gz_bytes": 642689,
+"roundtrip_fail": 0,
+"codec_chars_art": 66031
 },
 {
 "code": "ibo_Latn",
@@ -3857,151 +4108,17 @@
 "codec_chars_art": 56103
 },
 {
-"code": "mar_Deva",
-"name": "Marathi",
-"script": "Deva",
-"speakers": 98639100,
-"weight": 98639100,
-"ratio_sent": 1.9620553359683794,
-"ratio_art": 2.0037383177570094,
-"ratio_nat_art": 1.1158878504672898,
-"ratio_strip_art": 1.3878504672897196,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.32751916287887267,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8346591420766668,
-"triggers": [
-[
-"ा",
-13183
-],
-[
-"्",
-8968
-],
-[
-"र",
-6287
-],
-[
-"े",
-5965
-],
-[
-"त",
-5668
-],
-[
-"य",
-5075
-],
-[
-"क",
-4733
-],
-[
-"ी",
-4240
-]
-],
-"tables": {
-"Hindi/Hindi": 48,
-"Hindi/Bengali": 91,
-"Hindi/Default": 112
-},
-"seg_art": 2144,
-"seg_sent": 2482,
-"seg_nat_art": 1194,
-"seg_strip_art": 1485,
-"chars": 133252,
-"utf16": 133252,
-"utf8": 355696,
-"seg_codec_art": 561,
-"seg_codec_sent": 1019,
-"ratio_codec_art": 0.5242990654205607,
-"codec_saving_art": 0.738339552238806,
-"model_gz_bytes": 642689,
-"roundtrip_fail": 0,
-"codec_chars_art": 66031
-},
-{
-"code": "bak_Cyrl",
-"name": "Bashkir",
-"script": "Cyrl",
-"speakers": 1830673,
-"weight": 1830673,
-"ratio_sent": 1.9557312252964427,
-"ratio_art": 2.000934579439252,
-"ratio_nat_art": 2.000934579439252,
-"ratio_strip_art": 2.000934579439252,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.015562721124994402,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8363741434822092,
-"triggers": [
-[
-"а",
-12598
-],
-[
-"н",
-7576
-],
-[
-"р",
-7290
-],
-[
-"ә",
-6900
-],
-[
-"е",
-6703
-],
-[
-"л",
-6639
-],
-[
-"ы",
-6635
-],
-[
-"т",
-6112
-]
-],
-"tables": null,
-"seg_art": 2141,
-"seg_sent": 2474,
-"seg_nat_art": 2141,
-"seg_strip_art": 2141,
-"chars": 133243,
-"utf16": 133243,
-"utf8": 244688,
-"seg_codec_art": 517,
-"seg_codec_sent": 1016,
-"ratio_codec_art": 0.48317757009345796,
-"codec_saving_art": 0.7585240541802896,
-"model_gz_bytes": 806192,
-"roundtrip_fail": 0,
-"codec_chars_art": 59885
-},
-{
 "code": "pan_Guru",
 "name": "Punjabi",
 "script": "Guru",
 "speakers": 219603181,
 "weight": 219603181,
-"ratio_sent": 1.9509881422924902,
-"ratio_art": 1.997196261682243,
+"ratio_sent": 1.9557312252964427,
+"ratio_art": 2.006542056074766,
 "ratio_nat_art": 1.030841121495327,
-"ratio_strip_art": 1.4327102803738319,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.3079145728643216,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7884965635094925,
@@ -4044,13 +4161,154 @@
 "Punjabi/Gujarati": 36,
 "Punjabi/Bengali": 1
 },
-"seg_art": 2137,
-"seg_sent": 2468,
+"seg_art": 2147,
+"seg_sent": 2474,
 "seg_nat_art": 1103,
-"seg_strip_art": 1533,
+"seg_strip_art": null,
 "chars": 133421,
 "utf16": 133421,
-"utf8": 343826
+"utf8": 343826,
+"seg_codec_art": 538,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.502803738317757,
+"codec_saving_art": 0.7494177922682813,
+"model_gz_bytes": 637981,
+"roundtrip_fail": 0,
+"codec_chars_art": 63334
+},
+{
+"code": "tel_Telu",
+"name": "Telugu",
+"script": "Telu",
+"speakers": 101457360,
+"weight": 101457360,
+"ratio_sent": 1.9462450592885376,
+"ratio_art": 2.005607476635514,
+"ratio_nat_art": 1.391588785046729,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8346013918451761,
+"triggers": [
+[
+"్",
+10134
+],
+[
+"ి",
+9096
+],
+[
+"ా",
+7600
+],
+[
+"ు",
+6654
+],
+[
+"ర",
+6577
+],
+[
+"న",
+6039
+],
+[
+"ం",
+5322
+],
+[
+"ల",
+5167
+]
+],
+"tables": {
+"Telugu/Bengali": 79,
+"Telugu/Default": 75,
+"Telugu/Telugu": 21
+},
+"seg_art": 2146,
+"seg_sent": 2462,
+"seg_nat_art": 1489,
+"seg_strip_art": null,
+"chars": 132486,
+"utf16": 132486,
+"utf8": 353630,
+"seg_codec_art": 556,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.5196261682242991,
+"codec_saving_art": 0.7409133271202237,
+"model_gz_bytes": 667099,
+"roundtrip_fail": 0,
+"codec_chars_art": 65567
+},
+{
+"code": "bak_Cyrl",
+"name": "Bashkir",
+"script": "Cyrl",
+"speakers": 1830673,
+"weight": 1830673,
+"ratio_sent": 1.9557312252964427,
+"ratio_art": 2.000934579439252,
+"ratio_nat_art": 2.000934579439252,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8363741434822092,
+"triggers": [
+[
+"а",
+12598
+],
+[
+"н",
+7576
+],
+[
+"р",
+7290
+],
+[
+"ә",
+6900
+],
+[
+"е",
+6703
+],
+[
+"л",
+6639
+],
+[
+"ы",
+6635
+],
+[
+"т",
+6112
+]
+],
+"tables": null,
+"seg_art": 2141,
+"seg_sent": 2474,
+"seg_nat_art": 2141,
+"seg_strip_art": null,
+"chars": 133243,
+"utf16": 133243,
+"utf8": 244688,
+"seg_codec_art": 517,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.48317757009345796,
+"codec_saving_art": 0.7585240541802896,
+"model_gz_bytes": 806192,
+"roundtrip_fail": 0,
+"codec_chars_art": 59885
 },
 {
 "code": "grn_Latn",
@@ -4128,9 +4386,9 @@
 "ratio_sent": 1.949407114624506,
 "ratio_art": 1.9953271028037383,
 "ratio_nat_art": 1.9953271028037383,
-"ratio_strip_art": 1.9953271028037383,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.00735733046800382,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.83605056833102,
@@ -4172,72 +4430,17 @@
 "seg_art": 2135,
 "seg_sent": 2466,
 "seg_nat_art": 2135,
-"seg_strip_art": 2135,
+"seg_strip_art": null,
 "chars": 133285,
 "utf16": 133285,
-"utf8": 244721
-},
-{
-"code": "tel_Telu",
-"name": "Telugu",
-"script": "Telu",
-"speakers": 101457360,
-"weight": 101457360,
-"ratio_sent": 1.9415019762845849,
-"ratio_art": 1.9925233644859812,
-"ratio_nat_art": 1.3878504672897196,
-"ratio_strip_art": 1.3271028037383177,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.35634177101162057,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8346013918451761,
-"triggers": [
-[
-"్",
-10134
-],
-[
-"ి",
-9096
-],
-[
-"ా",
-7600
-],
-[
-"ు",
-6654
-],
-[
-"ర",
-6577
-],
-[
-"న",
-6039
-],
-[
-"ం",
-5322
-],
-[
-"ల",
-5167
-]
-],
-"tables": {
-"Telugu/Bengali": 79,
-"Telugu/Default": 75,
-"Telugu/Telugu": 21
-},
-"seg_art": 2132,
-"seg_sent": 2456,
-"seg_nat_art": 1485,
-"seg_strip_art": 1420,
-"chars": 132486,
-"utf16": 132486,
-"utf8": 353630
+"utf8": 244721,
+"seg_codec_art": 516,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4822429906542056,
+"codec_saving_art": 0.7583138173302107,
+"model_gz_bytes": 792453,
+"roundtrip_fail": 0,
+"codec_chars_art": 59617
 },
 {
 "code": "aka_Latn",
@@ -4305,6 +4508,76 @@
 "codec_chars_art": 53863
 },
 {
+"code": "hin_Deva",
+"name": "Hindi",
+"script": "Deva",
+"speakers": 581727614,
+"weight": 581727614,
+"ratio_sent": 1.9399209486166007,
+"ratio_art": 1.980373831775701,
+"ratio_nat_art": 0.9990654205607477,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7846609244947627,
+"triggers": [
+[
+"ा",
+8347
+],
+[
+"क",
+7483
+],
+[
+"े",
+6702
+],
+[
+"र",
+6628
+],
+[
+"्",
+4779
+],
+[
+"स",
+4554
+],
+[
+"ि",
+4278
+],
+[
+"न",
+4203
+]
+],
+"tables": {
+"Hindi/Gujarati": 141,
+"Hindi/Bengali": 38,
+"Hindi/Hindi": 79,
+"Hindi/Default": 18
+},
+"seg_art": 2119,
+"seg_sent": 2454,
+"seg_nat_art": 1069,
+"seg_strip_art": null,
+"chars": 131077,
+"utf16": 131077,
+"utf8": 336776,
+"seg_codec_art": 538,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.502803738317757,
+"codec_saving_art": 0.7461066540821142,
+"model_gz_bytes": 631323,
+"roundtrip_fail": 0,
+"codec_chars_art": 62931
+},
+{
 "code": "slk_Latn",
 "name": "Slovak",
 "script": "Latn",
@@ -4360,7 +4633,14 @@
 "seg_strip_art": 1026,
 "chars": 131710,
 "utf16": 131710,
-"utf8": 143365
+"utf8": 143365,
+"seg_codec_art": 525,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.49065420560747663,
+"codec_saving_art": 0.7520075578649031,
+"model_gz_bytes": 931306,
+"roundtrip_fail": 0,
+"codec_chars_art": 60941
 },
 {
 "code": "umb_Latn",
@@ -4421,7 +4701,14 @@
 "seg_strip_art": 1074,
 "chars": 134756,
 "utf16": 134756,
-"utf8": 136574
+"utf8": 136574,
+"seg_codec_art": 439,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4102803738317757,
+"codec_saving_art": 0.7925330812854442,
+"model_gz_bytes": 846002,
+"roundtrip_fail": 0,
+"codec_chars_art": 48320
 },
 {
 "code": "dyu_Latn",
@@ -4546,7 +4833,79 @@
 "seg_strip_art": 1074,
 "chars": 133256,
 "utf16": 133256,
-"utf8": 137877
+"utf8": 137877,
+"seg_codec_art": 482,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4504672897196262,
+"codec_saving_art": 0.771780303030303,
+"model_gz_bytes": 871636,
+"roundtrip_fail": 0,
+"codec_chars_art": 55633
+},
+{
+"code": "sin_Sinh",
+"name": "Sinhala",
+"script": "Sinh",
+"speakers": 14948168,
+"weight": 14948168,
+"ratio_sent": 1.9288537549407114,
+"ratio_art": 1.9728971962616821,
+"ratio_nat_art": 1.9728971962616821,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8198199572779982,
+"triggers": [
+[
+"්",
+9632
+],
+[
+"ි",
+7623
+],
+[
+"න",
+7306
+],
+[
+"ව",
+6371
+],
+[
+"ය",
+5587
+],
+[
+"ක",
+5226
+],
+[
+"ර",
+5126
+],
+[
+"ා",
+5048
+]
+],
+"tables": null,
+"seg_art": 2111,
+"seg_sent": 2440,
+"seg_nat_art": 2111,
+"seg_strip_art": null,
+"chars": 131080,
+"utf16": 131080,
+"utf8": 346006,
+"seg_codec_art": 550,
+"seg_codec_sent": 1018,
+"ratio_codec_art": 0.514018691588785,
+"codec_saving_art": 0.7394599715774515,
+"model_gz_bytes": 637416,
+"roundtrip_fail": 0,
+"codec_chars_art": 65018
 },
 {
 "code": "bos_Latn",
@@ -4679,132 +5038,69 @@
 "codec_chars_art": 52150
 },
 {
-"code": "hin_Deva",
-"name": "Hindi",
-"script": "Deva",
-"speakers": 581727614,
-"weight": 581727614,
-"ratio_sent": 1.9375494071146244,
-"ratio_art": 1.969158878504673,
-"ratio_nat_art": 0.9990654205607477,
-"ratio_strip_art": 1.4093457943925234,
+"code": "lao_Laoo",
+"name": "Lao",
+"script": "Laoo",
+"speakers": 5487956,
+"weight": 5487956,
+"ratio_sent": 1.915415019762846,
+"ratio_art": 1.9635514018691589,
+"ratio_nat_art": 1.9635514018691589,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.3065868263473054,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
-"trigger_char_frac": 0.7846609244947627,
+"trigger_char_frac": 0.8852238484718037,
 "triggers": [
 [
-"ा",
-8347
+"າ",
+8907
 ],
 [
-"क",
-7483
+"ນ",
+8804
 ],
 [
-"े",
-6702
+"່",
+6270
 ],
 [
-"र",
-6628
+"ກ",
+5603
 ],
 [
-"्",
-4779
+"ງ",
+4766
 ],
 [
-"स",
-4554
+"ດ",
+4661
 ],
 [
-"ि",
-4278
+"ັ",
+4248
 ],
 [
-"न",
-4203
-]
-],
-"tables": {
-"Hindi/Gujarati": 141,
-"Hindi/Bengali": 38,
-"Hindi/Hindi": 79,
-"Hindi/Default": 18
-},
-"seg_art": 2107,
-"seg_sent": 2451,
-"seg_nat_art": 1069,
-"seg_strip_art": 1508,
-"chars": 131077,
-"utf16": 131077,
-"utf8": 336776,
-"seg_codec_art": 538,
-"seg_codec_sent": 1015,
-"ratio_codec_art": 0.502803738317757,
-"codec_saving_art": 0.7446606549596583,
-"model_gz_bytes": 631323,
-"roundtrip_fail": 0,
-"codec_chars_art": 62931
-},
-{
-"code": "sin_Sinh",
-"name": "Sinhala",
-"script": "Sinh",
-"speakers": 14948168,
-"weight": 14948168,
-"ratio_sent": 1.924901185770751,
-"ratio_art": 1.9644859813084112,
-"ratio_nat_art": 1.9644859813084112,
-"ratio_strip_art": 1.466355140186916,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.27977938108352113,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8198199572779982,
-"triggers": [
-[
-"්",
-9632
-],
-[
-"ි",
-7623
-],
-[
-"න",
-7306
-],
-[
-"ව",
-6371
-],
-[
-"ය",
-5587
-],
-[
-"ක",
-5226
-],
-[
-"ර",
-5126
-],
-[
-"ා",
-5048
+"້",
+4196
 ]
 ],
 "tables": null,
-"seg_art": 2102,
-"seg_sent": 2435,
-"seg_nat_art": 2102,
-"seg_strip_art": 1569,
-"chars": 131080,
-"utf16": 131080,
-"utf8": 346006
+"seg_art": 2101,
+"seg_sent": 2423,
+"seg_nat_art": 2101,
+"seg_strip_art": null,
+"chars": 130088,
+"utf16": 130088,
+"utf8": 360393,
+"seg_codec_art": 595,
+"seg_codec_sent": 1022,
+"ratio_codec_art": 0.5560747663551402,
+"codec_saving_art": 0.7168015230842456,
+"model_gz_bytes": 728901,
+"roundtrip_fail": 0,
+"codec_chars_art": 69597
 },
 {
 "code": "srp_Cyrl",
@@ -4815,9 +5111,9 @@
 "ratio_sent": 1.9296442687747035,
 "ratio_art": 1.9616822429906542,
 "ratio_nat_art": 1.9616822429906542,
-"ratio_strip_art": 1.9616822429906542,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 1.5206928276522784e-05,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8163898828638713,
@@ -4859,10 +5155,17 @@
 "seg_art": 2099,
 "seg_sent": 2441,
 "seg_nat_art": 2099,
-"seg_strip_art": 2099,
+"seg_strip_art": null,
 "chars": 130788,
 "utf16": 130788,
-"utf8": 237564
+"utf8": 237564,
+"seg_codec_art": 518,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.48411214953271026,
+"codec_saving_art": 0.7532158170557408,
+"model_gz_bytes": 728004,
+"roundtrip_fail": 0,
+"codec_chars_art": 60409
 },
 {
 "code": "lit_Latn",
@@ -5065,71 +5368,6 @@
 "codec_chars_art": 51707
 },
 {
-"code": "lao_Laoo",
-"name": "Lao",
-"script": "Laoo",
-"speakers": 5487956,
-"weight": 5487956,
-"ratio_sent": 1.9130434782608696,
-"ratio_art": 1.9588785046728971,
-"ratio_nat_art": 1.9588785046728971,
-"ratio_strip_art": 1.5532710280373832,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.21133015846322017,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8852238484718037,
-"triggers": [
-[
-"າ",
-8907
-],
-[
-"ນ",
-8804
-],
-[
-"່",
-6270
-],
-[
-"ກ",
-5603
-],
-[
-"ງ",
-4766
-],
-[
-"ດ",
-4661
-],
-[
-"ັ",
-4248
-],
-[
-"້",
-4196
-]
-],
-"tables": null,
-"seg_art": 2096,
-"seg_sent": 2420,
-"seg_nat_art": 2096,
-"seg_strip_art": 1662,
-"chars": 130088,
-"utf16": 130088,
-"utf8": 360393,
-"seg_codec_art": 595,
-"seg_codec_sent": 1022,
-"ratio_codec_art": 0.5560747663551402,
-"codec_saving_art": 0.7161259541984732,
-"model_gz_bytes": 728901,
-"roundtrip_fail": 0,
-"codec_chars_art": 69597
-},
-{
 "code": "slv_Latn",
 "name": "Slovenian",
 "script": "Latn",
@@ -5185,7 +5423,82 @@
 "seg_strip_art": 1021,
 "chars": 130855,
 "utf16": 130855,
-"utf8": 133957
+"utf8": 133957,
+"seg_codec_art": 486,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4542056074766355,
+"codec_saving_art": 0.7680190930787589,
+"model_gz_bytes": 886715,
+"roundtrip_fail": 0,
+"codec_chars_art": 55965
+},
+{
+"code": "ben_Beng",
+"name": "Bangla",
+"script": "Beng",
+"speakers": 279893704,
+"weight": 279893704,
+"ratio_sent": 1.906719367588933,
+"ratio_art": 1.9514018691588786,
+"ratio_nat_art": 1.9177570093457943,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8354566730211869,
+"triggers": [
+[
+"া",
+9982
+],
+[
+"র",
+9430
+],
+[
+"ে",
+8316
+],
+[
+"্",
+7619
+],
+[
+"ি",
+6492
+],
+[
+"ন",
+5070
+],
+[
+"ক",
+4979
+],
+[
+"ব",
+4147
+]
+],
+"tables": {
+"Bengali/Gujarati": 12,
+"Bengali/Bengali": 1
+},
+"seg_art": 2088,
+"seg_sent": 2412,
+"seg_nat_art": 2052,
+"seg_strip_art": null,
+"chars": 129042,
+"utf16": 129042,
+"utf8": 344660,
+"seg_codec_art": 549,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.5130841121495328,
+"codec_saving_art": 0.7370689655172413,
+"model_gz_bytes": 630229,
+"roundtrip_fail": 0,
+"codec_chars_art": 63972
 },
 {
 "code": "kmr_Latn",
@@ -5318,6 +5631,74 @@
 "codec_chars_art": 55681
 },
 {
+"code": "mai_Deva",
+"name": "Maithili",
+"script": "Deva",
+"speakers": 20333024,
+"weight": 20333024,
+"ratio_sent": 1.8988142292490118,
+"ratio_art": 1.9504672897196262,
+"ratio_nat_art": 0.9850467289719627,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7953739267525523,
+"triggers": [
+[
+"क",
+7825
+],
+[
+"ा",
+7678
+],
+[
+"र",
+6444
+],
+[
+"ि",
+5864
+],
+[
+"्",
+5248
+],
+[
+"स",
+4787
+],
+[
+"े",
+4602
+],
+[
+"ल",
+4040
+]
+],
+"tables": {
+"Hindi/Gujarati": 223,
+"Hindi/Hindi": 55
+},
+"seg_art": 2087,
+"seg_sent": 2402,
+"seg_nat_art": 1054,
+"seg_strip_art": null,
+"chars": 129397,
+"utf16": 129397,
+"utf8": 335232,
+"seg_codec_art": 534,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.49906542056074765,
+"codec_saving_art": 0.7441303306181122,
+"model_gz_bytes": 634381,
+"roundtrip_fail": 0,
+"codec_chars_art": 62687
+},
+{
 "code": "isl_Latn",
 "name": "Icelandic",
 "script": "Latn",
@@ -5383,142 +5764,6 @@
 "codec_chars_art": 56684
 },
 {
-"code": "ben_Beng",
-"name": "Bangla",
-"script": "Beng",
-"speakers": 279893704,
-"weight": 279893704,
-"ratio_sent": 1.9019762845849801,
-"ratio_art": 1.9457943925233645,
-"ratio_nat_art": 1.9130841121495328,
-"ratio_strip_art": 1.3897196261682243,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.31366971217644635,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8354566730211869,
-"triggers": [
-[
-"া",
-9982
-],
-[
-"র",
-9430
-],
-[
-"ে",
-8316
-],
-[
-"্",
-7619
-],
-[
-"ি",
-6492
-],
-[
-"ন",
-5070
-],
-[
-"ক",
-4979
-],
-[
-"ব",
-4147
-]
-],
-"tables": {
-"Bengali/Gujarati": 12,
-"Bengali/Bengali": 1
-},
-"seg_art": 2082,
-"seg_sent": 2406,
-"seg_nat_art": 2047,
-"seg_strip_art": 1487,
-"chars": 129042,
-"utf16": 129042,
-"utf8": 344660,
-"seg_codec_art": 549,
-"seg_codec_sent": 1015,
-"ratio_codec_art": 0.5130841121495328,
-"codec_saving_art": 0.7363112391930835,
-"model_gz_bytes": 630229,
-"roundtrip_fail": 0,
-"codec_chars_art": 63972
-},
-{
-"code": "mai_Deva",
-"name": "Maithili",
-"script": "Deva",
-"speakers": 20333024,
-"weight": 20333024,
-"ratio_sent": 1.8948616600790513,
-"ratio_art": 1.9439252336448598,
-"ratio_nat_art": 0.9850467289719627,
-"ratio_strip_art": 1.4757009345794392,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.2671341238633571,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.7953739267525523,
-"triggers": [
-[
-"क",
-7825
-],
-[
-"ा",
-7678
-],
-[
-"र",
-6444
-],
-[
-"ि",
-5864
-],
-[
-"्",
-5248
-],
-[
-"स",
-4787
-],
-[
-"े",
-4602
-],
-[
-"ल",
-4040
-]
-],
-"tables": {
-"Hindi/Gujarati": 223,
-"Hindi/Hindi": 55
-},
-"seg_art": 2080,
-"seg_sent": 2397,
-"seg_nat_art": 1054,
-"seg_strip_art": 1579,
-"chars": 129397,
-"utf16": 129397,
-"utf8": 335232,
-"seg_codec_art": 534,
-"seg_codec_sent": 1016,
-"ratio_codec_art": 0.49906542056074765,
-"codec_saving_art": 0.7432692307692308,
-"model_gz_bytes": 634381,
-"roundtrip_fail": 0,
-"codec_chars_art": 62687
-},
-{
 "code": "urd_Arab",
 "name": "Urdu",
 "script": "Arab",
@@ -5527,9 +5772,9 @@
 "ratio_sent": 1.907509881422925,
 "ratio_art": 1.9429906542056075,
 "ratio_nat_art": 1.9271028037383178,
-"ratio_strip_art": 1.9420560747663551,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.014971411951105634,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.782508967194692,
@@ -5573,10 +5818,157 @@
 "seg_art": 2079,
 "seg_sent": 2413,
 "seg_nat_art": 2062,
-"seg_strip_art": 2078,
+"seg_strip_art": null,
 "chars": 129918,
 "utf16": 129918,
-"utf8": 231581
+"utf8": 231581,
+"seg_codec_art": 496,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4635514018691589,
+"codec_saving_art": 0.7614237614237614,
+"model_gz_bytes": 746778,
+"roundtrip_fail": 0,
+"codec_chars_art": 57680
+},
+{
+"code": "san_Deva",
+"name": "Sanskrit",
+"script": "Deva",
+"speakers": 16910,
+"weight": 16910,
+"ratio_sent": 1.8861660079051383,
+"ratio_art": 1.9411214953271028,
+"ratio_nat_art": 0.997196261682243,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8505869797225186,
+"triggers": [
+[
+"्",
+12946
+],
+[
+"ा",
+8472
+],
+[
+"त",
+7664
+],
+[
+"र",
+6311
+],
+[
+"ि",
+5977
+],
+[
+"य",
+5357
+],
+[
+"न",
+5290
+],
+[
+"स",
+4757
+]
+],
+"tables": {
+"Hindi/Hindi": 44,
+"Hindi/Gujarati": 226,
+"Hindi/Bengali": 1,
+"Hindi/Default": 2
+},
+"seg_art": 2077,
+"seg_sent": 2386,
+"seg_nat_art": 1067,
+"seg_strip_art": null,
+"chars": 128369,
+"utf16": 128369,
+"utf8": 346745,
+"seg_codec_art": 564,
+"seg_codec_sent": 1019,
+"ratio_codec_art": 0.5271028037383177,
+"codec_saving_art": 0.7284545016851227,
+"model_gz_bytes": 655792,
+"roundtrip_fail": 0,
+"codec_chars_art": 65931
+},
+{
+"code": "bho_Deva",
+"name": "Bhojpuri",
+"script": "Deva",
+"speakers": 34639016,
+"weight": 34639016,
+"ratio_sent": 1.908300395256917,
+"ratio_art": 1.9401869158878504,
+"ratio_nat_art": 0.9607476635514018,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.776990889020181,
+"triggers": [
+[
+"ा",
+9087
+],
+[
+"े",
+8512
+],
+[
+"क",
+7340
+],
+[
+"र",
+7021
+],
+[
+"ल",
+4829
+],
+[
+"स",
+4553
+],
+[
+"न",
+4426
+],
+[
+"्",
+3797
+]
+],
+"tables": {
+"Hindi/Bengali": 107,
+"Hindi/Default": 38,
+"Hindi/Hindi": 101,
+"Hindi/Gujarati": 33
+},
+"seg_art": 2076,
+"seg_sent": 2414,
+"seg_nat_art": 1028,
+"seg_strip_art": null,
+"chars": 128636,
+"utf16": 128636,
+"utf8": 328531,
+"seg_codec_art": 546,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.5102803738317757,
+"codec_saving_art": 0.7369942196531791,
+"model_gz_bytes": 648754,
+"roundtrip_fail": 0,
+"codec_chars_art": 63508
 },
 {
 "code": "hrv_Latn",
@@ -5652,9 +6044,9 @@
 "ratio_sent": 1.9043478260869566,
 "ratio_art": 1.9355140186915887,
 "ratio_nat_art": 1.9355140186915887,
-"ratio_strip_art": 1.9355140186915887,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.010655984905310207,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8381938935809498,
@@ -5696,7 +6088,7 @@
 "seg_art": 2071,
 "seg_sent": 2409,
 "seg_nat_art": 2071,
-"seg_strip_art": 2071,
+"seg_strip_art": null,
 "chars": 128586,
 "utf16": 128586,
 "utf8": 236368,
@@ -5766,140 +6158,82 @@
 "seg_strip_art": 1102,
 "chars": 142642,
 "utf16": 142642,
-"utf8": 147347
+"utf8": 147347,
+"seg_codec_art": 444,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.41495327102803736,
+"codec_saving_art": 0.7854035766070565,
+"model_gz_bytes": 811343,
+"roundtrip_fail": 0,
+"codec_chars_art": 49113
 },
 {
-"code": "bho_Deva",
-"name": "Bhojpuri",
+"code": "awa_Deva",
+"name": "Awadhi",
 "script": "Deva",
-"speakers": 34639016,
-"weight": 34639016,
-"ratio_sent": 1.900395256916996,
-"ratio_art": 1.9308411214953272,
-"ratio_nat_art": 0.9607476635514018,
-"ratio_strip_art": 1.4439252336448598,
+"speakers": 27458163,
+"weight": 27458163,
+"ratio_sent": 1.8893280632411067,
+"ratio_art": 1.9271028037383178,
+"ratio_nat_art": 0.9850467289719627,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.27674926494987767,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
-"trigger_char_frac": 0.776990889020181,
+"trigger_char_frac": 0.7891718999882982,
 "triggers": [
 [
 "ा",
-9087
-],
-[
-"े",
-8512
+11049
 ],
 [
 "क",
-7340
+7594
 ],
 [
 "र",
-7021
-],
-[
-"ल",
-4829
-],
-[
-"स",
-4553
-],
-[
-"न",
-4426
+7098
 ],
 [
 "्",
-3797
-]
-],
-"tables": {
-"Hindi/Bengali": 107,
-"Hindi/Default": 38,
-"Hindi/Hindi": 101,
-"Hindi/Gujarati": 33
-},
-"seg_art": 2066,
-"seg_sent": 2404,
-"seg_nat_art": 1028,
-"seg_strip_art": 1545,
-"chars": 128636,
-"utf16": 128636,
-"utf8": 328531,
-"seg_codec_art": 546,
-"seg_codec_sent": 1017,
-"ratio_codec_art": 0.5102803738317757,
-"codec_saving_art": 0.7357212003872217,
-"model_gz_bytes": 648754,
-"roundtrip_fail": 0,
-"codec_chars_art": 63508
-},
-{
-"code": "san_Deva",
-"name": "Sanskrit",
-"script": "Deva",
-"speakers": 16910,
-"weight": 16910,
-"ratio_sent": 1.8806324110671937,
-"ratio_art": 1.9299065420560748,
-"ratio_nat_art": 0.997196261682243,
-"ratio_strip_art": 1.3289719626168224,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.33382380273836815,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8505869797225186,
-"triggers": [
-[
-"्",
-12946
-],
-[
-"ा",
-8472
-],
-[
-"त",
-7664
-],
-[
-"र",
-6311
+4782
 ],
 [
 "ि",
-5977
-],
-[
-"य",
-5357
+4208
 ],
 [
 "न",
-5290
+4202
 ],
 [
 "स",
-4757
+4135
+],
+[
+"े",
+3863
 ]
 ],
 "tables": {
-"Hindi/Hindi": 44,
-"Hindi/Gujarati": 226,
-"Hindi/Bengali": 1,
-"Hindi/Default": 2
+"Hindi/Hindi": 73,
+"Hindi/Gujarati": 204
 },
-"seg_art": 2065,
-"seg_sent": 2379,
-"seg_nat_art": 1067,
-"seg_strip_art": 1422,
-"chars": 128369,
-"utf16": 128369,
-"utf8": 346745
+"seg_art": 2062,
+"seg_sent": 2390,
+"seg_nat_art": 1054,
+"seg_strip_art": null,
+"chars": 128185,
+"utf16": 128185,
+"utf8": 330502,
+"seg_codec_art": 534,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.49906542056074765,
+"codec_saving_art": 0.7410281280310378,
+"model_gz_bytes": 623380,
+"roundtrip_fail": 0,
+"codec_chars_art": 62445
 },
 {
 "code": "twi_Latn",
@@ -5957,7 +6291,82 @@
 "seg_strip_art": 1115,
 "chars": 128620,
 "utf16": 128620,
-"utf8": 138081
+"utf8": 138081,
+"seg_codec_art": 464,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4336448598130841,
+"codec_saving_art": 0.7749757516973812,
+"model_gz_bytes": 853283,
+"roundtrip_fail": 0,
+"codec_chars_art": 52497
+},
+{
+"code": "npi_Deva",
+"name": "Nepali",
+"script": "Deva",
+"speakers": 21735357,
+"weight": 21735357,
+"ratio_sent": 1.8822134387351779,
+"ratio_art": 1.922429906542056,
+"ratio_nat_art": 1.155140186915888,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8362213659251554,
+"triggers": [
+[
+"ा",
+10216
+],
+[
+"्",
+9311
+],
+[
+"र",
+8695
+],
+[
+"न",
+6294
+],
+[
+"क",
+5719
+],
+[
+"ि",
+5153
+],
+[
+"स",
+3925
+],
+[
+"ो",
+3649
+]
+],
+"tables": {
+"Hindi/Gujarati": 228,
+"Hindi/Hindi": 1
+},
+"seg_art": 2057,
+"seg_sent": 2381,
+"seg_nat_art": 1236,
+"seg_strip_art": null,
+"chars": 126903,
+"utf16": 126903,
+"utf8": 339139,
+"seg_codec_art": 529,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.49439252336448597,
+"codec_saving_art": 0.7428293631502187,
+"model_gz_bytes": 643129,
+"roundtrip_fail": 0,
+"codec_chars_art": 62355
 },
 {
 "code": "ewe_Latn",
@@ -6025,72 +6434,209 @@
 "codec_chars_art": 50376
 },
 {
-"code": "awa_Deva",
-"name": "Awadhi",
-"script": "Deva",
-"speakers": 27458163,
-"weight": 27458163,
-"ratio_sent": 1.8822134387351779,
-"ratio_art": 1.9177570093457943,
-"ratio_nat_art": 0.9850467289719627,
-"ratio_strip_art": 1.4383177570093457,
+"code": "guj_Gujr",
+"name": "Gujarati",
+"script": "Gujr",
+"speakers": 65626183,
+"weight": 65626183,
+"ratio_sent": 1.8877470355731225,
+"ratio_art": 1.9140186915887851,
+"ratio_nat_art": 0.9504672897196261,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.2760753313182981,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
-"trigger_char_frac": 0.7891718999882982,
+"trigger_char_frac": 0.8092639172322149,
 "triggers": [
 [
-"ा",
-11049
+"ા",
+10523
 ],
 [
-"क",
-7594
+"ે",
+7327
 ],
 [
-"र",
-7098
+"ર",
+6450
 ],
 [
-"्",
-4782
+"ન",
+6189
 ],
 [
-"ि",
-4208
+"્",
+5652
 ],
 [
-"न",
-4202
+"ક",
+4462
 ],
 [
-"स",
-4135
+"ી",
+4450
 ],
 [
-"े",
-3863
+"મ",
+3958
 ]
 ],
 "tables": {
-"Hindi/Hindi": 73,
-"Hindi/Gujarati": 204
+"Gujarati/Bengali": 141,
+"Gujarati/Default": 137,
+"Gujarati/Gujarati": 1
 },
-"seg_art": 2052,
-"seg_sent": 2381,
-"seg_nat_art": 1054,
-"seg_strip_art": 1539,
-"chars": 128185,
-"utf16": 128185,
-"utf8": 330502,
-"seg_codec_art": 534,
+"seg_art": 2048,
+"seg_sent": 2388,
+"seg_nat_art": 1017,
+"seg_strip_art": null,
+"chars": 126426,
+"utf16": 126426,
+"utf8": 331054,
+"seg_codec_art": 540,
 "seg_codec_sent": 1017,
-"ratio_codec_art": 0.49906542056074765,
-"codec_saving_art": 0.739766081871345,
-"model_gz_bytes": 623380,
+"ratio_codec_art": 0.5046728971962616,
+"codec_saving_art": 0.736328125,
+"model_gz_bytes": 639808,
 "roundtrip_fail": 0,
-"codec_chars_art": 62445
+"codec_chars_art": 63533
+},
+{
+"code": "hne_Deva",
+"name": "Chhattisgarhi",
+"script": "Deva",
+"speakers": 15500430,
+"weight": 15500430,
+"ratio_sent": 1.8695652173913044,
+"ratio_art": 1.9140186915887851,
+"ratio_nat_art": 1.1186915887850468,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7841382624244764,
+"triggers": [
+[
+"ा",
+7584
+],
+[
+"र",
+7223
+],
+[
+"क",
+6811
+],
+[
+"े",
+6213
+],
+[
+"्",
+4919
+],
+[
+"न",
+4677
+],
+[
+"ि",
+4385
+],
+[
+"म",
+4217
+]
+],
+"tables": {
+"Hindi/Gujarati": 186,
+"Hindi/Hindi": 49
+},
+"seg_art": 2048,
+"seg_sent": 2365,
+"seg_nat_art": 1197,
+"seg_strip_art": null,
+"chars": 126947,
+"utf16": 126947,
+"utf8": 326035,
+"seg_codec_art": 538,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.502803738317757,
+"codec_saving_art": 0.7373046875,
+"model_gz_bytes": 631622,
+"roundtrip_fail": 0,
+"codec_chars_art": 63652
+},
+{
+"code": "mag_Deva",
+"name": "Magahi",
+"script": "Deva",
+"speakers": 16909560,
+"weight": 16909560,
+"ratio_sent": 1.8798418972332016,
+"ratio_art": 1.9130841121495328,
+"ratio_nat_art": 0.9672897196261683,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7892077527335886,
+"triggers": [
+[
+"ा",
+7414
+],
+[
+"क",
+7338
+],
+[
+"े",
+7245
+],
+[
+"र",
+6719
+],
+[
+"्",
+4896
+],
+[
+"ल",
+4189
+],
+[
+"स",
+3954
+],
+[
+"ि",
+3808
+]
+],
+"tables": {
+"Hindi/Gujarati": 249,
+"Hindi/Hindi": 30
+},
+"seg_art": 2047,
+"seg_sent": 2378,
+"seg_nat_art": 1035,
+"seg_strip_art": null,
+"chars": 126665,
+"utf16": 126665,
+"utf8": 326592,
+"seg_codec_art": 525,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.49065420560747663,
+"codec_saving_art": 0.7435271128480703,
+"model_gz_bytes": 616556,
+"roundtrip_fail": 0,
+"codec_chars_art": 61696
 },
 {
 "code": "bam_Latn",
@@ -6226,6 +6772,136 @@
 "codec_chars_art": 55447
 },
 {
+"code": "tha_Thai",
+"name": "Thai",
+"script": "Thai",
+"speakers": 55936800,
+"weight": 55936800,
+"ratio_sent": 1.8798418972332016,
+"ratio_art": 1.9121495327102804,
+"ratio_nat_art": 1.9121495327102804,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9446550536987646,
+"triggers": [
+[
+"า",
+8625
+],
+[
+"น",
+7228
+],
+[
+"่",
+6058
+],
+[
+"ร",
+5873
+],
+[
+"ก",
+5379
+],
+[
+"อ",
+4984
+],
+[
+"ง",
+4876
+],
+[
+"เ",
+4614
+]
+],
+"tables": null,
+"seg_art": 2046,
+"seg_sent": 2378,
+"seg_nat_art": 2046,
+"seg_strip_art": null,
+"chars": 126353,
+"utf16": 126353,
+"utf8": 365063,
+"seg_codec_art": 616,
+"seg_codec_sent": 1022,
+"ratio_codec_art": 0.5757009345794393,
+"codec_saving_art": 0.6989247311827957,
+"model_gz_bytes": 684878,
+"roundtrip_fail": 0,
+"codec_chars_art": 72178
+},
+{
+"code": "yor_Latn",
+"name": "Yoruba",
+"script": "Latn",
+"speakers": 31761816,
+"weight": 31761816,
+"ratio_sent": 1.7612648221343874,
+"ratio_art": 1.911214953271028,
+"ratio_nat_art": 1.911214953271028,
+"ratio_strip_art": 0.8859813084112149,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.26745614660864464,
+"ucs2_frac_sent": 0.8537549407114624,
+"sent_ucs2_le3": 0.003952569169960474,
+"trigger_char_frac": 0.1856129286558928,
+"triggers": [
+[
+"ọ",
+4330
+],
+[
+"í",
+3936
+],
+[
+"́",
+2823
+],
+[
+"ẹ",
+2791
+],
+[
+"̀",
+2733
+],
+[
+"á",
+2121
+],
+[
+"ó",
+1632
+],
+[
+"ú",
+1583
+]
+],
+"tables": null,
+"seg_art": 2045,
+"seg_sent": 2228,
+"seg_nat_art": 2045,
+"seg_strip_art": 948,
+"chars": 126850,
+"utf16": 126850,
+"utf8": 168529,
+"seg_codec_art": 508,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.4747663551401869,
+"codec_saving_art": 0.7515892420537897,
+"model_gz_bytes": 919013,
+"roundtrip_fail": 0,
+"codec_chars_art": 58388
+},
+{
 "code": "ces_Latn",
 "name": "Czech",
 "script": "Latn",
@@ -6291,260 +6967,72 @@
 "codec_chars_art": 59927
 },
 {
-"code": "yor_Latn",
-"name": "Yoruba",
-"script": "Latn",
-"speakers": 31761816,
-"weight": 31761816,
-"ratio_sent": 1.7604743083003953,
-"ratio_art": 1.9093457943925234,
-"ratio_nat_art": 1.9093457943925234,
-"ratio_strip_art": 0.8859813084112149,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.26745614660864464,
-"ucs2_frac_sent": 0.8537549407114624,
-"sent_ucs2_le3": 0.003952569169960474,
-"trigger_char_frac": 0.1856129286558928,
-"triggers": [
-[
-"ọ",
-4330
-],
-[
-"í",
-3936
-],
-[
-"́",
-2823
-],
-[
-"ẹ",
-2791
-],
-[
-"̀",
-2733
-],
-[
-"á",
-2121
-],
-[
-"ó",
-1632
-],
-[
-"ú",
-1583
-]
-],
-"tables": null,
-"seg_art": 2043,
-"seg_sent": 2227,
-"seg_nat_art": 2043,
-"seg_strip_art": 948,
-"chars": 126850,
-"utf16": 126850,
-"utf8": 168529
-},
-{
-"code": "npi_Deva",
-"name": "Nepali",
+"code": "kas_Deva",
+"name": "Kashmiri (Devanagari)",
 "script": "Deva",
-"speakers": 21735357,
-"weight": 21735357,
+"speakers": 5951564,
+"weight": 0,
 "ratio_sent": 1.8774703557312253,
-"ratio_art": 1.908411214953271,
-"ratio_nat_art": 1.152336448598131,
-"ratio_strip_art": 1.3588785046728973,
+"ratio_art": 1.9102803738317757,
+"ratio_nat_art": 1.0186915887850467,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.3075199398279455,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8362213659251554,
+"trigger_char_frac": 0.7547764910477847,
 "triggers": [
 [
 "ा",
-10216
-],
-[
-"्",
-9311
-],
-[
-"र",
-8695
-],
-[
-"न",
-6294
-],
-[
-"क",
-5719
+6705
 ],
 [
 "ि",
-5153
+6662
+],
+[
+"न",
+6086
+],
+[
+"र",
+5694
 ],
 [
 "स",
-3925
-],
-[
-"ो",
-3649
-]
-],
-"tables": {
-"Hindi/Gujarati": 228,
-"Hindi/Hindi": 1
-},
-"seg_art": 2042,
-"seg_sent": 2375,
-"seg_nat_art": 1233,
-"seg_strip_art": 1454,
-"chars": 126903,
-"utf16": 126903,
-"utf8": 339139
-},
-{
-"code": "guj_Gujr",
-"name": "Gujarati",
-"script": "Gujr",
-"speakers": 65626183,
-"weight": 65626183,
-"ratio_sent": 1.8806324110671937,
-"ratio_art": 1.9074766355140187,
-"ratio_nat_art": 0.9504672897196261,
-"ratio_strip_art": 1.3401869158878505,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.31616033722091585,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8092639172322149,
-"triggers": [
-[
-"ા",
-10523
-],
-[
-"ે",
-7327
-],
-[
-"ર",
-6450
-],
-[
-"ન",
-6189
-],
-[
-"્",
-5652
-],
-[
-"ક",
-4462
-],
-[
-"ી",
-4450
-],
-[
-"મ",
-3958
-]
-],
-"tables": {
-"Gujarati/Bengali": 141,
-"Gujarati/Default": 137,
-"Gujarati/Gujarati": 1
-},
-"seg_art": 2041,
-"seg_sent": 2379,
-"seg_nat_art": 1017,
-"seg_strip_art": 1434,
-"chars": 126426,
-"utf16": 126426,
-"utf8": 331054,
-"seg_codec_art": 540,
-"seg_codec_sent": 1017,
-"ratio_codec_art": 0.5046728971962616,
-"codec_saving_art": 0.735423811856933,
-"model_gz_bytes": 639808,
-"roundtrip_fail": 0,
-"codec_chars_art": 63533
-},
-{
-"code": "hne_Deva",
-"name": "Chhattisgarhi",
-"script": "Deva",
-"speakers": 15500430,
-"weight": 15500430,
-"ratio_sent": 1.865612648221344,
-"ratio_art": 1.905607476635514,
-"ratio_nat_art": 1.1168224299065421,
-"ratio_strip_art": 1.45607476635514,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.26128002003945267,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.7841382624244764,
-"triggers": [
-[
-"ा",
-7584
-],
-[
-"र",
-7223
+4988
 ],
 [
 "क",
-6811
-],
-[
-"े",
-6213
-],
-[
-"्",
-4919
-],
-[
-"न",
-4677
-],
-[
-"ि",
-4385
+4639
 ],
 [
 "म",
-4217
+4586
+],
+[
+"त",
+4130
 ]
 ],
 "tables": {
-"Hindi/Gujarati": 186,
-"Hindi/Hindi": 49
+"Hindi/Hindi": 267,
+"Hindi/Gujarati": 4
 },
-"seg_art": 2039,
-"seg_sent": 2360,
-"seg_nat_art": 1195,
-"seg_strip_art": 1558,
-"chars": 126947,
-"utf16": 126947,
-"utf8": 326035,
-"seg_codec_art": 538,
-"seg_codec_sent": 1017,
-"ratio_codec_art": 0.502803738317757,
-"codec_saving_art": 0.7361451692005885,
-"model_gz_bytes": 631622,
+"seg_art": 2044,
+"seg_sent": 2375,
+"seg_nat_art": 1090,
+"seg_strip_art": null,
+"chars": 126505,
+"utf16": 126505,
+"utf8": 317468,
+"seg_codec_art": 597,
+"seg_codec_sent": 1021,
+"ratio_codec_art": 0.5579439252336449,
+"codec_saving_art": 0.7079256360078278,
+"model_gz_bytes": 725485,
 "roundtrip_fail": 0,
-"codec_chars_art": 63652
+"codec_chars_art": 69877
 },
 {
 "code": "kas_Arab",
@@ -6552,12 +7040,12 @@
 "script": "Arab",
 "speakers": 5951564,
 "weight": 5951564,
-"ratio_sent": 1.883794466403162,
-"ratio_art": 1.905607476635514,
-"ratio_nat_art": 1.8934579439252337,
-"ratio_strip_art": 1.7644859813084113,
+"ratio_sent": 1.8861660079051383,
+"ratio_art": 1.908411214953271,
+"ratio_nat_art": 1.8962616822429907,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.08680561033715666,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8082264491748992,
@@ -6598,17 +7086,17 @@
 "tables": {
 "Urdu/Urdu": 6
 },
-"seg_art": 2039,
-"seg_sent": 2383,
-"seg_nat_art": 2026,
-"seg_strip_art": 1888,
+"seg_art": 2042,
+"seg_sent": 2386,
+"seg_nat_art": 2029,
+"seg_strip_art": null,
 "chars": 126227,
 "utf16": 126227,
 "utf8": 228253,
 "seg_codec_art": 570,
 "seg_codec_sent": 1014,
 "ratio_codec_art": 0.5327102803738317,
-"codec_saving_art": 0.7204512015693967,
+"codec_saving_art": 0.7208619000979433,
 "model_gz_bytes": 815666,
 "roundtrip_fail": 0,
 "codec_chars_art": 66570
@@ -6622,9 +7110,9 @@
 "ratio_sent": 1.8640316205533596,
 "ratio_art": 1.9037383177570093,
 "ratio_nat_art": 1.9037383177570093,
-"ratio_strip_art": 1.9037383177570093,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.0027447680317103287,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8298212308179086,
@@ -6666,7 +7154,7 @@
 "seg_art": 2037,
 "seg_sent": 2358,
 "seg_nat_art": 2037,
-"seg_strip_art": 2037,
+"seg_strip_art": null,
 "chars": 126420,
 "utf16": 126420,
 "utf8": 231354,
@@ -6677,6 +7165,73 @@
 "model_gz_bytes": 691191,
 "roundtrip_fail": 0,
 "codec_chars_art": 56056
+},
+{
+"code": "asm_Beng",
+"name": "Assamese",
+"script": "Beng",
+"speakers": 18318690,
+"weight": 18318690,
+"ratio_sent": 1.8758893280632412,
+"ratio_art": 1.902803738317757,
+"ratio_nat_art": 1.891588785046729,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.829502235138118,
+"triggers": [
+[
+"ৰ",
+9935
+],
+[
+"া",
+9474
+],
+[
+"ি",
+6671
+],
+[
+"্",
+6485
+],
+[
+"ক",
+5324
+],
+[
+"ে",
+4795
+],
+[
+"ত",
+4588
+],
+[
+"ন",
+4389
+]
+],
+"tables": {
+"Bengali/Gujarati": 4
+},
+"seg_art": 2036,
+"seg_sent": 2373,
+"seg_nat_art": 2024,
+"seg_strip_art": null,
+"chars": 125943,
+"utf16": 125943,
+"utf8": 334880,
+"seg_codec_art": 545,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.5093457943925234,
+"codec_saving_art": 0.7323182711198428,
+"model_gz_bytes": 656244,
+"roundtrip_fail": 0,
+"codec_chars_art": 64106
 },
 {
 "code": "hau_Latn",
@@ -6746,142 +7301,6 @@
 "codec_chars_art": 51148
 },
 {
-"code": "kas_Deva",
-"name": "Kashmiri (Devanagari)",
-"script": "Deva",
-"speakers": 5951564,
-"weight": 0,
-"ratio_sent": 1.875098814229249,
-"ratio_art": 1.902803738317757,
-"ratio_nat_art": 1.0186915887850467,
-"ratio_strip_art": 1.4654205607476636,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.2613179810045718,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.7547764910477847,
-"triggers": [
-[
-"ा",
-6705
-],
-[
-"ि",
-6662
-],
-[
-"न",
-6086
-],
-[
-"र",
-5694
-],
-[
-"स",
-4988
-],
-[
-"क",
-4639
-],
-[
-"म",
-4586
-],
-[
-"त",
-4130
-]
-],
-"tables": {
-"Hindi/Hindi": 267,
-"Hindi/Gujarati": 4
-},
-"seg_art": 2036,
-"seg_sent": 2372,
-"seg_nat_art": 1090,
-"seg_strip_art": 1568,
-"chars": 126505,
-"utf16": 126505,
-"utf8": 317468,
-"seg_codec_art": 597,
-"seg_codec_sent": 1021,
-"ratio_codec_art": 0.5579439252336449,
-"codec_saving_art": 0.7067779960707269,
-"model_gz_bytes": 725485,
-"roundtrip_fail": 0,
-"codec_chars_art": 69877
-},
-{
-"code": "mag_Deva",
-"name": "Magahi",
-"script": "Deva",
-"speakers": 16909560,
-"weight": 16909560,
-"ratio_sent": 1.8766798418972332,
-"ratio_art": 1.902803738317757,
-"ratio_nat_art": 0.9672897196261683,
-"ratio_strip_art": 1.4308411214953272,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.27206678487925057,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.7892077527335886,
-"triggers": [
-[
-"ा",
-7414
-],
-[
-"क",
-7338
-],
-[
-"े",
-7245
-],
-[
-"र",
-6719
-],
-[
-"्",
-4896
-],
-[
-"ल",
-4189
-],
-[
-"स",
-3954
-],
-[
-"ि",
-3808
-]
-],
-"tables": {
-"Hindi/Gujarati": 249,
-"Hindi/Hindi": 30
-},
-"seg_art": 2036,
-"seg_sent": 2374,
-"seg_nat_art": 1035,
-"seg_strip_art": 1531,
-"chars": 126665,
-"utf16": 126665,
-"utf8": 326592,
-"seg_codec_art": 525,
-"seg_codec_sent": 1014,
-"ratio_codec_art": 0.49065420560747663,
-"codec_saving_art": 0.7421414538310412,
-"model_gz_bytes": 616556,
-"roundtrip_fail": 0,
-"codec_chars_art": 61696
-},
-{
 "code": "wol_Latn",
 "name": "Wolof",
 "script": "Latn",
@@ -6939,132 +7358,14 @@
 "seg_strip_art": 997,
 "chars": 127179,
 "utf16": 127179,
-"utf8": 131878
-},
-{
-"code": "tha_Thai",
-"name": "Thai",
-"script": "Thai",
-"speakers": 55936800,
-"weight": 55936800,
-"ratio_sent": 1.8774703557312253,
-"ratio_art": 1.9,
-"ratio_nat_art": 1.9,
-"ratio_strip_art": 1.5392523364485982,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.2044395832677599,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.9446550536987646,
-"triggers": [
-[
-"า",
-8625
-],
-[
-"น",
-7228
-],
-[
-"่",
-6058
-],
-[
-"ร",
-5873
-],
-[
-"ก",
-5379
-],
-[
-"อ",
-4984
-],
-[
-"ง",
-4876
-],
-[
-"เ",
-4614
-]
-],
-"tables": null,
-"seg_art": 2033,
-"seg_sent": 2375,
-"seg_nat_art": 2033,
-"seg_strip_art": 1647,
-"chars": 126353,
-"utf16": 126353,
-"utf8": 365063
-},
-{
-"code": "asm_Beng",
-"name": "Assamese",
-"script": "Beng",
-"speakers": 18318690,
-"weight": 18318690,
-"ratio_sent": 1.8727272727272728,
-"ratio_art": 1.8925233644859814,
-"ratio_nat_art": 1.8813084112149532,
-"ratio_strip_art": 1.3953271028037384,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.29288875728579,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.829502235138118,
-"triggers": [
-[
-"ৰ",
-9935
-],
-[
-"া",
-9474
-],
-[
-"ি",
-6671
-],
-[
-"্",
-6485
-],
-[
-"ক",
-5324
-],
-[
-"ে",
-4795
-],
-[
-"ত",
-4588
-],
-[
-"ন",
-4389
-]
-],
-"tables": {
-"Bengali/Gujarati": 4
-},
-"seg_art": 2025,
-"seg_sent": 2369,
-"seg_nat_art": 2013,
-"seg_strip_art": 1493,
-"chars": 125943,
-"utf16": 125943,
-"utf8": 334880,
-"seg_codec_art": 545,
-"seg_codec_sent": 1015,
-"ratio_codec_art": 0.5093457943925234,
-"codec_saving_art": 0.7308641975308642,
-"model_gz_bytes": 656244,
+"utf8": 131878,
+"seg_codec_art": 480,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4485981308411215,
+"codec_saving_art": 0.7641277641277642,
+"model_gz_bytes": 867558,
 "roundtrip_fail": 0,
-"codec_chars_art": 64106
+"codec_chars_art": 54719
 },
 {
 "code": "cym_Latn",
@@ -7145,9 +7446,9 @@
 "ratio_sent": 1.841897233201581,
 "ratio_art": 1.8663551401869158,
 "ratio_nat_art": 1.8663551401869158,
-"ratio_strip_art": 1.8654205607476635,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.0005134129123347452,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7224853742182772,
@@ -7189,10 +7490,17 @@
 "seg_art": 1997,
 "seg_sent": 2330,
 "seg_nat_art": 1997,
-"seg_strip_art": 1996,
+"seg_strip_art": null,
 "chars": 123925,
 "utf16": 123925,
-"utf8": 302925
+"utf8": 302925,
+"seg_codec_art": 516,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4822429906542056,
+"codec_saving_art": 0.7416124186279419,
+"model_gz_bytes": 635866,
+"roundtrip_fail": 0,
+"codec_chars_art": 60499
 },
 {
 "code": "pes_Arab",
@@ -7203,9 +7511,9 @@
 "ratio_sent": 1.8458498023715415,
 "ratio_art": 1.8626168224299064,
 "ratio_nat_art": 1.8626168224299064,
-"ratio_strip_art": 1.860747663551402,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.010492850892333877,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7908584349511427,
@@ -7247,10 +7555,17 @@
 "seg_art": 1993,
 "seg_sent": 2335,
 "seg_nat_art": 1993,
-"seg_strip_art": 1991,
+"seg_strip_art": null,
 "chars": 123830,
 "utf16": 123830,
-"utf8": 223504
+"utf8": 223504,
+"seg_codec_art": 489,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4570093457943925,
+"codec_saving_art": 0.7546412443552434,
+"model_gz_bytes": 762461,
+"roundtrip_fail": 0,
+"codec_chars_art": 56044
 },
 {
 "code": "bjn_Arab",
@@ -7261,9 +7576,9 @@
 "ratio_sent": 1.816600790513834,
 "ratio_art": 1.844859813084112,
 "ratio_nat_art": 1.844859813084112,
-"ratio_strip_art": 1.844859813084112,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.008293492048004683,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8274059775229433,
@@ -7305,7 +7620,7 @@
 "seg_art": 1974,
 "seg_sent": 2298,
 "seg_nat_art": 1974,
-"seg_strip_art": 1974,
+"seg_strip_art": null,
 "chars": 122258,
 "utf16": 122258,
 "utf8": 223406,
@@ -7326,9 +7641,9 @@
 "ratio_sent": 1.8245059288537548,
 "ratio_art": 1.8429906542056074,
 "ratio_nat_art": 1.8429906542056074,
-"ratio_strip_art": 1.8420560747663552,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.0024028509501814316,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7543199189913111,
@@ -7370,10 +7685,17 @@
 "seg_art": 1972,
 "seg_sent": 2308,
 "seg_nat_art": 1972,
-"seg_strip_art": 1971,
+"seg_strip_art": null,
 "chars": 122456,
 "utf16": 122456,
-"utf8": 214830
+"utf8": 214830,
+"seg_codec_art": 519,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4850467289719626,
+"codec_saving_art": 0.736815415821501,
+"model_gz_bytes": 807059,
+"roundtrip_fail": 0,
+"codec_chars_art": 59657
 },
 {
 "code": "taq_Latn",
@@ -7433,7 +7755,14 @@
 "seg_strip_art": 1583,
 "chars": 124438,
 "utf16": 124438,
-"utf8": 132990
+"utf8": 132990,
+"seg_codec_art": 524,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.4897196261682243,
+"codec_saving_art": 0.7342799188640974,
+"model_gz_bytes": 908187,
+"roundtrip_fail": 0,
+"codec_chars_art": 61195
 },
 {
 "code": "prs_Arab",
@@ -7444,9 +7773,9 @@
 "ratio_sent": 1.8023715415019763,
 "ratio_art": 1.8233644859813085,
 "ratio_nat_art": 1.8233644859813085,
-"ratio_strip_art": 1.8233644859813085,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.007455063676952732,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7813662846108583,
@@ -7488,10 +7817,17 @@
 "seg_art": 1951,
 "seg_sent": 2280,
 "seg_nat_art": 1951,
-"seg_strip_art": 1951,
+"seg_strip_art": null,
 "chars": 120663,
 "utf16": 120663,
-"utf8": 215009
+"utf8": 215009,
+"seg_codec_art": 478,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.44672897196261685,
+"codec_saving_art": 0.7549974372116863,
+"model_gz_bytes": 734428,
+"roundtrip_fail": 0,
+"codec_chars_art": 54475
 },
 {
 "code": "snd_Arab",
@@ -7502,9 +7838,9 @@
 "ratio_sent": 1.799209486166008,
 "ratio_art": 1.8046728971962618,
 "ratio_nat_art": 1.8046728971962618,
-"ratio_strip_art": 1.8,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.025025141498848893,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7712563133424758,
@@ -7546,10 +7882,17 @@
 "seg_art": 1931,
 "seg_sent": 2276,
 "seg_nat_art": 1931,
-"seg_strip_art": 1926,
+"seg_strip_art": null,
 "chars": 119588,
 "utf16": 119588,
-"utf8": 211827
+"utf8": 211827,
+"seg_codec_art": 477,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4457943925233645,
+"codec_saving_art": 0.7529777317452098,
+"model_gz_bytes": 739313,
+"roundtrip_fail": 0,
+"codec_chars_art": 54433
 },
 {
 "code": "mos_Latn",
@@ -7607,7 +7950,14 @@
 "seg_strip_art": 1793,
 "chars": 124682,
 "utf16": 124682,
-"utf8": 134779
+"utf8": 134779,
+"seg_codec_art": 490,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.45794392523364486,
+"codec_saving_art": 0.7445255474452555,
+"model_gz_bytes": 872235,
+"roundtrip_fail": 0,
+"codec_chars_art": 55744
 },
 {
 "code": "tzm_Tfng",
@@ -7618,9 +7968,9 @@
 "ratio_sent": 1.7818181818181817,
 "ratio_art": 1.785981308411215,
 "ratio_nat_art": 1.785981308411215,
-"ratio_strip_art": 1.785981308411215,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7838041718581805,
@@ -7662,10 +8012,17 @@
 "seg_art": 1911,
 "seg_sent": 2254,
 "seg_nat_art": 1911,
-"seg_strip_art": 1911,
+"seg_strip_art": null,
 "chars": 117981,
 "utf16": 117981,
-"utf8": 302927
+"utf8": 302927,
+"seg_codec_art": 505,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4719626168224299,
+"codec_saving_art": 0.7357404500261644,
+"model_gz_bytes": 562102,
+"roundtrip_fail": 0,
+"codec_chars_art": 58101
 },
 {
 "code": "ace_Latn",
@@ -7809,12 +8166,12 @@
 "script": "Arab",
 "speakers": 378792524,
 "weight": 378792524,
-"ratio_sent": 1.7636363636363637,
+"ratio_sent": 1.7644268774703558,
 "ratio_art": 1.7747663551401869,
 "ratio_nat_art": 1.7747663551401869,
-"ratio_strip_art": 1.7523364485981308,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.03971772987842906,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8162310866574966,
@@ -7854,9 +8211,9 @@
 ],
 "tables": null,
 "seg_art": 1899,
-"seg_sent": 2231,
+"seg_sent": 2232,
 "seg_nat_art": 1899,
-"seg_strip_art": 1875,
+"seg_strip_art": null,
 "chars": 116320,
 "utf16": 116320,
 "utf8": 211266,
@@ -7877,9 +8234,9 @@
 "ratio_sent": 1.758102766798419,
 "ratio_art": 1.7738317757009345,
 "ratio_nat_art": 1.7738317757009345,
-"ratio_strip_art": 1.7728971962616822,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.01184506384964575,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8364553806222466,
@@ -7921,7 +8278,7 @@
 "seg_art": 1898,
 "seg_sent": 2224,
 "seg_nat_art": 1898,
-"seg_strip_art": 1897,
+"seg_strip_art": null,
 "chars": 117124,
 "utf16": 117124,
 "utf8": 215102,
@@ -7939,12 +8296,12 @@
 "script": "Arab",
 "speakers": 1096332,
 "weight": 0,
-"ratio_sent": 1.76600790513834,
+"ratio_sent": 1.766798418972332,
 "ratio_art": 1.7728971962616822,
 "ratio_nat_art": 1.7728971962616822,
-"ratio_strip_art": 1.7523364485981308,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.039620354722520956,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8168099561113449,
@@ -7984,9 +8341,9 @@
 ],
 "tables": null,
 "seg_art": 1897,
-"seg_sent": 2234,
+"seg_sent": 2235,
 "seg_nat_art": 1897,
-"seg_strip_art": 1875,
+"seg_strip_art": null,
 "chars": 116431,
 "utf16": 116431,
 "utf8": 211535,
@@ -8066,6 +8423,71 @@
 "codec_chars_art": 52595
 },
 {
+"code": "knc_Arab",
+"name": "Central Kanuri (Arabic)",
+"script": "Arab",
+"speakers": 4000000.0,
+"weight": 0,
+"ratio_sent": 1.733596837944664,
+"ratio_art": 1.7626168224299066,
+"ratio_nat_art": 1.7626168224299066,
+"ratio_strip_art": null,
+"ucs2_frac": 1,
+"strip_altered_frac": null,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8209117314968842,
+"triggers": [
+[
+"َ",
+9769
+],
+[
+"ن",
+7773
+],
+[
+"ي",
+7126
+],
+[
+"ْ",
+7009
+],
+[
+"و",
+6666
+],
+[
+"ِ",
+5187
+],
+[
+"د",
+4991
+],
+[
+"ا",
+4811
+]
+],
+"tables": null,
+"seg_art": 1886,
+"seg_sent": 2193,
+"seg_nat_art": 1886,
+"seg_strip_art": null,
+"chars": 116021,
+"utf16": 116021,
+"utf8": 211266,
+"seg_codec_art": 522,
+"seg_codec_sent": 1021,
+"ratio_codec_art": 0.48785046728971965,
+"codec_saving_art": 0.7232237539766702,
+"model_gz_bytes": 766132,
+"roundtrip_fail": 0,
+"codec_chars_art": 59998
+},
+{
 "code": "fuv_Latn",
 "name": "Nigerian Fulfulde",
 "script": "Latn",
@@ -8133,71 +8555,6 @@
 "codec_chars_art": 49843
 },
 {
-"code": "knc_Arab",
-"name": "Central Kanuri (Arabic)",
-"script": "Arab",
-"speakers": 4000000.0,
-"weight": 0,
-"ratio_sent": 1.7288537549407115,
-"ratio_art": 1.7560747663551401,
-"ratio_nat_art": 1.7560747663551401,
-"ratio_strip_art": 1.3467289719626168,
-"ucs2_frac": 1,
-"strip_altered_frac": 0.2671131972043305,
-"ucs2_frac_sent": 1,
-"sent_ucs2_le3": 0,
-"trigger_char_frac": 0.8209117314968842,
-"triggers": [
-[
-"َ",
-9769
-],
-[
-"ن",
-7773
-],
-[
-"ي",
-7126
-],
-[
-"ْ",
-7009
-],
-[
-"و",
-6666
-],
-[
-"ِ",
-5187
-],
-[
-"د",
-4991
-],
-[
-"ا",
-4811
-]
-],
-"tables": null,
-"seg_art": 1879,
-"seg_sent": 2187,
-"seg_nat_art": 1879,
-"seg_strip_art": 1441,
-"chars": 116021,
-"utf16": 116021,
-"utf8": 211266,
-"seg_codec_art": 522,
-"seg_codec_sent": 1021,
-"ratio_codec_art": 0.48785046728971965,
-"codec_saving_art": 0.7221926556679085,
-"model_gz_bytes": 766132,
-"roundtrip_fail": 0,
-"codec_chars_art": 59998
-},
-{
 "code": "acq_Arab",
 "name": "Ta'izzi-Adeni Arabic",
 "script": "Arab",
@@ -8206,9 +8563,9 @@
 "ratio_sent": 1.7486166007905137,
 "ratio_art": 1.750467289719626,
 "ratio_nat_art": 1.750467289719626,
-"ratio_strip_art": 1.7327102803738317,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.03460389800956376,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8179078029585748,
@@ -8250,7 +8607,7 @@
 "seg_art": 1873,
 "seg_sent": 2212,
 "seg_nat_art": 1873,
-"seg_strip_art": 1854,
+"seg_strip_art": null,
 "chars": 115123,
 "utf16": 115123,
 "utf8": 209285,
@@ -8271,9 +8628,9 @@
 "ratio_sent": 1.7296442687747036,
 "ratio_art": 1.7261682242990655,
 "ratio_nat_art": 1.7261682242990655,
-"ratio_strip_art": 1.7242990654205608,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.022952165521096253,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.81498312354968,
@@ -8315,7 +8672,7 @@
 "seg_art": 1847,
 "seg_sent": 2188,
 "seg_nat_art": 1847,
-"seg_strip_art": 1845,
+"seg_strip_art": null,
 "chars": 113768,
 "utf16": 113768,
 "utf8": 206489,
@@ -8334,11 +8691,11 @@
 "speakers": 32527212,
 "weight": 0,
 "ratio_sent": 1.7146245059288538,
-"ratio_art": 1.7242990654205608,
-"ratio_nat_art": 1.7242990654205608,
-"ratio_strip_art": 1.716822429906542,
+"ratio_art": 1.7252336448598131,
+"ratio_nat_art": 1.7252336448598131,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.02127789880749276,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.815147139108536,
@@ -8377,17 +8734,17 @@
 ]
 ],
 "tables": null,
-"seg_art": 1845,
+"seg_art": 1846,
 "seg_sent": 2169,
-"seg_nat_art": 1845,
-"seg_strip_art": 1837,
+"seg_nat_art": 1846,
+"seg_strip_art": null,
 "chars": 113566,
 "utf16": 113566,
 "utf8": 206139,
 "seg_codec_art": 489,
 "seg_codec_sent": 1012,
 "ratio_codec_art": 0.4570093457943925,
-"codec_saving_art": 0.734959349593496,
+"codec_saving_art": 0.7351029252437703,
 "model_gz_bytes": 748654,
 "roundtrip_fail": 0,
 "codec_chars_art": 56019
@@ -8401,9 +8758,9 @@
 "ratio_sent": 1.7272727272727273,
 "ratio_art": 1.722429906542056,
 "ratio_nat_art": 1.722429906542056,
-"ratio_strip_art": 1.7121495327102805,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.029801411369658175,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8169521060320701,
@@ -8445,7 +8802,7 @@
 "seg_art": 1843,
 "seg_sent": 2185,
 "seg_nat_art": 1843,
-"seg_strip_art": 1832,
+"seg_strip_art": null,
 "chars": 113626,
 "utf16": 113626,
 "utf8": 206455,
@@ -8466,9 +8823,9 @@
 "ratio_sent": 1.7122529644268776,
 "ratio_art": 1.705607476635514,
 "ratio_nat_art": 1.705607476635514,
-"ratio_strip_art": 1.6953271028037382,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.027890776634495226,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8156500330056555,
@@ -8510,7 +8867,7 @@
 "seg_art": 1825,
 "seg_sent": 2166,
 "seg_nat_art": 1825,
-"seg_strip_art": 1814,
+"seg_strip_art": null,
 "chars": 112102,
 "utf16": 112102,
 "utf8": 203540,
@@ -8531,9 +8888,9 @@
 "ratio_sent": 1.7122529644268776,
 "ratio_art": 1.7,
 "ratio_nat_art": 1.7,
-"ratio_strip_art": 1.7,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.0021091038533416393,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7879325325379124,
@@ -8575,7 +8932,7 @@
 "seg_art": 1819,
 "seg_sent": 2166,
 "seg_nat_art": 1819,
-"seg_strip_art": 1819,
+"seg_strip_art": null,
 "chars": 111639,
 "utf16": 111639,
 "utf8": 199812,
@@ -8729,9 +9086,9 @@
 "ratio_sent": 1.6656126482213438,
 "ratio_art": 1.6560747663551403,
 "ratio_nat_art": 1.6560747663551403,
-"ratio_strip_art": 1.6542056074766356,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.022918146872893553,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.804761075093305,
@@ -8773,7 +9130,7 @@
 "seg_art": 1772,
 "seg_sent": 2107,
 "seg_nat_art": 1772,
-"seg_strip_art": 1770,
+"seg_strip_art": null,
 "chars": 109051,
 "utf16": 109051,
 "utf8": 196818,
@@ -8794,9 +9151,9 @@
 "ratio_sent": 1.6624505928853754,
 "ratio_art": 1.638317757009346,
 "ratio_nat_art": 1.638317757009346,
-"ratio_strip_art": 1.6327102803738318,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.027264197803410783,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.81421149625404,
@@ -8838,7 +9195,7 @@
 "seg_art": 1753,
 "seg_sent": 2103,
 "seg_nat_art": 1753,
-"seg_strip_art": 1747,
+"seg_strip_art": null,
 "chars": 107983,
 "utf16": 107983,
 "utf8": 195908,
@@ -8859,9 +9216,9 @@
 "ratio_sent": 1.5810276679841897,
 "ratio_art": 1.5579439252336449,
 "ratio_nat_art": 1.5579439252336449,
-"ratio_strip_art": 1.5579439252336449,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 1.9458092134066255e-05,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7938738315009701,
@@ -8903,7 +9260,7 @@
 "seg_art": 1667,
 "seg_sent": 2000,
 "seg_nat_art": 1667,
-"seg_strip_art": 1667,
+"seg_strip_art": null,
 "chars": 102054,
 "utf16": 102054,
 "utf8": 183077,
@@ -9041,7 +9398,14 @@
 "seg_strip_art": 1080,
 "chars": 141038,
 "utf16": 141038,
-"utf8": 141807
+"utf8": 141807,
+"seg_codec_art": 447,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4177570093457944,
+"codec_saving_art": 0.7274390243902439,
+"model_gz_bytes": 848734,
+"roundtrip_fail": 0,
+"codec_chars_art": 50232
 },
 {
 "code": "kmb_Latn",
@@ -9310,7 +9674,14 @@
 "seg_strip_art": 1131,
 "chars": 147529,
 "utf16": 147529,
-"utf8": 147745
+"utf8": 147745,
+"seg_codec_art": 498,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4654205607476635,
+"codec_saving_art": 0.6780866192630899,
+"model_gz_bytes": 877715,
+"roundtrip_fail": 0,
+"codec_chars_art": 57035
 },
 {
 "code": "tir_Ethi",
@@ -9321,9 +9692,9 @@
 "ratio_sent": 1.4292490118577075,
 "ratio_art": 1.408411214953271,
 "ratio_nat_art": 1.408411214953271,
-"ratio_strip_art": 1.408411214953271,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 7.655627980226606e-05,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7765062565459456,
@@ -9365,10 +9736,17 @@
 "seg_art": 1507,
 "seg_sent": 1808,
 "seg_nat_art": 1507,
-"seg_strip_art": 1507,
+"seg_strip_art": null,
 "chars": 90705,
 "utf16": 90705,
-"utf8": 231560
+"utf8": 231560,
+"seg_codec_art": 521,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4869158878504673,
+"codec_saving_art": 0.6542800265428003,
+"model_gz_bytes": 776696,
+"roundtrip_fail": 0,
+"codec_chars_art": 60853
 },
 {
 "code": "lus_Latn",
@@ -9499,7 +9877,14 @@
 "seg_strip_art": 1221,
 "chars": 160998,
 "utf16": 160998,
-"utf8": 161279
+"utf8": 161279,
+"seg_codec_art": 468,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4373831775700935,
+"codec_saving_art": 0.6839972991222147,
+"model_gz_bytes": 834413,
+"roundtrip_fail": 0,
+"codec_chars_art": 52727
 },
 {
 "code": "amh_Ethi",
@@ -9510,9 +9895,9 @@
 "ratio_sent": 1.3794466403162056,
 "ratio_art": 1.3504672897196262,
 "ratio_nat_art": 1.3504672897196262,
-"ratio_strip_art": 1.3504672897196262,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 6.828191325920953e-05,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.7920702318108791,
@@ -9554,7 +9939,7 @@
 "seg_art": 1445,
 "seg_sent": 1745,
 "seg_nat_art": 1445,
-"seg_strip_art": 1445,
+"seg_strip_art": null,
 "chars": 87140,
 "utf16": 87140,
 "utf8": 225174,
@@ -9695,7 +10080,14 @@
 "seg_strip_art": 1171,
 "chars": 153367,
 "utf16": 153367,
-"utf8": 155700
+"utf8": 155700,
+"seg_codec_art": 483,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4514018691588785,
+"codec_saving_art": 0.649746192893401,
+"model_gz_bytes": 873787,
+"roundtrip_fail": 0,
+"codec_chars_art": 55631
 },
 {
 "code": "tgl_Latn",
@@ -9755,7 +10147,14 @@
 "seg_strip_art": 1300,
 "chars": 166515,
 "utf16": 166515,
-"utf8": 166592
+"utf8": 166592,
+"seg_codec_art": 497,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.46448598130841123,
+"codec_saving_art": 0.634020618556701,
+"model_gz_bytes": 861620,
+"roundtrip_fail": 0,
+"codec_chars_art": 56984
 },
 {
 "code": "tsn_Latn",
@@ -9817,7 +10216,14 @@
 "seg_strip_art": 1237,
 "chars": 163037,
 "utf16": 163037,
-"utf8": 163083
+"utf8": 163083,
+"seg_codec_art": 492,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.45981308411214955,
+"codec_saving_art": 0.627554882664648,
+"model_gz_bytes": 835553,
+"roundtrip_fail": 0,
+"codec_chars_art": 56465
 },
 {
 "code": "tpi_Latn",
@@ -9878,7 +10284,14 @@
 "seg_strip_art": 1274,
 "chars": 169020,
 "utf16": 169020,
-"utf8": 169050
+"utf8": 169050,
+"seg_codec_art": 448,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.41869158878504675,
+"codec_saving_art": 0.6556495003843197,
+"model_gz_bytes": 820348,
+"roundtrip_fail": 0,
+"codec_chars_art": 50199
 },
 {
 "code": "ita_Latn",
@@ -10007,7 +10420,14 @@
 "seg_strip_art": 1252,
 "chars": 164766,
 "utf16": 164766,
-"utf8": 164793
+"utf8": 164793,
+"seg_codec_art": 493,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.46074766355140184,
+"codec_saving_art": 0.6190108191653787,
+"model_gz_bytes": 863192,
+"roundtrip_fail": 0,
+"codec_chars_art": 56725
 },
 {
 "code": "kac_Latn",
@@ -10119,7 +10539,14 @@
 "seg_strip_art": 1032,
 "chars": 132139,
 "utf16": 132139,
-"utf8": 134985
+"utf8": 134985,
+"seg_codec_art": 479,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.44766355140186914,
+"codec_saving_art": 0.6237234878240376,
+"model_gz_bytes": 876008,
+"roundtrip_fail": 0,
+"codec_chars_art": 54677
 },
 {
 "code": "bem_Latn",
@@ -10248,7 +10675,14 @@
 "seg_strip_art": 1204,
 "chars": 158755,
 "utf16": 158755,
-"utf8": 158788
+"utf8": 158788,
+"seg_codec_art": 481,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.44953271028037384,
+"codec_saving_art": 0.6185567010309279,
+"model_gz_bytes": 841792,
+"roundtrip_fail": 0,
+"codec_chars_art": 55109
 },
 {
 "code": "run_Latn",
@@ -10310,7 +10744,14 @@
 "seg_strip_art": 1132,
 "chars": 147262,
 "utf16": 147262,
-"utf8": 147435
+"utf8": 147435,
+"seg_codec_art": 479,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.44766355140186914,
+"codec_saving_art": 0.6143317230273753,
+"model_gz_bytes": 871589,
+"roundtrip_fail": 0,
+"codec_chars_art": 55774
 },
 {
 "code": "ilo_Latn",
@@ -10439,7 +10880,14 @@
 "seg_strip_art": 1201,
 "chars": 158200,
 "utf16": 158200,
-"utf8": 158226
+"utf8": 158226,
+"seg_codec_art": 476,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.44485981308411215,
+"codec_saving_art": 0.6139497161394971,
+"model_gz_bytes": 847210,
+"roundtrip_fail": 0,
+"codec_chars_art": 54221
 },
 {
 "code": "arb_Latn",
@@ -11103,7 +11551,14 @@
 "seg_strip_art": 1162,
 "chars": 151662,
 "utf16": 151662,
-"utf8": 151680
+"utf8": 151680,
+"seg_codec_art": 508,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.4747663551401869,
+"codec_saving_art": 0.5672913117546848,
+"model_gz_bytes": 870746,
+"roundtrip_fail": 0,
+"codec_chars_art": 59433
 },
 {
 "code": "zul_Latn",
@@ -11164,7 +11619,14 @@
 "seg_strip_art": 1134,
 "chars": 148366,
 "utf16": 148366,
-"utf8": 148396
+"utf8": 148396,
+"seg_codec_art": 490,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.45794392523364486,
+"codec_saving_art": 0.5815542271562767,
+"model_gz_bytes": 881705,
+"roundtrip_fail": 0,
+"codec_chars_art": 55847
 },
 {
 "code": "uzn_Latn",
@@ -11218,7 +11680,14 @@
 "seg_strip_art": 1146,
 "chars": 149334,
 "utf16": 149334,
-"utf8": 149352
+"utf8": 149352,
+"seg_codec_art": 485,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4532710280373832,
+"codec_saving_art": 0.5844044558697514,
+"model_gz_bytes": 893767,
+"roundtrip_fail": 0,
+"codec_chars_art": 55932
 },
 {
 "code": "lua_Latn",
@@ -11412,7 +11881,14 @@
 "seg_strip_art": 1139,
 "chars": 148749,
 "utf16": 148749,
-"utf8": 148763
+"utf8": 148763,
+"seg_codec_art": 488,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.45607476635514016,
+"codec_saving_art": 0.5778546712802768,
+"model_gz_bytes": 874809,
+"roundtrip_fail": 0,
+"codec_chars_art": 55509
 },
 {
 "code": "nya_Latn",
@@ -11474,7 +11950,14 @@
 "seg_strip_art": 1126,
 "chars": 147203,
 "utf16": 147203,
-"utf8": 147227
+"utf8": 147227,
+"seg_codec_art": 469,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4383177570093458,
+"codec_saving_art": 0.593939393939394,
+"model_gz_bytes": 860930,
+"roundtrip_fail": 0,
+"codec_chars_art": 53117
 },
 {
 "code": "zsm_Latn",
@@ -11535,7 +12018,14 @@
 "seg_strip_art": 1121,
 "chars": 146218,
 "utf16": 146218,
-"utf8": 146246
+"utf8": 146246,
+"seg_codec_art": 463,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4327102803738318,
+"codec_saving_art": 0.598786828422877,
+"model_gz_bytes": 854825,
+"roundtrip_fail": 0,
+"codec_chars_art": 51300
 },
 {
 "code": "kin_Latn",
@@ -11683,9 +12173,9 @@
 "ratio_sent": 1.0980237154150199,
 "ratio_art": 1.0570093457943925,
 "ratio_nat_art": 1.0570093457943925,
-"ratio_strip_art": 1.0570093457943925,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.0001049443794788762,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.6959876309287414,
@@ -11727,7 +12217,7 @@
 "seg_art": 1131,
 "seg_sent": 1389,
 "seg_nat_art": 1131,
-"seg_strip_art": 1131,
+"seg_strip_art": null,
 "chars": 65971,
 "utf16": 65971,
 "utf8": 157795,
@@ -11786,7 +12276,14 @@
 "seg_strip_art": 1118,
 "chars": 147630,
 "utf16": 147630,
-"utf8": 147643
+"utf8": 147643,
+"seg_codec_art": 479,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.44766355140186914,
+"codec_saving_art": 0.575354609929078,
+"model_gz_bytes": 869973,
+"roundtrip_fail": 0,
+"codec_chars_art": 54654
 },
 {
 "code": "ban_Latn",
@@ -12048,7 +12545,14 @@
 "seg_strip_art": 1079,
 "chars": 139129,
 "utf16": 139129,
-"utf8": 139155
+"utf8": 139155,
+"seg_codec_art": 494,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4616822429906542,
+"codec_saving_art": 0.5529411764705883,
+"model_gz_bytes": 888466,
+"roundtrip_fail": 0,
+"codec_chars_art": 56921
 },
 {
 "code": "bjn_Latn",
@@ -12381,7 +12885,14 @@
 "seg_strip_art": 1059,
 "chars": 136847,
 "utf16": 136847,
-"utf8": 138229
+"utf8": 138229,
+"seg_codec_art": 474,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.44299065420560746,
+"codec_saving_art": 0.5615171137835338,
+"model_gz_bytes": 869301,
+"roundtrip_fail": 0,
+"codec_chars_art": 53638
 },
 {
 "code": "lug_Latn",
@@ -12570,7 +13081,14 @@
 "seg_strip_art": 1054,
 "chars": 138116,
 "utf16": 138116,
-"utf8": 138126
+"utf8": 138126,
+"seg_codec_art": 455,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4252336448598131,
+"codec_saving_art": 0.5719661335841957,
+"model_gz_bytes": 844062,
+"roundtrip_fail": 0,
+"codec_chars_art": 50859
 },
 {
 "code": "pag_Latn",
@@ -12632,7 +13150,14 @@
 "seg_strip_art": 1009,
 "chars": 129924,
 "utf16": 129924,
-"utf8": 129952
+"utf8": 129952,
+"seg_codec_art": 463,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4327102803738318,
+"codec_saving_art": 0.5619678334910123,
+"model_gz_bytes": 857791,
+"roundtrip_fail": 0,
+"codec_chars_art": 51715
 },
 {
 "code": "swe_Latn",
@@ -12693,7 +13218,14 @@
 "seg_strip_art": 1022,
 "chars": 132173,
 "utf16": 132173,
-"utf8": 137342
+"utf8": 137342,
+"seg_codec_art": 480,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4485981308411215,
+"codec_saving_art": 0.5450236966824644,
+"model_gz_bytes": 885644,
+"roundtrip_fail": 0,
+"codec_chars_art": 55576
 },
 {
 "code": "jpn_Jpan",
@@ -12704,9 +13236,9 @@
 "ratio_sent": 0.966798418972332,
 "ratio_art": 0.9317757009345794,
 "ratio_nat_art": 0.9317757009345794,
-"ratio_strip_art": 0.9317757009345794,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.07474253614896495,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.9672502502326725,
@@ -12748,7 +13280,7 @@
 "seg_art": 997,
 "seg_sent": 1223,
 "seg_nat_art": 997,
-"seg_strip_art": 997,
+"seg_strip_art": null,
 "chars": 56947,
 "utf16": 56947,
 "utf8": 167109,
@@ -12837,9 +13369,9 @@
 "ratio_sent": 0.8537549407114624,
 "ratio_art": 0.7392523364485981,
 "ratio_nat_art": 0.7392523364485981,
-"ratio_strip_art": 0.7392523364485981,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.002454210789437804,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.8914384748700174,
@@ -12881,10 +13413,17 @@
 "seg_art": 791,
 "seg_sent": 1080,
 "seg_nat_art": 791,
-"seg_strip_art": 791,
+"seg_strip_art": null,
 "chars": 43275,
 "utf16": 43275,
-"utf8": 120324
+"utf8": 120324,
+"seg_codec_art": 499,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4663551401869159,
+"codec_saving_art": 0.36915297092288246,
+"model_gz_bytes": 957925,
+"roundtrip_fail": 0,
+"codec_chars_art": 57023
 },
 {
 "code": "zho_Hant",
@@ -12895,9 +13434,9 @@
 "ratio_sent": 0.833201581027668,
 "ratio_art": 0.6962616822429907,
 "ratio_nat_art": 0.6962616822429907,
-"ratio_strip_art": 0.6962616822429907,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.001398736314088651,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.9271879219344544,
@@ -12939,10 +13478,17 @@
 "seg_art": 745,
 "seg_sent": 1054,
 "seg_nat_art": 745,
-"seg_strip_art": 745,
+"seg_strip_art": null,
 "chars": 40735,
 "utf16": 40735,
-"utf8": 116221
+"utf8": 116221,
+"seg_codec_art": 488,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.45607476635514016,
+"codec_saving_art": 0.34496644295302015,
+"model_gz_bytes": 946980,
+"roundtrip_fail": 0,
+"codec_chars_art": 56031
 },
 {
 "code": "yue_Hant",
@@ -12953,9 +13499,9 @@
 "ratio_sent": 0.8292490118577075,
 "ratio_art": 0.6934579439252336,
 "ratio_nat_art": 0.6934579439252336,
-"ratio_strip_art": 0.6934579439252336,
+"ratio_strip_art": null,
 "ucs2_frac": 1,
-"strip_altered_frac": 0.0017164856183026409,
+"strip_altered_frac": null,
 "ucs2_frac_sent": 1,
 "sent_ucs2_le3": 0,
 "trigger_char_frac": 0.9292883895131087,
@@ -12997,9 +13543,16 @@
 "seg_art": 742,
 "seg_sent": 1049,
 "seg_nat_art": 742,
-"seg_strip_art": 742,
+"seg_strip_art": null,
 "chars": 40050,
 "utf16": 40050,
-"utf8": 114418
+"utf8": 114418,
+"seg_codec_art": 479,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.44766355140186914,
+"codec_saving_art": 0.35444743935309975,
+"model_gz_bytes": 943725,
+"roundtrip_fail": 0,
+"codec_chars_art": 54884
 }
 ]
