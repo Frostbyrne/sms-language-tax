@@ -5,6 +5,11 @@ type: software
 authors:
   - family-names: Byrne
     given-names: James
+doi: "10.5281/zenodo.24943388"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24943388"
+    description: "Concept DOI (all versions), Zenodo"
 repository-code: "https://github.com/Frostbyrne/sms-language-tax"
 url: "https://frostbyrne.github.io/sms-language-tax/"
 license: MIT

@@ -1,5 +1,7 @@
 # The SMS Language Tax
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943388.svg)](https://doi.org/10.5281/zenodo.24943388)
+
 **Same message, different price.** An SMS segment costs the same whatever it carries, but it holds 160 characters only if every character is in the 1980s GSM-7 alphabet. A single `á`, `ş`, `ọ`, or any Hindi, Arabic, Amharic, Burmese, Russian or Greek letter switches the *whole* message to UCS-2, and every segment shrinks to 70 characters.
 
 We measured what that costs, exactly, across **204 languages**, using the FLORES-200 parallel corpus: the same 1,012 sentences, professionally translated.
@@ -78,3 +80,7 @@ FLORES-200 is formal text translated from English. Real SMS is shorter and more 
 ## License
 
 Code: MIT. Data and derived results: CC BY-SA 4.0 (FLORES-200 by the NLLB Team, Meta AI). GSM tables: Apache-2.0 (AOSP).
+
+## Citation
+
+Byrne, J. (2026). *The SMS Language Tax: measuring and closing the per-language cost of text messaging across 204 languages*. Zenodo. [doi:10.5281/zenodo.24943388](https://doi.org/10.5281/zenodo.24943388). See [`CITATION.cff`](CITATION.cff).

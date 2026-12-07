@@ -86,4 +86,6 @@ FLORES-200 is formal text translated from English. Real SMS traffic is shorter, 
 
 Code (MIT), data and results (CC BY-SA 4.0), interactive calculator and decoder: <https://github.com/Frostbyrne/sms-language-tax> and <https://frostbyrne.github.io/sms-language-tax/>.
 
+Cite as: Byrne, J. (2026). *The SMS Language Tax: measuring and closing the per-language cost of text messaging across 204 languages*. Zenodo. [doi:10.5281/zenodo.24943388](https://doi.org/10.5281/zenodo.24943388)
+
 **References.** NLLB Team et al. (2022), *No Language Left Behind: Scaling Human-Centered Machine Translation*, arXiv:2207.04672. 3GPP TS 23.038, *Alphabets and language-specific information*. 3GPP TS 23.040, *Technical realization of the Short Message Service*. Petrov et al. (2023), *Language Model Tokenizers Introduce Unfairness Between Languages*, NeurIPS. Android Open Source Project, `GsmAlphabet.java`.

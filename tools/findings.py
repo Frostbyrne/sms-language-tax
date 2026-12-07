@@ -104,6 +104,7 @@ UCS-2 at 70/67 code units, with each split backed up to a grapheme-cluster bound
 Models are about 0.8 MB each, and shrinking them for low-end phones is future work.</li>
 </ul>
 <p>All code, data and per-language results: <a href="https://github.com/Frostbyrne/sms-language-tax">github.com/Frostbyrne/sms-language-tax</a>.</p>
+<p>Cite as: Byrne, J. (2026). <em>The SMS Language Tax: measuring and closing the per-language cost of text messaging across 204 languages</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.24943388">doi:10.5281/zenodo.24943388</a></p>
 """
 open('site/findings.html', 'w').write(out)
 
