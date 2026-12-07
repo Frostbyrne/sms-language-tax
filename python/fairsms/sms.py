@@ -3,6 +3,7 @@
 Like the JS reference, counting works on UTF-16 code units. Python strings are
 converted to UTF-16 first, so astral characters (e.g. emoji) count as 2 units.
 """
+import unicodedata
 
 import re
 from array import array
@@ -76,21 +77,81 @@ def _gsm_for(u, lock, shift):
             "lock": lock, "shift": shift, "udhSeptets": udh}
 
 
-def _ucs2(u):
-    cost = []
-    i = 0
+def _gb9c(cp):
+    # UAX #29 GB9c (Unicode 15.1) Indic conjunct scripts: Devanagari, Bengali, Gujarati, Oriya, Telugu, Malayalam
+    return 0x0900 <= cp <= 0x09FF or 0x0A80 <= cp <= 0x0B7F or 0x0C00 <= cp <= 0x0C7F or 0x0D00 <= cp <= 0x0D7F
+
+
+def _grapheme_bounds(text):
+    """Set of UTF-16 offsets that are grapheme-cluster boundaries.
+
+    Uses the third-party `regex` module (\\X, full UAX #29) when installed; otherwise a stdlib
+    approximation: no break before combining marks / ZWJ / variation selectors / emoji modifiers,
+    after ZWJ, inside regional-indicator pairs, inside Hangul syllable sequences, or after a virama
+    that is followed by a letter (Indic conjuncts, UAX #29 GB9c).
+    """
+    try:
+        import regex  # type: ignore
+        clusters = regex.findall(r"\X", text)
+    except ImportError:
+        clusters = []
+        ri = 0
+        for ch in text:
+            cp = ord(ch)
+            cat = unicodedata.category(ch)
+            prev = clusters[-1][-1] if clusters else None
+            join = False
+            if prev is not None:
+                pcp = ord(prev)
+                if cat.startswith("M") or cp in (0x200D, 0x200C) or 0xFE00 <= cp <= 0xFE0F or 0x1F3FB <= cp <= 0x1F3FF or 0xE0020 <= cp <= 0xE007F:
+                    join = True
+                elif pcp == 0x200D:
+                    join = True
+                elif 0x1F1E6 <= cp <= 0x1F1FF and 0x1F1E6 <= pcp <= 0x1F1FF and ri % 2 == 1:
+                    join = True
+                elif unicodedata.combining(prev) == 9 and cat == "Lo" and _gb9c(pcp) and _gb9c(cp) and (pcp >> 7) == (cp >> 7):
+                    join = True
+                elif 0x1100 <= pcp <= 0x11FF and 0x1100 <= cp <= 0x11FF:
+                    join = True
+            ri = ri + 1 if 0x1F1E6 <= cp <= 0x1F1FF else 0
+            if join:
+                clusters[-1] += ch
+            else:
+                clusters.append(ch)
+    bounds = set()
+    pos = 0
+    for c in clusters:
+        bounds.add(pos)
+        pos += len(c.encode("utf-16-le", "surrogatepass")) // 2
+    bounds.add(pos)
+    return bounds
+
+
+def _ucs2(u, text=None):
+    """UCS-2 parts of up to 67 units; mirrors AOSP SmsMessageBase.findNextUnicodePosition
+    (a split backs up to the preceding grapheme-cluster boundary)."""
     n = len(u)
-    while i < n:
-        c = u[i]
-        if 0xD800 <= c <= 0xDBFF and i + 1 < n:
-            cost.append(2)
-            i += 1
-        else:
-            cost.append(1)
-        i += 1
     if n <= 70:
         return {"segments": 1, "units": n}
-    return {"segments": _split_count(cost, 67), "units": n}
+    bounds = _grapheme_bounds(text) if text is not None else None
+    pos = 0
+    count = 0
+    while pos < n:
+        nxt = min(pos + 67, n)
+        if nxt < n:
+            if bounds is not None and nxt not in bounds:
+                b = nxt - 1
+                while b > pos and b not in bounds:
+                    b -= 1
+                if b > pos:
+                    nxt = b
+                elif 0xD800 <= u[nxt - 1] <= 0xDBFF:
+                    nxt -= 1
+            elif bounds is None and 0xD800 <= u[nxt - 1] <= 0xDBFF:
+                nxt -= 1
+        pos = nxt
+        count += 1
+    return {"segments": count, "units": n}
 
 
 def segment(s, mode="default"):
@@ -125,7 +186,7 @@ def segment(s, mode="default"):
         out.update(best)
         return out
     out = {"encoding": "UCS-2"}
-    out.update(_ucs2(u))
+    out.update(_ucs2(u, s))
     return out
 
 

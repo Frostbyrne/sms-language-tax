@@ -16,6 +16,8 @@ assert.equal(segment('á').encoding, 'UCS-2'); assert.equal(segment('é').encodi
 // surrogate pairs: 2 units, not split
 assert.equal(seg('😀'.repeat(35)), 1); assert.equal(seg('😀'.repeat(36)), 2);
 assert.equal(seg('a' + '😀'.repeat(33)), 1); // 67 units
+// grapheme-aware UCS-2 split (AOSP findNextUnicodePosition): 'क्षि' cluster must not straddle the 67-unit boundary
+assert.equal(seg('á'.repeat(65) + 'क्षि' + 'a'.repeat(67)), 3); assert.equal(seg('á'.repeat(63) + 'क्षि' + 'a'.repeat(67)), 2);
 // national tables
 assert.equal(segment('ğış', 'national').encoding, 'GSM-7');
 assert.equal(segment('नमस्ते', 'national').table, 'Hindi/Default');
