@@ -1,0 +1,6 @@
+.venv/
+data/
+results/shards/
+results/codec_w*.log
+node_modules/
+__pycache__/

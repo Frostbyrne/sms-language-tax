@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The SMS Language Tax</title>
+<meta name="description" content="Same message, different price: how many more SMS segments 204 languages need than English to send the same text, and fairsms, an open codec that evens it out.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="The SMS Language Tax">
+<meta property="og:description" content="Same message, different price. Measured across 204 languages with the FLORES-200 parallel corpus.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='26' height='18' rx='5' fill='%232a78d6'/%3E%3Cpath d='M9 23l-2 6 7-6z' fill='%232a78d6'/%3E%3Ctext x='16' y='18.5' font-family='system-ui,sans-serif' font-size='11' font-weight='700' text-anchor='middle' fill='white'%3E2%C3%97%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  // Apply saved theme before first paint to avoid a flash.
+  try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="modulepreload" href="js/app.js">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="The SMS Language Tax, home">
+      <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="18" rx="5" fill="var(--series-1)"/><path d="M9 23l-2 6 7-6z" fill="var(--series-1)"/></svg>
+      The SMS Language Tax
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#try">Try it</a>
+      <a href="#decode">Decode</a>
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="#findings">Findings</a>
+      <a href="https://github.com/Frostbyrne/sms-language-tax">GitHub</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 1. Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Same message, different price</p>
+      <h1 id="hero-title">The SMS Language Tax</h1>
+      <p class="lede">An SMS segment costs the same whatever it carries. But a segment holds 160 characters only if every character is in the
+        GSM-7 alphabet: basic Latin plus a few Western European letters. A single <q>á</q>, <q>ṣ</q>, or any Hindi, Amharic, Burmese,
+        Russian or Greek letter switches the <em>whole</em> message to UCS-2, and the segment shrinks to 70 characters.</p>
+
+      <div class="hero-figure" aria-live="polite">
+        <span class="num" id="hero-n">…</span>
+        <span class="txt" id="hero-txt">languages pay at least 1.5× what English pays to send the same text message.</span>
+      </div>
+
+      <div class="tiles" id="hero-tiles" aria-label="Key numbers"></div>
+
+      <div class="hero-cta">
+        <a class="btn primary" href="#try">Try your own message</a>
+        <a class="btn" href="#leaderboard">See all 204 languages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Calculator -->
+  <section id="try" aria-labelledby="try-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Try it</p>
+        <h2 id="try-title">What does your message cost?</h2>
+        <p>Type or paste any text. We count segments exactly as phones do (3GPP TS 23.038, the same logic as Android), highlight the
+          characters that force UCS-2, and compress it with <strong>fairsms</strong>, using the model for the language you pick.
+          Everything runs in your browser. Nothing is sent anywhere.</p>
+      </div>
+
+      <div class="calc">
+        <div class="calc-input card">
+          <div class="field">
+            <span class="hint" id="ex-label">Example: the same news paragraph in different languages (FLORES-200)</span>
+            <div class="examples" id="examples" role="group" aria-labelledby="ex-label"></div>
+          </div>
+          <div class="field">
+            <label for="msg">Message</label>
+            <textarea id="msg" dir="auto" spellcheck="false" placeholder="Type a text message…"></textarea>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="lang">Language model for fairsms</label>
+              <select id="lang"></select>
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" id="norm" checked> Normalize typographic punctuation (curly quotes, dashes, …), as in the study</label>
+        </div>
+
+        <div class="results" aria-live="polite">
+          <div class="card" id="plain-card">
+            <div class="result-head">
+              <h3><span class="key s1" aria-hidden="true"></span>Plain SMS</h3>
+              <span class="badge" id="plain-enc">GSM-7</span>
+            </div>
+            <div class="big"><span class="n" id="plain-seg">0</span><span class="u" id="plain-seg-u">segments</span></div>
+            <div class="segbar s1" id="plain-bar" aria-hidden="true"></div>
+            <p class="meta" id="plain-meta"></p>
+            <div id="trig-wrap" hidden>
+              <p class="meta" style="margin-top:.7rem"><b id="trig-count"></b></p>
+              <div class="triggers" id="triggers"></div>
+              <div class="preview" id="preview" dir="auto" aria-label="Message with UCS-2 characters highlighted"></div>
+            </div>
+            <p class="compare" id="eng-compare" hidden></p>
+          </div>
+
+          <div class="card" id="codec-card">
+            <div class="result-head">
+              <h3><span class="key s2" aria-hidden="true"></span>With fairsms</h3>
+              <span class="badge">GSM-7 safe text</span>
+            </div>
+            <div class="status" id="codec-status" role="status"></div>
+            <div id="codec-body" hidden>
+              <div class="big"><span class="n" id="codec-seg">0</span><span class="u" id="codec-seg-u">segments</span></div>
+              <div class="segbar s2" id="codec-bar" aria-hidden="true"></div>
+              <p class="meta" id="codec-meta"></p>
+              <div class="verdict" id="codec-verdict"></div>
+              <div class="encoded field">
+                <label for="encoded">Encoded message (send this as an ordinary SMS)</label>
+                <textarea id="encoded" class="code" readonly></textarea>
+              </div>
+              <div class="actions">
+                <button class="btn small" type="button" id="copy-enc">Copy</button>
+                <button class="btn small" type="button" id="to-decoder">Open in decoder ↓</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Decoder -->
+  <section id="decode" aria-labelledby="decode-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Decode</p>
+        <h2 id="decode-title">Received a fairsms message?</h2>
+        <p>Paste it below. The first two characters name the language model, so the decoder loads the right one by itself.
+          Spaces and line breaks added in transit are ignored.</p>
+      </div>
+      <div class="decode">
+        <div class="card field">
+          <label for="dec-in">fairsms message</label>
+          <textarea id="dec-in" class="code" spellcheck="false" autocomplete="off" placeholder="Paste a fairsms message…"></textarea>
+          <div class="actions"><button class="btn primary" type="button" id="dec-btn">Decode</button></div>
+        </div>
+        <div class="card field">
+          <span id="dec-out-label" style="font-weight:550;font-size:.92rem">Decoded text</span>
+          <div class="status" id="dec-status" role="status"></div>
+          <div class="decoded" id="dec-out" dir="auto" aria-labelledby="dec-out-label" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Leaderboard -->
+  <section id="leaderboard" aria-labelledby="lb-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Leaderboard</p>
+        <h2 id="lb-title">The tax, language by language</h2>
+        <p>Segments needed to send the FLORES-200 test set as multi-sentence messages (one per news article, about 280 messages),
+          relative to English. Same content, professionally translated. <span id="lb-sub"></span></p>
+      </div>
+
+      <div class="card chart-card">
+        <div class="chart-top">
+          <div>
+            <h3 id="chart-title">SMS segments needed vs English, all 204 languages, ranked</h3>
+            <p class="sub">Hover, tap, or focus the chart and use ← → to inspect a language. Click to load it in the calculator.</p>
+          </div>
+          <ul class="legend" id="chart-legend">
+            <li><span class="lk-bar" aria-hidden="true"></span>Plain SMS</li>
+            <li id="legend-codec"><span class="lk-tick" aria-hidden="true"></span>With fairsms</li>
+            <li><span class="lk-ref" aria-hidden="true"></span>English = 1×</li>
+          </ul>
+        </div>
+        <div class="chart-scroll">
+          <div class="chart-box" id="chart"></div>
+        </div>
+        <div class="chart-foot">
+          <span id="chart-live" aria-live="polite"></span>
+          <a href="#lb-table">Skip to the table view</a>
+        </div>
+      </div>
+
+      <div class="table-tools">
+        <div class="field">
+          <label for="lb-search">Filter languages</label>
+          <input type="search" id="lb-search" placeholder="Name, code or script (e.g. Hindi, yor, Cyrl)" autocomplete="off">
+        </div>
+        <span class="count" id="lb-count" aria-live="polite"></span>
+      </div>
+      <div class="table-wrap" id="lb-table" tabindex="0" aria-label="Leaderboard table, scrollable">
+        <table>
+          <caption>Ratios are SMS segments relative to English plain SMS for the same content. Click a column header to sort.</caption>
+          <thead><tr id="lb-head"></tr></thead>
+          <tbody id="lb-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Method & findings: content loaded from findings.html -->
+  <section id="findings" aria-labelledby="findings-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Method &amp; findings</p>
+        <h2 id="findings-title">How we measured it, and what we found</h2>
+      </div>
+      <div class="prose" id="findings-content"><p class="hint">Loading…</p></div>
+    </div>
+  </section>
+</main>
+
+<!-- 6. Footer -->
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div>
+      <h2>The SMS Language Tax</h2>
+      <p>An open research project measuring what SMS costs across languages, and an open codec to fix it.</p>
+      <p><a href="https://github.com/Frostbyrne/sms-language-tax">Source code and data on GitHub</a></p>
+    </div>
+    <div>
+      <h2>License</h2>
+      <ul>
+        <li>Code (including fairsms): <a href="https://opensource.org/license/mit">MIT</a></li>
+        <li>Data and derived results: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, from FLORES-200</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Credits</h2>
+      <ul>
+        <li><a href="https://github.com/facebookresearch/flores/tree/main/flores200">FLORES-200</a> parallel corpus by the NLLB Team, Meta AI (CC BY-SA 4.0)</li>
+        <li>GSM 7-bit alphabet and national language tables from the Android Open Source Project <code>GsmAlphabet</code> (Apache-2.0)</li>
+        <li>Segmentation follows 3GPP TS 23.038 and TS 23.040</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<noscript><div class="wrap" style="padding:1rem 0">This site needs JavaScript for the calculator, decoder and leaderboard. The data is available on <a href="https://github.com/Frostbyrne/sms-language-tax">GitHub</a>.</div></noscript>
+</body>
+</html>
