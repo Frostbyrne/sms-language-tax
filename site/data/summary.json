@@ -1,0 +1,12557 @@
+[
+{
+"code": "shn_Mymr",
+"name": "Shan",
+"script": "Mymr",
+"speakers": 3748858,
+"weight": 3748858,
+"ratio_sent": 2.607905138339921,
+"ratio_art": 2.7728971962616824,
+"ratio_nat_art": 2.7728971962616824,
+"ratio_strip_art": 1.4149532710280375,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.51357615718814,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8868943901402465,
+"triggers": [
+[
+"်",
+28552
+],
+[
+"ၼ",
+12675
+],
+[
+"း",
+10085
+],
+[
+"ႈ",
+8548
+],
+[
+"င",
+6955
+],
+[
+"မ",
+6159
+],
+[
+"ဝ",
+5900
+],
+[
+"ူ",
+5810
+]
+],
+"tables": null,
+"seg_art": 2967,
+"seg_sent": 3299,
+"seg_nat_art": 2967,
+"seg_strip_art": 1514,
+"chars": 188240,
+"utf16": 188240,
+"utf8": 522128
+},
+{
+"code": "tum_Latn",
+"name": "Tumbuka",
+"script": "Latn",
+"speakers": 2368894,
+"weight": 2368894,
+"ratio_sent": 2.1470355731225297,
+"ratio_art": 2.52803738317757,
+"ratio_nat_art": 2.52803738317757,
+"ratio_strip_art": 1.202803738317757,
+"ucs2_frac": 0.9750889679715302,
+"strip_altered_frac": 0.013133067517584808,
+"ucs2_frac_sent": 0.7312252964426877,
+"sent_ucs2_le3": 0.5009881422924901,
+"trigger_char_frac": 0.013171314002271516,
+"triggers": [
+[
+"ŵ",
+2177
+],
+[
+"Ŵ",
+83
+],
+[
+"á",
+6
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ó",
+1
+]
+],
+"tables": null,
+"seg_art": 2705,
+"seg_sent": 2716,
+"seg_nat_art": 2705,
+"seg_strip_art": 1287,
+"chars": 172572,
+"utf16": 172572,
+"utf8": 174853
+},
+{
+"code": "dzo_Tibt",
+"name": "Dzongkha",
+"script": "Tibt",
+"speakers": 418555,
+"weight": 418555,
+"ratio_sent": 2.318577075098814,
+"ratio_art": 2.426168224299065,
+"ratio_nat_art": 2.426168224299065,
+"ratio_strip_art": 1.8925233644859814,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.2286903173529752,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9630801429550573,
+"triggers": [
+[
+"་",
+39965
+],
+[
+"ི",
+10953
+],
+[
+"ས",
+9340
+],
+[
+"ག",
+8129
+],
+[
+"ད",
+7397
+],
+[
+"ོ",
+6909
+],
+[
+"ན",
+5919
+],
+[
+"ུ",
+5592
+]
+],
+"tables": null,
+"seg_art": 2596,
+"seg_sent": 2933,
+"seg_nat_art": 2596,
+"seg_strip_art": 2025,
+"chars": 163408,
+"utf16": 163408,
+"utf8": 478158,
+"seg_codec_art": 572,
+"seg_codec_sent": 1018,
+"ratio_codec_art": 0.5345794392523364,
+"codec_saving_art": 0.7796610169491526,
+"model_gz_bytes": 446337,
+"roundtrip_fail": 0,
+"codec_chars_art": 66058
+},
+{
+"code": "mya_Mymr",
+"name": "Burmese",
+"script": "Mymr",
+"speakers": 37171608,
+"weight": 37171608,
+"ratio_sent": 2.3051383399209486,
+"ratio_art": 2.418691588785047,
+"ratio_nat_art": 2.418691588785047,
+"ratio_strip_art": 1.2813084112149533,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.49926174496644293,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9264933902885965,
+"triggers": [
+[
+"်",
+18844
+],
+[
+"း",
+9690
+],
+[
+"ာ",
+8951
+],
+[
+"ု",
+7431
+],
+[
+"က",
+6337
+],
+[
+"င",
+6319
+],
+[
+"ိ",
+6097
+],
+[
+"ေ",
+5840
+]
+],
+"tables": null,
+"seg_art": 2588,
+"seg_sent": 2916,
+"seg_nat_art": 2588,
+"seg_strip_art": 1371,
+"chars": 163169,
+"utf16": 163169,
+"utf8": 465514
+},
+{
+"code": "ell_Grek",
+"name": "Greek",
+"script": "Grek",
+"speakers": 12249403,
+"weight": 12249403,
+"ratio_sent": 2.2569169960474307,
+"ratio_art": 2.3420560747663552,
+"ratio_nat_art": 2.3420560747663552,
+"ratio_strip_art": 2.3420560747663552,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.09683951551854655,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8172496181609618,
+"triggers": [
+[
+"α",
+12455
+],
+[
+"ο",
+10357
+],
+[
+"τ",
+10052
+],
+[
+"ι",
+9014
+],
+[
+"ε",
+8518
+],
+[
+"ν",
+8269
+],
+[
+"ρ",
+5795
+],
+[
+"σ",
+5508
+]
+],
+"tables": null,
+"seg_art": 2506,
+"seg_sent": 2855,
+"seg_nat_art": 2506,
+"seg_strip_art": 2506,
+"chars": 157789,
+"utf16": 157789,
+"utf8": 287451,
+"seg_codec_art": 597,
+"seg_codec_sent": 1020,
+"ratio_codec_art": 0.5579439252336449,
+"codec_saving_art": 0.7617717478052674,
+"model_gz_bytes": 791496,
+"roundtrip_fail": 0,
+"codec_chars_art": 70285
+},
+{
+"code": "spa_Latn",
+"name": "Spanish",
+"script": "Latn",
+"speakers": 507161086,
+"weight": 507161086,
+"ratio_sent": 2.116205533596838,
+"ratio_art": 2.325233644859813,
+"ratio_nat_art": 1.3990654205607476,
+"ratio_strip_art": 1.1065420560747663,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.018311001812719458,
+"ucs2_frac_sent": 0.8725296442687747,
+"sent_ucs2_le3": 0.6432806324110671,
+"trigger_char_frac": 0.015142349547576142,
+"triggers": [
+[
+"ó",
+844
+],
+[
+"í",
+650
+],
+[
+"á",
+556
+],
+[
+"ú",
+149
+],
+[
+"»",
+82
+],
+[
+"«",
+81
+],
+[
+"Á",
+7
+],
+[
+"ğ",
+1
+]
+],
+"tables": {
+"Default/Spanish": 216,
+"Turkish/Spanish": 1,
+"Portuguese/Default": 4
+},
+"seg_art": 2488,
+"seg_sent": 2677,
+"seg_nat_art": 1497,
+"seg_strip_art": 1184,
+"chars": 157043,
+"utf16": 157043,
+"utf8": 159943
+},
+{
+"code": "kik_Latn",
+"name": "Kikuyu",
+"script": "Latn",
+"speakers": 9901888,
+"weight": 9901888,
+"ratio_sent": 2.198418972332016,
+"ratio_art": 2.2878504672897195,
+"ratio_nat_art": 2.2878504672897195,
+"ratio_strip_art": 1.0794392523364487,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.11057197089938521,
+"ucs2_frac_sent": 0.9970355731225297,
+"sent_ucs2_le3": 0.012845849802371542,
+"trigger_char_frac": 0.11108507452971425,
+"triggers": [
+[
+"ĩ",
+9595
+],
+[
+"ũ",
+6741
+],
+[
+"Ĩ",
+660
+],
+[
+"Ũ",
+57
+],
+[
+"á",
+4
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ú",
+1
+]
+],
+"tables": null,
+"seg_art": 2448,
+"seg_sent": 2781,
+"seg_nat_art": 2448,
+"seg_strip_art": 1155,
+"chars": 153630,
+"utf16": 153630,
+"utf8": 170702
+},
+{
+"code": "tam_Taml",
+"name": "Tamil",
+"script": "Taml",
+"speakers": 90608137,
+"weight": 90608137,
+"ratio_sent": 2.208695652173913,
+"ratio_art": 2.2822429906542054,
+"ratio_nat_art": 1.1271028037383177,
+"ratio_strip_art": 1.5345794392523364,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.3513677576008059,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8677484865983662,
+"triggers": [
+[
+"்",
+22185
+],
+[
+"க",
+10869
+],
+[
+"ு",
+9888
+],
+[
+"ி",
+8899
+],
+[
+"த",
+8227
+],
+[
+"ப",
+6689
+],
+[
+"ம",
+5861
+],
+[
+"ட",
+5385
+]
+],
+"tables": {
+"Tamil/Bengali": 138,
+"Tamil/Default": 141
+},
+"seg_art": 2442,
+"seg_sent": 2794,
+"seg_nat_art": 1206,
+"seg_strip_art": 1642,
+"chars": 154123,
+"utf16": 154123,
+"utf8": 421599
+},
+{
+"code": "gle_Latn",
+"name": "Irish",
+"script": "Latn",
+"speakers": 1254050,
+"weight": 1254050,
+"ratio_sent": 2.1913043478260867,
+"ratio_art": 2.270093457943925,
+"ratio_nat_art": 1.1177570093457945,
+"ratio_strip_art": 1.0822429906542057,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.06267910413661198,
+"ucs2_frac_sent": 0.9970355731225297,
+"sent_ucs2_le3": 0.10968379446640317,
+"trigger_char_frac": 0.05150135771536514,
+"triggers": [
+[
+"á",
+2676
+],
+[
+"í",
+2610
+],
+[
+"ú",
+1298
+],
+[
+"ó",
+1223
+],
+[
+"Ó",
+15
+],
+[
+"Á",
+11
+],
+[
+"Í",
+7
+],
+[
+"Ú",
+2
+]
+],
+"tables": {
+"Default/Spanish": 218,
+"Portuguese/Turkish": 1,
+"Portuguese/Default": 55,
+"Turkish/Spanish": 1
+},
+"seg_art": 2429,
+"seg_sent": 2772,
+"seg_nat_art": 1196,
+"seg_strip_art": 1158,
+"chars": 152462,
+"utf16": 152462,
+"utf8": 162072,
+"seg_codec_art": 509,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.47570093457943924,
+"codec_saving_art": 0.7904487443392343,
+"model_gz_bytes": 895724,
+"roundtrip_fail": 0,
+"codec_chars_art": 59342
+},
+{
+"code": "nso_Latn",
+"name": "Northern Sotho",
+"script": "Latn",
+"speakers": 5681604,
+"weight": 5681604,
+"ratio_sent": 2.099604743083004,
+"ratio_art": 2.244859813084112,
+"ratio_nat_art": 2.244859813084112,
+"ratio_strip_art": 1.0841121495327102,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.024881290297087084,
+"ucs2_frac_sent": 0.9130434782608695,
+"sent_ucs2_le3": 0.43873517786561267,
+"trigger_char_frac": 0.024988419032492885,
+"triggers": [
+[
+"š",
+3754
+],
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+]
+],
+"tables": null,
+"seg_art": 2402,
+"seg_sent": 2656,
+"seg_nat_art": 2402,
+"seg_strip_art": 1160,
+"chars": 151110,
+"utf16": 151110,
+"utf8": 154896
+},
+{
+"code": "mal_Mlym",
+"name": "Malayalam",
+"script": "Mlym",
+"speakers": 45922588,
+"weight": 45922588,
+"ratio_sent": 2.1462450592885376,
+"ratio_art": 2.216822429906542,
+"ratio_nat_art": 1.855140186915888,
+"ratio_strip_art": 1.4822429906542056,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.35336492006690523,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8784954732951197,
+"triggers": [
+[
+"്",
+19838
+],
+[
+"ി",
+9106
+],
+[
+"ക",
+8577
+],
+[
+"ന",
+7430
+],
+[
+"ു",
+7041
+],
+[
+"ത",
+5781
+],
+[
+"ാ",
+5763
+],
+[
+"യ",
+4879
+]
+],
+"tables": {
+"Malayalam/Malayalam": 105
+},
+"seg_art": 2372,
+"seg_sent": 2715,
+"seg_nat_art": 1985,
+"seg_strip_art": 1586,
+"chars": 149336,
+"utf16": 149336,
+"utf8": 411721
+},
+{
+"code": "ron_Latn",
+"name": "Romanian",
+"script": "Latn",
+"speakers": 20043506,
+"weight": 20043506,
+"ratio_sent": 2.132806324110672,
+"ratio_art": 2.21588785046729,
+"ratio_nat_art": 2.21588785046729,
+"ratio_strip_art": 1.0663551401869158,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.05356975451659993,
+"ucs2_frac_sent": 0.9901185770750988,
+"sent_ucs2_le3": 0.12648221343873517,
+"trigger_char_frac": 0.053799619129650686,
+"triggers": [
+[
+"ă",
+3409
+],
+[
+"ț",
+1355
+],
+[
+"ș",
+1222
+],
+[
+"î",
+1218
+],
+[
+"â",
+551
+],
+[
+"Î",
+100
+],
+[
+"«",
+56
+],
+[
+"»",
+55
+]
+],
+"tables": null,
+"seg_art": 2371,
+"seg_sent": 2698,
+"seg_nat_art": 2371,
+"seg_strip_art": 1141,
+"chars": 148607,
+"utf16": 148607,
+"utf8": 156615
+},
+{
+"code": "bod_Tibt",
+"name": "Tibetan",
+"script": "Tibt",
+"speakers": 3061778,
+"weight": 3061778,
+"ratio_sent": 2.1446640316205534,
+"ratio_art": 2.214018691588785,
+"ratio_nat_art": 2.214018691588785,
+"ratio_strip_art": 1.7112149532710281,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.23869365287147987,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9809554006921629,
+"triggers": [
+[
+"་",
+35940
+],
+[
+"ས",
+9328
+],
+[
+"ི",
+8564
+],
+[
+"ག",
+7588
+],
+[
+"ད",
+7420
+],
+[
+"ོ",
+6977
+],
+[
+"ར",
+5696
+],
+[
+"ན",
+5210
+]
+],
+"tables": null,
+"seg_art": 2369,
+"seg_sent": 2713,
+"seg_nat_art": 2369,
+"seg_strip_art": 1831,
+"chars": 148231,
+"utf16": 148231,
+"utf8": 439045,
+"seg_codec_art": 535,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.5,
+"codec_saving_art": 0.774166314900802,
+"model_gz_bytes": 512849,
+"roundtrip_fail": 0,
+"codec_chars_art": 63224
+},
+{
+"code": "bel_Cyrl",
+"name": "Belarusian",
+"script": "Cyrl",
+"speakers": 10022172,
+"weight": 10022172,
+"ratio_sent": 2.1367588932806325,
+"ratio_art": 2.1990654205607476,
+"ratio_nat_art": 2.1990654205607476,
+"ratio_strip_art": 2.1990654205607476,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.030865525540869423,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.828310058036227,
+"triggers": [
+[
+"а",
+19450
+],
+[
+"н",
+8424
+],
+[
+"і",
+6534
+],
+[
+"ы",
+5905
+],
+[
+"р",
+5526
+],
+[
+"с",
+4496
+],
+[
+"л",
+4477
+],
+[
+"т",
+4475
+]
+],
+"tables": null,
+"seg_art": 2353,
+"seg_sent": 2703,
+"seg_nat_art": 2353,
+"seg_strip_art": 2353,
+"chars": 148011,
+"utf16": 148011,
+"utf8": 270612,
+"seg_codec_art": 584,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.5457943925233645,
+"codec_saving_art": 0.7518062048448788,
+"model_gz_bytes": 773781,
+"roundtrip_fail": 0,
+"codec_chars_art": 68070
+},
+{
+"code": "smo_Latn",
+"name": "Samoan",
+"script": "Latn",
+"speakers": 252638,
+"weight": 252638,
+"ratio_sent": 1.7367588932806324,
+"ratio_art": 2.194392523364486,
+"ratio_nat_art": 2.188785046728972,
+"ratio_strip_art": 1.0934579439252337,
+"ucs2_frac": 0.9074733096085409,
+"strip_altered_frac": 0.007251995438996579,
+"ucs2_frac_sent": 0.5513833992094862,
+"sent_ucs2_le3": 0.48023715415019763,
+"trigger_char_frac": 0.0072474205206096475,
+"triggers": [
+[
+"ā",
+375
+],
+[
+"ʻ",
+240
+],
+[
+"ū",
+192
+],
+[
+"ē",
+131
+],
+[
+"ō",
+124
+],
+[
+"ī",
+27
+],
+[
+"ṑ",
+2
+],
+[
+"á",
+2
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 1
+},
+"seg_art": 2348,
+"seg_sent": 2197,
+"seg_nat_art": 2342,
+"seg_strip_art": 1170,
+"chars": 152744,
+"utf16": 152744,
+"utf8": 153868
+},
+{
+"code": "als_Latn",
+"name": "Tosk Albanian",
+"script": "Latn",
+"speakers": 6798944,
+"weight": 6798944,
+"ratio_sent": 2.132806324110672,
+"ratio_art": 2.1906542056074767,
+"ratio_nat_art": 2.1906542056074767,
+"ratio_strip_art": 1.0626168224299066,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0773206686827275,
+"ucs2_frac_sent": 0.9990118577075099,
+"sent_ucs2_le3": 0.040513833992094864,
+"trigger_char_frac": 0.0776097687004528,
+"triggers": [
+[
+"ë",
+11206
+],
+[
+"ç",
+201
+],
+[
+"Ë",
+2
+],
+[
+"²",
+2
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": null,
+"seg_art": 2344,
+"seg_sent": 2698,
+"seg_nat_art": 2344,
+"seg_strip_art": 1137,
+"chars": 147082,
+"utf16": 147082,
+"utf8": 158516,
+"seg_codec_art": 503,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4700934579439252,
+"codec_saving_art": 0.7854095563139931,
+"model_gz_bytes": 892577,
+"roundtrip_fail": 0,
+"codec_chars_art": 58849
+},
+{
+"code": "mri_Latn",
+"name": "Māori",
+"script": "Latn",
+"speakers": 144514,
+"weight": 144514,
+"ratio_sent": 2.1138339920948614,
+"ratio_art": 2.183177570093458,
+"ratio_nat_art": 2.183177570093458,
+"ratio_strip_art": 1.033644859813084,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.04936997610254182,
+"ucs2_frac_sent": 0.9940711462450593,
+"sent_ucs2_le3": 0.16106719367588934,
+"trigger_char_frac": 0.049622695577419045,
+"triggers": [
+[
+"ā",
+4455
+],
+[
+"ō",
+1032
+],
+[
+"ē",
+935
+],
+[
+"ū",
+455
+],
+[
+"ī",
+331
+],
+[
+"Ā",
+25
+],
+[
+"Ū",
+15
+],
+[
+"Ī",
+12
+]
+],
+"tables": null,
+"seg_art": 2336,
+"seg_sent": 2674,
+"seg_nat_art": 2336,
+"seg_strip_art": 1106,
+"chars": 146566,
+"utf16": 146566,
+"utf8": 153840
+},
+{
+"code": "glg_Latn",
+"name": "Galician",
+"script": "Latn",
+"speakers": 3323918,
+"weight": 3323918,
+"ratio_sent": 2.0221343873517785,
+"ratio_art": 2.175700934579439,
+"ratio_nat_art": 1.297196261682243,
+"ratio_strip_art": 1.0691588785046728,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.0239849132648893,
+"ucs2_frac_sent": 0.8903162055335968,
+"sent_ucs2_le3": 0.5790513833992095,
+"trigger_char_frac": 0.01893221487071767,
+"triggers": [
+[
+"ó",
+817
+],
+[
+"í",
+742
+],
+[
+"á",
+713
+],
+[
+"ú",
+332
+],
+[
+"»",
+66
+],
+[
+"«",
+65
+],
+[
+"Á",
+8
+],
+[
+"ª",
+8
+]
+],
+"tables": {
+"Default/Spanish": 219,
+"Turkish/Spanish": 2,
+"Portuguese/Default": 4
+},
+"seg_art": 2328,
+"seg_sent": 2558,
+"seg_nat_art": 1388,
+"seg_strip_art": 1144,
+"chars": 146153,
+"utf16": 146153,
+"utf8": 149696
+},
+{
+"code": "hye_Armn",
+"name": "Armenian",
+"script": "Armn",
+"speakers": 5413737,
+"weight": 5413737,
+"ratio_sent": 2.0988142292490117,
+"ratio_art": 2.174766355140187,
+"ratio_nat_art": 2.174766355140187,
+"ratio_strip_art": 2.174766355140187,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0017929332524354578,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8478102989942174,
+"triggers": [
+[
+"ա",
+18699
+],
+[
+"ն",
+12153
+],
+[
+"ր",
+9830
+],
+[
+"ո",
+9514
+],
+[
+"ե",
+8307
+],
+[
+"ի",
+6813
+],
+[
+"ւ",
+5040
+],
+[
+"մ",
+4645
+]
+],
+"tables": null,
+"seg_art": 2327,
+"seg_sent": 2655,
+"seg_nat_art": 2327,
+"seg_strip_art": 2327,
+"chars": 145956,
+"utf16": 145956,
+"utf8": 269653
+},
+{
+"code": "mlt_Latn",
+"name": "Maltese",
+"script": "Latn",
+"speakers": 469730,
+"weight": 469730,
+"ratio_sent": 2.109090909090909,
+"ratio_art": 2.174766355140187,
+"ratio_nat_art": 2.174766355140187,
+"ratio_strip_art": 1.0495327102803738,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0391173929900217,
+"ucs2_frac_sent": 0.9841897233201581,
+"sent_ucs2_le3": 0.26679841897233203,
+"trigger_char_frac": 0.03858826424587116,
+"triggers": [
+[
+"ħ",
+2588
+],
+[
+"ġ",
+1127
+],
+[
+"ż",
+996
+],
+[
+"ċ",
+792
+],
+[
+"Ġ",
+52
+],
+[
+"Ħ",
+37
+],
+[
+"Ċ",
+23
+],
+[
+"Ż",
+10
+]
+],
+"tables": null,
+"seg_art": 2327,
+"seg_sent": 2668,
+"seg_nat_art": 2327,
+"seg_strip_art": 1123,
+"chars": 146288,
+"utf16": 146288,
+"utf8": 152047
+},
+{
+"code": "lij_Latn",
+"name": "Ligurian",
+"script": "Latn",
+"speakers": 524298,
+"weight": 524298,
+"ratio_sent": 1.981818181818182,
+"ratio_art": 2.1710280373831776,
+"ratio_nat_art": 1.9990654205607477,
+"ratio_strip_art": 1.0420560747663552,
+"ucs2_frac": 0.9928825622775801,
+"strip_altered_frac": 0.03496303362747436,
+"ucs2_frac_sent": 0.8557312252964426,
+"sent_ucs2_le3": 0.6225296442687747,
+"trigger_char_frac": 0.016223360543472305,
+"triggers": [
+[
+"ç",
+898
+],
+[
+"â",
+734
+],
+[
+"î",
+273
+],
+[
+"ë",
+187
+],
+[
+"ô",
+116
+],
+[
+"ê",
+94
+],
+[
+"ï",
+13
+],
+[
+"«",
+12
+]
+],
+"tables": {
+"Default/Portuguese": 51,
+"Default/Turkish": 4
+},
+"seg_art": 2323,
+"seg_sent": 2507,
+"seg_nat_art": 2139,
+"seg_strip_art": 1115,
+"chars": 146024,
+"utf16": 146024,
+"utf8": 152214
+},
+{
+"code": "tgk_Cyrl",
+"name": "Tajik",
+"script": "Cyrl",
+"speakers": 11226901,
+"weight": 11226901,
+"ratio_sent": 2.1122529644268773,
+"ratio_art": 2.1710280373831776,
+"ratio_nat_art": 2.1710280373831776,
+"ratio_strip_art": 2.1710280373831776,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0196868924588151,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8197704711237865,
+"triggers": [
+[
+"а",
+18912
+],
+[
+"и",
+12437
+],
+[
+"о",
+11075
+],
+[
+"р",
+7911
+],
+[
+"н",
+7680
+],
+[
+"д",
+7133
+],
+[
+"м",
+5127
+],
+[
+"т",
+4885
+]
+],
+"tables": null,
+"seg_art": 2323,
+"seg_sent": 2672,
+"seg_nat_art": 2323,
+"seg_strip_art": 2323,
+"chars": 145864,
+"utf16": 145864,
+"utf8": 265445
+},
+{
+"code": "khm_Khmr",
+"name": "Khmer",
+"script": "Khmr",
+"speakers": 15186693,
+"weight": 15186693,
+"ratio_sent": 2.1059288537549405,
+"ratio_art": 2.1682242990654204,
+"ratio_nat_art": 2.1682242990654204,
+"ratio_strip_art": 1.4383177570093457,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.3587638590782944,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9153493676277625,
+"triggers": [
+[
+"ា",
+11644
+],
+[
+"្",
+11214
+],
+[
+"ន",
+8779
+],
+[
+"រ",
+7492
+],
+[
+"ក",
+6136
+],
+[
+"ប",
+5772
+],
+[
+"ស",
+4845
+],
+[
+"ម",
+4422
+]
+],
+"tables": null,
+"seg_art": 2320,
+"seg_sent": 2664,
+"seg_nat_art": 2320,
+"seg_strip_art": 1539,
+"chars": 145563,
+"utf16": 145563,
+"utf8": 412025
+},
+{
+"code": "ltz_Latn",
+"name": "Luxembourgish",
+"script": "Latn",
+"speakers": 449740,
+"weight": 449740,
+"ratio_sent": 1.7936758893280633,
+"ratio_art": 2.155140186915888,
+"ratio_nat_art": 2.155140186915888,
+"ratio_strip_art": 1.0495327102803738,
+"ucs2_frac": 0.9537366548042705,
+"strip_altered_frac": 0.026752176522554235,
+"ucs2_frac_sent": 0.6482213438735178,
+"sent_ucs2_le3": 0.6086956521739131,
+"trigger_char_frac": 0.0076852178156089895,
+"triggers": [
+[
+"ë",
+1075
+],
+[
+"Ë",
+40
+],
+[
+"á",
+4
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+]
+],
+"tables": null,
+"seg_art": 2306,
+"seg_sent": 2269,
+"seg_nat_art": 2306,
+"seg_strip_art": 1123,
+"chars": 147556,
+"utf16": 147556,
+"utf8": 151530
+},
+{
+"code": "azj_Latn",
+"name": "North Azerbaijani",
+"script": "Latn",
+"speakers": 10000000.0,
+"weight": 10000000.0,
+"ratio_sent": 2.094071146245059,
+"ratio_art": 2.1514018691588785,
+"ratio_nat_art": 2.1514018691588785,
+"ratio_strip_art": 1.0373831775700935,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.15764126268008138,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0.003952569169960474,
+"trigger_char_frac": 0.13741158797387804,
+"triggers": [
+[
+"ə",
+11979
+],
+[
+"ı",
+4120
+],
+[
+"ş",
+1783
+],
+[
+"ç",
+1037
+],
+[
+"ğ",
+546
+],
+[
+"İ",
+134
+],
+[
+"Ş",
+96
+],
+[
+"Ə",
+58
+]
+],
+"tables": null,
+"seg_art": 2302,
+"seg_sent": 2649,
+"seg_nat_art": 2302,
+"seg_strip_art": 1110,
+"chars": 143787,
+"utf16": 143787,
+"utf8": 166576,
+"seg_codec_art": 508,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4747663551401869,
+"codec_saving_art": 0.7793223284100782,
+"model_gz_bytes": 931846,
+"roundtrip_fail": 0,
+"codec_chars_art": 59098
+},
+{
+"code": "fur_Latn",
+"name": "Friulian",
+"script": "Latn",
+"speakers": 36579,
+"weight": 36579,
+"ratio_sent": 2.056126482213439,
+"ratio_art": 2.149532710280374,
+"ratio_nat_art": 2.046728971962617,
+"ratio_strip_art": 1.0373831775700935,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.03137627435998045,
+"ucs2_frac_sent": 0.9496047430830039,
+"sent_ucs2_le3": 0.5158102766798419,
+"trigger_char_frac": 0.024678631225006572,
+"triggers": [
+[
+"â",
+1920
+],
+[
+"ô",
+417
+],
+[
+"û",
+415
+],
+[
+"î",
+389
+],
+[
+"ç",
+210
+],
+[
+"ê",
+193
+],
+[
+"á",
+7
+],
+[
+"í",
+4
+]
+],
+"tables": {
+"Default/Portuguese": 32,
+"Turkish/Portuguese": 1
+},
+"seg_art": 2300,
+"seg_sent": 2601,
+"seg_nat_art": 2190,
+"seg_strip_art": 1110,
+"chars": 144538,
+"utf16": 144538,
+"utf8": 149104
+},
+{
+"code": "kat_Geor",
+"name": "Georgian",
+"script": "Geor",
+"speakers": 4324688,
+"weight": 4324688,
+"ratio_sent": 2.0782608695652174,
+"ratio_art": 2.1457943925233645,
+"ratio_nat_art": 2.1457943925233645,
+"ratio_strip_art": 2.1457943925233645,
+"ucs2_frac": 1,
+"strip_altered_frac": 1.382523520181387e-05,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8516174304532697,
+"triggers": [
+[
+"ა",
+17268
+],
+[
+"ი",
+14475
+],
+[
+"ე",
+11273
+],
+[
+"ს",
+8450
+],
+[
+"რ",
+7331
+],
+[
+"ო",
+6353
+],
+[
+"მ",
+6235
+],
+[
+"დ",
+5308
+]
+],
+"tables": null,
+"seg_art": 2296,
+"seg_sent": 2629,
+"seg_nat_art": 2296,
+"seg_strip_art": 2296,
+"chars": 143932,
+"utf16": 143932,
+"utf8": 389079
+},
+{
+"code": "nus_Latn",
+"name": "Nuer",
+"script": "Latn",
+"speakers": 711407,
+"weight": 711407,
+"ratio_sent": 2.0616600790513835,
+"ratio_art": 2.1392523364485982,
+"ratio_nat_art": 2.1392523364485982,
+"ratio_strip_art": 0.9710280373831776,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.2259451548834454,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.19024270654572198,
+"triggers": [
+[
+"ɛ",
+10017
+],
+[
+"̱",
+9622
+],
+[
+"ɔ",
+3394
+],
+[
+"ŋ",
+1768
+],
+[
+"ë",
+1290
+],
+[
+"ɣ",
+665
+],
+[
+"̈",
+209
+],
+[
+"Ɛ",
+100
+]
+],
+"tables": null,
+"seg_art": 2289,
+"seg_sent": 2608,
+"seg_nat_art": 2289,
+"seg_strip_art": 1039,
+"chars": 142765,
+"utf16": 142765,
+"utf8": 175194
+},
+{
+"code": "por_Latn",
+"name": "Portuguese",
+"script": "Latn",
+"speakers": 249463920,
+"weight": 249463920,
+"ratio_sent": 2.0324110671936757,
+"ratio_art": 2.1392523364485982,
+"ratio_nat_art": 1.060747663551402,
+"ratio_strip_art": 1.0523364485981308,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.02763871361411197,
+"ucs2_frac_sent": 0.9229249011857708,
+"sent_ucs2_le3": 0.5355731225296443,
+"trigger_char_frac": 0.02288012154411201,
+"triggers": [
+[
+"ã",
+850
+],
+[
+"ç",
+640
+],
+[
+"á",
+494
+],
+[
+"í",
+354
+],
+[
+"ê",
+248
+],
+[
+"ó",
+224
+],
+[
+"õ",
+192
+],
+[
+"ú",
+112
+]
+],
+"tables": {
+"Default/Portuguese": 237,
+"Turkish/Portuguese": 1,
+"Portuguese/Default": 27,
+"Default/Spanish": 9
+},
+"seg_art": 2289,
+"seg_sent": 2571,
+"seg_nat_art": 1135,
+"seg_strip_art": 1126,
+"chars": 143487,
+"utf16": 143487,
+"utf8": 147483
+},
+{
+"code": "kbp_Latn",
+"name": "Kabiyè",
+"script": "Latn",
+"speakers": 1000000.0,
+"weight": 1000000.0,
+"ratio_sent": 2.073517786561265,
+"ratio_art": 2.1289719626168226,
+"ratio_nat_art": 2.1289719626168226,
+"ratio_strip_art": 2.1570093457943926,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.17546875652500732,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.2599552572706935,
+"triggers": [
+[
+"ɩ",
+9758
+],
+[
+"ɛ",
+8574
+],
+[
+"ɔ",
+6202
+],
+[
+"ʋ",
+5609
+],
+[
+"ɖ",
+2310
+],
+[
+"ɣ",
+2255
+],
+[
+"ŋ",
+1768
+],
+[
+"ι",
+216
+]
+],
+"tables": null,
+"seg_art": 2278,
+"seg_sent": 2623,
+"seg_nat_art": 2278,
+"seg_strip_art": 2308,
+"chars": 143040,
+"utf16": 143040,
+"utf8": 180714
+},
+{
+"code": "cat_Latn",
+"name": "Catalan",
+"script": "Latn",
+"speakers": 8218782,
+"weight": 8218782,
+"ratio_sent": 1.7960474308300396,
+"ratio_art": 2.1261682242990654,
+"ratio_nat_art": 1.4635514018691589,
+"ratio_strip_art": 1.0700934579439252,
+"ucs2_frac": 0.9537366548042705,
+"strip_altered_frac": 0.02059688658063019,
+"ucs2_frac_sent": 0.6709486166007905,
+"sent_ucs2_le3": 0.6116600790513834,
+"trigger_char_frac": 0.008628494608905595,
+"triggers": [
+[
+"ó",
+521
+],
+[
+"í",
+331
+],
+[
+"ç",
+144
+],
+[
+"ú",
+79
+],
+[
+"·",
+72
+],
+[
+"ï",
+68
+],
+[
+"À",
+13
+],
+[
+"Í",
+9
+]
+],
+"tables": {
+"Default/Spanish": 161,
+"Default/Portuguese": 7,
+"Default/Turkish": 3
+},
+"seg_art": 2275,
+"seg_sent": 2272,
+"seg_nat_art": 1566,
+"seg_strip_art": 1145,
+"chars": 145796,
+"utf16": 145796,
+"utf8": 148829,
+"seg_codec_art": 491,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.4588785046728972,
+"codec_saving_art": 0.7841758241758242,
+"model_gz_bytes": 887780,
+"roundtrip_fail": 0,
+"codec_chars_art": 56741
+},
+{
+"code": "rus_Cyrl",
+"name": "Russian",
+"script": "Cyrl",
+"speakers": 193610712,
+"weight": 193610712,
+"ratio_sent": 2.0695652173913044,
+"ratio_art": 2.121495327102804,
+"ratio_nat_art": 2.121495327102804,
+"ratio_strip_art": 2.121495327102804,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.011258375517234137,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.830593401643959,
+"triggers": [
+[
+"о",
+12563
+],
+[
+"е",
+9663
+],
+[
+"и",
+9437
+],
+[
+"а",
+9027
+],
+[
+"н",
+7829
+],
+[
+"т",
+7554
+],
+[
+"с",
+6018
+],
+[
+"р",
+5760
+]
+],
+"tables": null,
+"seg_art": 2270,
+"seg_sent": 2618,
+"seg_nat_art": 2270,
+"seg_strip_art": 2270,
+"chars": 142096,
+"utf16": 142096,
+"utf8": 260125
+},
+{
+"code": "ydd_Hebr",
+"name": "Eastern Yiddish",
+"script": "Hebr",
+"speakers": 916209,
+"weight": 916209,
+"ratio_sent": 2.056126482213439,
+"ratio_art": 2.116822429906542,
+"ratio_nat_art": 2.116822429906542,
+"ratio_strip_art": 2.116822429906542,
+"ucs2_frac": 1,
+"strip_altered_frac": 0,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8105706993076023,
+"triggers": [
+[
+"י",
+15056
+],
+[
+"א",
+13094
+],
+[
+"ע",
+12930
+],
+[
+"ו",
+10516
+],
+[
+"ר",
+7830
+],
+[
+"ט",
+6675
+],
+[
+"ן",
+6343
+],
+[
+"נ",
+5370
+]
+],
+"tables": null,
+"seg_art": 2265,
+"seg_sent": 2601,
+"seg_nat_art": 2265,
+"seg_strip_art": 2265,
+"chars": 141826,
+"utf16": 141826,
+"utf8": 256789
+},
+{
+"code": "oci_Latn",
+"name": "Occitan",
+"script": "Latn",
+"speakers": 2055966,
+"weight": 2055966,
+"ratio_sent": 1.6387351778656127,
+"ratio_art": 2.1130841121495325,
+"ratio_nat_art": 1.2616822429906542,
+"ratio_strip_art": 1.0822429906542057,
+"ucs2_frac": 0.8647686832740213,
+"strip_altered_frac": 0.02521435837814271,
+"ucs2_frac_sent": 0.466403162055336,
+"sent_ucs2_le3": 0.4515810276679842,
+"trigger_char_frac": 0.004487192252291721,
+"triggers": [
+[
+"ç",
+255
+],
+[
+"á",
+183
+],
+[
+"í",
+138
+],
+[
+"ï",
+34
+],
+[
+"ó",
+25
+],
+[
+"È",
+12
+],
+[
+"ú",
+8
+],
+[
+"Í",
+7
+]
+],
+"tables": {
+"Default/Spanish": 150,
+"Default/Turkish": 49,
+"Default/Portuguese": 2
+},
+"seg_art": 2261,
+"seg_sent": 2073,
+"seg_nat_art": 1350,
+"seg_strip_art": 1158,
+"chars": 150651,
+"utf16": 150651,
+"utf8": 154476
+},
+{
+"code": "tuk_Latn",
+"name": "Turkmen",
+"script": "Latn",
+"speakers": 7177805,
+"weight": 7177805,
+"ratio_sent": 2.0316205533596836,
+"ratio_art": 2.108411214953271,
+"ratio_nat_art": 2.108411214953271,
+"ratio_strip_art": 1.0233644859813085,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.10106462206271412,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0.058300395256917,
+"trigger_char_frac": 0.07044161473855323,
+"triggers": [
+[
+"ý",
+4301
+],
+[
+"ň",
+2118
+],
+[
+"ş",
+1797
+],
+[
+"ç",
+1389
+],
+[
+"Ý",
+105
+],
+[
+"Ş",
+100
+],
+[
+"ž",
+57
+],
+[
+"⁣",
+9
+]
+],
+"tables": null,
+"seg_art": 2256,
+"seg_sent": 2570,
+"seg_nat_art": 2256,
+"seg_strip_art": 1095,
+"chars": 140258,
+"utf16": 140258,
+"utf8": 154528
+},
+{
+"code": "uig_Arab",
+"name": "Uyghur",
+"script": "Arab",
+"speakers": 8197414,
+"weight": 8197414,
+"ratio_sent": 2.038735177865613,
+"ratio_art": 2.105607476635514,
+"ratio_nat_art": 2.105607476635514,
+"ratio_strip_art": 2.105607476635514,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.031010990878703758,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8593150480149775,
+"triggers": [
+[
+"ى",
+18431
+],
+[
+"ا",
+11171
+],
+[
+"ل",
+7621
+],
+[
+"ە",
+7513
+],
+[
+"ن",
+7315
+],
+[
+"ر",
+6431
+],
+[
+"ت",
+5012
+],
+[
+"ۇ",
+4559
+]
+],
+"tables": null,
+"seg_art": 2253,
+"seg_sent": 2579,
+"seg_nat_art": 2253,
+"seg_strip_art": 2253,
+"chars": 140477,
+"utf16": 140477,
+"utf8": 261199
+},
+{
+"code": "fra_Latn",
+"name": "French",
+"script": "Latn",
+"speakers": 332956351,
+"weight": 332956351,
+"ratio_sent": 1.616600790513834,
+"ratio_art": 2.0962616822429907,
+"ratio_nat_art": 1.6355140186915889,
+"ratio_strip_art": 1.114018691588785,
+"ucs2_frac": 0.7758007117437722,
+"strip_altered_frac": 0.03198949673982339,
+"ucs2_frac_sent": 0.40217391304347827,
+"sent_ucs2_le3": 0.37648221343873517,
+"trigger_char_frac": 0.004312094155844156,
+"triggers": [
+[
+"ê",
+204
+],
+[
+"»",
+101
+],
+[
+"«",
+100
+],
+[
+"ô",
+57
+],
+[
+"î",
+49
+],
+[
+"â",
+45
+],
+[
+"ç",
+42
+],
+[
+"û",
+28
+]
+],
+"tables": {
+"Default/Portuguese": 94,
+"Default/Turkish": 11,
+"Default/Spanish": 1
+},
+"seg_art": 2243,
+"seg_sent": 2045,
+"seg_nat_art": 1750,
+"seg_strip_art": 1192,
+"chars": 157696,
+"utf16": 157696,
+"utf8": 162767,
+"seg_codec_art": 510,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4766355140186916,
+"codec_saving_art": 0.7726259473918858,
+"model_gz_bytes": 891635,
+"roundtrip_fail": 0,
+"codec_chars_art": 58922
+},
+{
+"code": "sat_Olck",
+"name": "Santali",
+"script": "Olck",
+"speakers": 7750215,
+"weight": 7750215,
+"ratio_sent": 2.0324110671936757,
+"ratio_art": 2.0897196261682245,
+"ratio_nat_art": 2.0897196261682245,
+"ratio_strip_art": 2.0897196261682245,
+"ucs2_frac": 1,
+"strip_altered_frac": 0,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8206879779114599,
+"triggers": [
+[
+"ᱟ",
+19330
+],
+[
+"ᱮ",
+8498
+],
+[
+"ᱚ",
+8357
+],
+[
+"ᱨ",
+7137
+],
+[
+"ᱱ",
+6044
+],
+[
+"ᱤ",
+5864
+],
+[
+"ᱠ",
+5624
+],
+[
+"ᱜ",
+4356
+]
+],
+"tables": null,
+"seg_art": 2236,
+"seg_sent": 2571,
+"seg_nat_art": 2236,
+"seg_strip_art": 2236,
+"chars": 139801,
+"utf16": 139801,
+"utf8": 369267
+},
+{
+"code": "pol_Latn",
+"name": "Polish",
+"script": "Latn",
+"speakers": 41500500,
+"weight": 41500500,
+"ratio_sent": 2.025296442687747,
+"ratio_art": 2.086915887850467,
+"ratio_nat_art": 2.086915887850467,
+"ratio_strip_art": 1.0046728971962617,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.05894140803286171,
+"ucs2_frac_sent": 0.9960474308300395,
+"sent_ucs2_le3": 0.0958498023715415,
+"trigger_char_frac": 0.05922160968650757,
+"triggers": [
+[
+"ł",
+1661
+],
+[
+"ą",
+1376
+],
+[
+"ę",
+1228
+],
+[
+"ż",
+1173
+],
+[
+"ó",
+1164
+],
+[
+"ś",
+759
+],
+[
+"ć",
+552
+],
+[
+"ń",
+230
+]
+],
+"tables": null,
+"seg_art": 2233,
+"seg_sent": 2562,
+"seg_nat_art": 2233,
+"seg_strip_art": 1075,
+"chars": 139493,
+"utf16": 139493,
+"utf8": 147761
+},
+{
+"code": "knc_Latn",
+"name": "Central Kanuri (Latin)",
+"script": "Latn",
+"speakers": 4000000.0,
+"weight": 4000000.0,
+"ratio_sent": 2.027667984189723,
+"ratio_art": 2.081308411214953,
+"ratio_nat_art": 2.081308411214953,
+"ratio_strip_art": 1.8186915887850468,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.013491171692157944,
+"ucs2_frac_sent": 0.9960474308300395,
+"sent_ucs2_le3": 0.14723320158102768,
+"trigger_char_frac": 0.05309352517985611,
+"triggers": [
+[
+"ǝ",
+3997
+],
+[
+"ə",
+1863
+],
+[
+"ә",
+1502
+],
+[
+"́",
+8
+],
+[
+"ʻ",
+3
+],
+[
+"̀",
+2
+],
+[
+"ğ",
+1
+],
+[
+"á",
+1
+]
+],
+"tables": null,
+"seg_art": 2227,
+"seg_sent": 2565,
+"seg_nat_art": 2227,
+"seg_strip_art": 1946,
+"chars": 139000,
+"utf16": 139000,
+"utf8": 146390
+},
+{
+"code": "pap_Latn",
+"name": "Papiamento",
+"script": "Latn",
+"speakers": 216652,
+"weight": 216652,
+"ratio_sent": 1.8671936758893282,
+"ratio_art": 2.0794392523364484,
+"ratio_nat_art": 1.0626168224299066,
+"ratio_strip_art": 1.0018691588785047,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.021922018512562095,
+"ucs2_frac_sent": 0.8162055335968379,
+"sent_ucs2_le3": 0.7094861660079052,
+"trigger_char_frac": 0.012969376463994712,
+"triggers": [
+[
+"á",
+1058
+],
+[
+"í",
+447
+],
+[
+"ó",
+220
+],
+[
+"ú",
+58
+],
+[
+"Á",
+7
+],
+[
+"´",
+4
+],
+[
+"Ò",
+2
+],
+[
+"²",
+2
+]
+],
+"tables": {
+"Default/Spanish": 269,
+"Turkish/Spanish": 1,
+"Portuguese/Default": 1
+},
+"seg_art": 2225,
+"seg_sent": 2362,
+"seg_nat_art": 1137,
+"seg_strip_art": 1072,
+"chars": 139174,
+"utf16": 139174,
+"utf8": 142249
+},
+{
+"code": "vie_Latn",
+"name": "Vietnamese",
+"script": "Latn",
+"speakers": 92370781,
+"weight": 92370781,
+"ratio_sent": 2.0221343873517785,
+"ratio_art": 2.073831775700935,
+"ratio_nat_art": 2.073831775700935,
+"ratio_strip_art": 1.0074766355140188,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.21294661441511276,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.19004293084166096,
+"triggers": [
+[
+"đ",
+2592
+],
+[
+"ư",
+1695
+],
+[
+"á",
+1545
+],
+[
+"ế",
+991
+],
+[
+"ó",
+896
+],
+[
+"ộ",
+894
+],
+[
+"ạ",
+809
+],
+[
+"ô",
+806
+]
+],
+"tables": null,
+"seg_art": 2219,
+"seg_sent": 2558,
+"seg_nat_art": 2219,
+"seg_strip_art": 1078,
+"chars": 138595,
+"utf16": 138595,
+"utf8": 183402
+},
+{
+"code": "kan_Knda",
+"name": "Kannada",
+"script": "Knda",
+"speakers": 52137810,
+"weight": 52137810,
+"ratio_sent": 2.0047430830039525,
+"ratio_art": 2.0700934579439254,
+"ratio_nat_art": 1.7046728971962617,
+"ratio_strip_art": 1.4037383177570093,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.33939708191101703,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8590560301143767,
+"triggers": [
+[
+"್",
+12054
+],
+[
+"ಿ",
+8920
+],
+[
+"ು",
+7514
+],
+[
+"ರ",
+6904
+],
+[
+"ಾ",
+6206
+],
+[
+"ದ",
+5852
+],
+[
+"ನ",
+5585
+],
+[
+"ತ",
+5383
+]
+],
+"tables": {
+"Kannada/Bengali": 40,
+"Kannada/Default": 66
+},
+"seg_art": 2215,
+"seg_sent": 2536,
+"seg_nat_art": 1824,
+"seg_strip_art": 1502,
+"chars": 138140,
+"utf16": 138140,
+"utf8": 375476
+},
+{
+"code": "scn_Latn",
+"name": "Sicilian",
+"script": "Latn",
+"speakers": 499912,
+"weight": 499912,
+"ratio_sent": 1.8268774703557311,
+"ratio_art": 2.0682242990654207,
+"ratio_nat_art": 1.9214953271028037,
+"ratio_strip_art": 0.9990654205607477,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.03638138720190665,
+"ucs2_frac_sent": 0.7905138339920948,
+"sent_ucs2_le3": 0.6482213438735178,
+"trigger_char_frac": 0.013487670580424476,
+"triggers": [
+[
+"â",
+479
+],
+[
+"ḍ",
+362
+],
+[
+"ô",
+300
+],
+[
+"û",
+253
+],
+[
+"î",
+220
+],
+[
+"ê",
+195
+],
+[
+"À",
+15
+],
+[
+"È",
+13
+]
+],
+"tables": {
+"Default/Portuguese": 46
+},
+"seg_art": 2213,
+"seg_sent": 2311,
+"seg_nat_art": 2056,
+"seg_strip_art": 1069,
+"chars": 138571,
+"utf16": 138571,
+"utf8": 144008
+},
+{
+"code": "hun_Latn",
+"name": "Hungarian",
+"script": "Latn",
+"speakers": 12313193,
+"weight": 12313193,
+"ratio_sent": 2.017391304347826,
+"ratio_art": 2.067289719626168,
+"ratio_nat_art": 2.0299065420560747,
+"ratio_strip_art": 1.0046728971962617,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.09847452032777004,
+"ucs2_frac_sent": 0.9940711462450593,
+"sent_ucs2_le3": 0.13043478260869565,
+"trigger_char_frac": 0.056176290258592707,
+"triggers": [
+[
+"á",
+4223
+],
+[
+"ó",
+1160
+],
+[
+"ő",
+1038
+],
+[
+"í",
+729
+],
+[
+"ú",
+368
+],
+[
+"ű",
+231
+],
+[
+"Á",
+24
+],
+[
+"Ú",
+4
+]
+],
+"tables": {
+"Default/Spanish": 14
+},
+"seg_art": 2212,
+"seg_sent": 2552,
+"seg_nat_art": 2172,
+"seg_strip_art": 1075,
+"chars": 138635,
+"utf16": 138635,
+"utf8": 152365
+},
+{
+"code": "bul_Cyrl",
+"name": "Bulgarian",
+"script": "Cyrl",
+"speakers": 7684021,
+"weight": 7684021,
+"ratio_sent": 2.017391304347826,
+"ratio_art": 2.061682242990654,
+"ratio_nat_art": 2.061682242990654,
+"ratio_strip_art": 2.061682242990654,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.004142699394473033,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8139538258383759,
+"triggers": [
+[
+"а",
+13419
+],
+[
+"и",
+10845
+],
+[
+"о",
+10142
+],
+[
+"е",
+9955
+],
+[
+"т",
+8920
+],
+[
+"н",
+8006
+],
+[
+"р",
+5689
+],
+[
+"с",
+5335
+]
+],
+"tables": null,
+"seg_art": 2206,
+"seg_sent": 2552,
+"seg_nat_art": 2206,
+"seg_strip_art": 2206,
+"chars": 137826,
+"utf16": 137826,
+"utf8": 250012,
+"seg_codec_art": 524,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.4897196261682243,
+"codec_saving_art": 0.7624660018132366,
+"model_gz_bytes": 746732,
+"roundtrip_fail": 0,
+"codec_chars_art": 61516
+},
+{
+"code": "mkd_Cyrl",
+"name": "Macedonian",
+"script": "Cyrl",
+"speakers": 1612846,
+"weight": 1612846,
+"ratio_sent": 1.9976284584980237,
+"ratio_art": 2.0579439252336447,
+"ratio_nat_art": 2.0579439252336447,
+"ratio_strip_art": 2.0579439252336447,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.003413732877206657,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.818729276556843,
+"triggers": [
+[
+"а",
+14777
+],
+[
+"о",
+11722
+],
+[
+"и",
+10667
+],
+[
+"е",
+10294
+],
+[
+"т",
+8469
+],
+[
+"н",
+7610
+],
+[
+"р",
+5434
+],
+[
+"с",
+4942
+]
+],
+"tables": null,
+"seg_art": 2202,
+"seg_sent": 2527,
+"seg_nat_art": 2202,
+"seg_strip_art": 2202,
+"chars": 137827,
+"utf16": 137827,
+"utf8": 250681
+},
+{
+"code": "szl_Latn",
+"name": "Silesian",
+"script": "Latn",
+"speakers": 503702,
+"weight": 503702,
+"ratio_sent": 1.9960474308300395,
+"ratio_art": 2.0542056074766357,
+"ratio_nat_art": 2.0542056074766357,
+"ratio_strip_art": 0.9953271028037384,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.058470894874022586,
+"ucs2_frac_sent": 0.9970355731225297,
+"sent_ucs2_le3": 0.10177865612648221,
+"trigger_char_frac": 0.058767441352655596,
+"triggers": [
+[
+"ō",
+3156
+],
+[
+"ł",
+1375
+],
+[
+"ô",
+1013
+],
+[
+"ż",
+914
+],
+[
+"ś",
+591
+],
+[
+"ć",
+499
+],
+[
+"ń",
+326
+],
+[
+"ź",
+94
+]
+],
+"tables": null,
+"seg_art": 2198,
+"seg_sent": 2525,
+"seg_nat_art": 2198,
+"seg_strip_art": 1065,
+"chars": 137389,
+"utf16": 137389,
+"utf8": 145473
+},
+{
+"code": "khk_Cyrl",
+"name": "Halh Mongolian",
+"script": "Cyrl",
+"speakers": 6735778,
+"weight": 6735778,
+"ratio_sent": 2.0031620553359684,
+"ratio_art": 2.0495327102803738,
+"ratio_nat_art": 2.0495327102803738,
+"ratio_strip_art": 2.0495327102803738,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.037149388584491454,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8380756434950096,
+"triggers": [
+[
+"а",
+13057
+],
+[
+"н",
+9129
+],
+[
+"э",
+8032
+],
+[
+"г",
+7189
+],
+[
+"л",
+6845
+],
+[
+"р",
+5998
+],
+[
+"о",
+5961
+],
+[
+"д",
+5614
+]
+],
+"tables": null,
+"seg_art": 2193,
+"seg_sent": 2534,
+"seg_nat_art": 2193,
+"seg_strip_art": 2193,
+"chars": 137064,
+"utf16": 137064,
+"utf8": 251934
+},
+{
+"code": "tur_Latn",
+"name": "Turkish",
+"script": "Latn",
+"speakers": 82419545,
+"weight": 82419545,
+"ratio_sent": 1.9960474308300395,
+"ratio_art": 2.0495327102803738,
+"ratio_nat_art": 1.0130841121495326,
+"ratio_strip_art": 0.9887850467289719,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.08815923459557666,
+"ucs2_frac_sent": 0.9930830039525692,
+"sent_ucs2_le3": 0.07608695652173914,
+"trigger_char_frac": 0.06809946086085496,
+"triggers": [
+[
+"ı",
+5173
+],
+[
+"ş",
+1586
+],
+[
+"ç",
+1247
+],
+[
+"ğ",
+1084
+],
+[
+"İ",
+115
+],
+[
+"Ş",
+20
+],
+[
+"â",
+8
+],
+[
+"²",
+2
+]
+],
+"tables": {
+"Default/Turkish": 200,
+"Turkish/Default": 67,
+"Turkish/Portuguese": 5,
+"Turkish/Spanish": 3
+},
+"seg_art": 2193,
+"seg_sent": 2525,
+"seg_nat_art": 1084,
+"seg_strip_art": 1058,
+"chars": 135772,
+"utf16": 135772,
+"utf8": 147813
+},
+{
+"code": "mni_Beng",
+"name": "Manipuri",
+"script": "Beng",
+"speakers": 1568600,
+"weight": 1568600,
+"ratio_sent": 1.9968379446640316,
+"ratio_art": 2.0448598130841122,
+"ratio_nat_art": 2.0355140186915888,
+"ratio_strip_art": 1.4205607476635513,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.33662877622702786,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8446089644739054,
+"triggers": [
+[
+"া",
+13331
+],
+[
+"ন",
+7706
+],
+[
+"ম",
+7072
+],
+[
+"ি",
+6935
+],
+[
+"্",
+6163
+],
+[
+"ব",
+4749
+],
+[
+"ক",
+4215
+],
+[
+"দ",
+4195
+]
+],
+"tables": {
+"Bengali/Gujarati": 2,
+"Bengali/Bengali": 1
+},
+"seg_art": 2188,
+"seg_sent": 2526,
+"seg_nat_art": 2178,
+"seg_strip_art": 1520,
+"chars": 136829,
+"utf16": 136829,
+"utf8": 367963
+},
+{
+"code": "ast_Latn",
+"name": "Asturian",
+"script": "Latn",
+"speakers": 614645,
+"weight": 614645,
+"ratio_sent": 1.9272727272727272,
+"ratio_art": 2.041121495327103,
+"ratio_nat_art": 1.047663551401869,
+"ratio_strip_art": 0.9887850467289719,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.022752582046858965,
+"ucs2_frac_sent": 0.9071146245059288,
+"sent_ucs2_le3": 0.6669960474308301,
+"trigger_char_frac": 0.018183813844577783,
+"triggers": [
+[
+"á",
+883
+],
+[
+"ó",
+741
+],
+[
+"í",
+681
+],
+[
+"ú",
+152
+],
+[
+"Á",
+7
+],
+[
+"Ú",
+6
+],
+[
+"ḥ",
+4
+],
+[
+"Ḥ",
+3
+]
+],
+"tables": {
+"Default/Spanish": 264,
+"Turkish/Spanish": 1,
+"Portuguese/Default": 6
+},
+"seg_art": 2184,
+"seg_sent": 2438,
+"seg_nat_art": 1121,
+"seg_strip_art": 1058,
+"chars": 136660,
+"utf16": 136660,
+"utf8": 139809,
+"seg_codec_art": 480,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4485981308411215,
+"codec_saving_art": 0.7802197802197802,
+"model_gz_bytes": 880735,
+"roundtrip_fail": 0,
+"codec_chars_art": 54894
+},
+{
+"code": "kaz_Cyrl",
+"name": "Kazakh",
+"script": "Cyrl",
+"speakers": 14411915,
+"weight": 14411915,
+"ratio_sent": 1.983399209486166,
+"ratio_art": 2.0317757009345794,
+"ratio_nat_art": 2.0317757009345794,
+"ratio_strip_art": 2.0317757009345794,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.01409309225504164,
+"ucs2_frac_sent": 0.9990118577075099,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8451803448148558,
+"triggers": [
+[
+"а",
+14318
+],
+[
+"е",
+8884
+],
+[
+"н",
+8045
+],
+[
+"ы",
+8020
+],
+[
+"р",
+6822
+],
+[
+"т",
+6629
+],
+[
+"л",
+5993
+],
+[
+"і",
+5981
+]
+],
+"tables": null,
+"seg_art": 2174,
+"seg_sent": 2509,
+"seg_nat_art": 2174,
+"seg_strip_art": 2174,
+"chars": 135435,
+"utf16": 135435,
+"utf8": 249902
+},
+{
+"code": "kir_Cyrl",
+"name": "Kyrgyz",
+"script": "Cyrl",
+"speakers": 3445240,
+"weight": 3445240,
+"ratio_sent": 1.975494071146245,
+"ratio_art": 2.0308411214953273,
+"ratio_nat_art": 2.0308411214953273,
+"ratio_strip_art": 2.0308411214953273,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.01281891358423281,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8445541194523135,
+"triggers": [
+[
+"а",
+14980
+],
+[
+"н",
+9362
+],
+[
+"р",
+6920
+],
+[
+"т",
+6502
+],
+[
+"к",
+6342
+],
+[
+"л",
+6107
+],
+[
+"ы",
+5730
+],
+[
+"е",
+5469
+]
+],
+"tables": null,
+"seg_art": 2173,
+"seg_sent": 2499,
+"seg_nat_art": 2173,
+"seg_strip_art": 2173,
+"chars": 135552,
+"utf16": 135552,
+"utf8": 250040
+},
+{
+"code": "fon_Latn",
+"name": "Fon",
+"script": "Latn",
+"speakers": 3674275,
+"weight": 3674275,
+"ratio_sent": 1.9889328063241107,
+"ratio_art": 2.02803738317757,
+"ratio_nat_art": 2.02803738317757,
+"ratio_strip_art": 1.9551401869158878,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.20004065867046147,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.19894293317563572,
+"triggers": [
+[
+"ɔ",
+7779
+],
+[
+"ɛ",
+5566
+],
+[
+"́",
+4200
+],
+[
+"ɖ",
+3675
+],
+[
+"ó",
+1879
+],
+[
+"̌",
+830
+],
+[
+"í",
+630
+],
+[
+"̀",
+509
+]
+],
+"tables": null,
+"seg_art": 2170,
+"seg_sent": 2516,
+"seg_nat_art": 2170,
+"seg_strip_art": 2092,
+"chars": 135280,
+"utf16": 135280,
+"utf8": 165652,
+"seg_codec_art": 526,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.491588785046729,
+"codec_saving_art": 0.7576036866359447,
+"model_gz_bytes": 905313,
+"roundtrip_fail": 0,
+"codec_chars_art": 61526
+},
+{
+"code": "ory_Orya",
+"name": "Odia",
+"script": "Orya",
+"speakers": 45092160,
+"weight": 45092160,
+"ratio_sent": 1.9778656126482212,
+"ratio_art": 2.0233644859813085,
+"ratio_nat_art": 1.4878504672897197,
+"ratio_strip_art": 1.4317757009345795,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.3139236220993987,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8397226239477881,
+"triggers": [
+[
+"ା",
+10449
+],
+[
+"୍",
+10308
+],
+[
+"ର",
+9370
+],
+[
+"ି",
+8623
+],
+[
+"କ",
+6140
+],
+[
+"େ",
+4981
+],
+[
+"ବ",
+4579
+],
+[
+"ନ",
+4239
+]
+],
+"tables": {
+"Oriya/Oriya": 158
+},
+"seg_art": 2165,
+"seg_sent": 2502,
+"seg_nat_art": 1592,
+"seg_strip_art": 1532,
+"chars": 134835,
+"utf16": 134835,
+"utf8": 361283
+},
+{
+"code": "ukr_Cyrl",
+"name": "Ukrainian",
+"script": "Cyrl",
+"speakers": 24080585,
+"weight": 24080585,
+"ratio_sent": 1.9731225296442687,
+"ratio_art": 2.022429906542056,
+"ratio_nat_art": 2.022429906542056,
+"ratio_strip_art": 2.022429906542056,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.014434346646158851,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8269096370314196,
+"triggers": [
+[
+"о",
+10060
+],
+[
+"а",
+9073
+],
+[
+"н",
+7698
+],
+[
+"і",
+7128
+],
+[
+"и",
+6924
+],
+[
+"т",
+5991
+],
+[
+"в",
+5608
+],
+[
+"р",
+5207
+]
+],
+"tables": null,
+"seg_art": 2164,
+"seg_sent": 2496,
+"seg_nat_art": 2164,
+"seg_strip_art": 2164,
+"chars": 134502,
+"utf16": 134502,
+"utf8": 245726
+},
+{
+"code": "ibo_Latn",
+"name": "Igbo",
+"script": "Latn",
+"speakers": 30777110,
+"weight": 30777110,
+"ratio_sent": 1.883794466403162,
+"ratio_art": 2.0158878504672897,
+"ratio_nat_art": 2.0158878504672897,
+"ratio_strip_art": 0.9766355140186916,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0955984613108448,
+"ucs2_frac_sent": 0.9100790513833992,
+"sent_ucs2_le3": 0.02865612648221344,
+"trigger_char_frac": 0.0955410225921522,
+"triggers": [
+[
+"ụ",
+5151
+],
+[
+"ọ",
+3750
+],
+[
+"ị",
+3531
+],
+[
+"Ọ",
+164
+],
+[
+"̀",
+97
+],
+[
+"Ụ",
+88
+],
+[
+"́",
+20
+],
+[
+"Ị",
+16
+]
+],
+"tables": null,
+"seg_art": 2157,
+"seg_sent": 2383,
+"seg_nat_art": 2157,
+"seg_strip_art": 1045,
+"chars": 134560,
+"utf16": 134560,
+"utf8": 160194
+},
+{
+"code": "lvs_Latn",
+"name": "Standard Latvian",
+"script": "Latn",
+"speakers": 1098762,
+"weight": 1098762,
+"ratio_sent": 1.9628458498023715,
+"ratio_art": 2.0149532710280376,
+"ratio_nat_art": 2.0149532710280376,
+"ratio_strip_art": 0.974766355140187,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.09019735769042571,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0.025691699604743084,
+"trigger_char_frac": 0.09071121348331358,
+"triggers": [
+[
+"ā",
+4609
+],
+[
+"ī",
+2180
+],
+[
+"ē",
+1876
+],
+[
+"š",
+1234
+],
+[
+"ū",
+515
+],
+[
+"ņ",
+500
+],
+[
+"ļ",
+462
+],
+[
+"ž",
+274
+]
+],
+"tables": null,
+"seg_art": 2156,
+"seg_sent": 2483,
+"seg_nat_art": 2156,
+"seg_strip_art": 1043,
+"chars": 134151,
+"utf16": 134151,
+"utf8": 146325
+},
+{
+"code": "crh_Latn",
+"name": "Crimean Tatar",
+"script": "Latn",
+"speakers": 199706,
+"weight": 199706,
+"ratio_sent": 1.9604743083003953,
+"ratio_art": 2.0121495327102803,
+"ratio_nat_art": 1.050467289719626,
+"ratio_strip_art": 1.0158878504672897,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.09788518296606973,
+"ucs2_frac_sent": 0.9960474308300395,
+"sent_ucs2_le3": 0.07509881422924901,
+"trigger_char_frac": 0.07178449776138274,
+"triggers": [
+[
+"ı",
+5485
+],
+[
+"ş",
+1449
+],
+[
+"ğ",
+1191
+],
+[
+"ç",
+1058
+],
+[
+"â",
+266
+],
+[
+"İ",
+98
+],
+[
+"Ş",
+73
+],
+[
+"а",
+5
+]
+],
+"tables": {
+"Turkish/Portuguese": 133,
+"Default/Turkish": 100,
+"Turkish/Default": 30,
+"Turkish/Spanish": 1
+},
+"seg_art": 2153,
+"seg_sent": 2480,
+"seg_nat_art": 1124,
+"seg_strip_art": 1087,
+"chars": 134458,
+"utf16": 134458,
+"utf8": 147710,
+"seg_codec_art": 491,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4588785046728972,
+"codec_saving_art": 0.7719461216906642,
+"model_gz_bytes": 919308,
+"roundtrip_fail": 0,
+"codec_chars_art": 56779
+},
+{
+"code": "fao_Latn",
+"name": "Faroese",
+"script": "Latn",
+"speakers": 72984,
+"weight": 72984,
+"ratio_sent": 1.9778656126482212,
+"ratio_art": 2.007476635514019,
+"ratio_nat_art": 2.007476635514019,
+"ratio_strip_art": 0.9775700934579439,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.06216442393856134,
+"ucs2_frac_sent": 0.9980237154150198,
+"sent_ucs2_le3": 0.08300395256916997,
+"trigger_char_frac": 0.06248045391591833,
+"triggers": [
+[
+"ð",
+3346
+],
+[
+"í",
+1594
+],
+[
+"á",
+1400
+],
+[
+"ó",
+1060
+],
+[
+"ú",
+563
+],
+[
+"ý",
+336
+],
+[
+"Í",
+58
+],
+[
+"Á",
+13
+]
+],
+"tables": null,
+"seg_art": 2148,
+"seg_sent": 2502,
+"seg_nat_art": 2148,
+"seg_strip_art": 1046,
+"chars": 134298,
+"utf16": 134298,
+"utf8": 144396,
+"seg_codec_art": 487,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.45514018691588787,
+"codec_saving_art": 0.7732774674115457,
+"model_gz_bytes": 895788,
+"roundtrip_fail": 0,
+"codec_chars_art": 56103
+},
+{
+"code": "mar_Deva",
+"name": "Marathi",
+"script": "Deva",
+"speakers": 98639100,
+"weight": 98639100,
+"ratio_sent": 1.9620553359683794,
+"ratio_art": 2.0037383177570094,
+"ratio_nat_art": 1.1158878504672898,
+"ratio_strip_art": 1.3878504672897196,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.32751916287887267,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8346591420766668,
+"triggers": [
+[
+"ा",
+13183
+],
+[
+"्",
+8968
+],
+[
+"र",
+6287
+],
+[
+"े",
+5965
+],
+[
+"त",
+5668
+],
+[
+"य",
+5075
+],
+[
+"क",
+4733
+],
+[
+"ी",
+4240
+]
+],
+"tables": {
+"Hindi/Hindi": 48,
+"Hindi/Bengali": 91,
+"Hindi/Default": 112
+},
+"seg_art": 2144,
+"seg_sent": 2482,
+"seg_nat_art": 1194,
+"seg_strip_art": 1485,
+"chars": 133252,
+"utf16": 133252,
+"utf8": 355696
+},
+{
+"code": "bak_Cyrl",
+"name": "Bashkir",
+"script": "Cyrl",
+"speakers": 1830673,
+"weight": 1830673,
+"ratio_sent": 1.9557312252964427,
+"ratio_art": 2.000934579439252,
+"ratio_nat_art": 2.000934579439252,
+"ratio_strip_art": 2.000934579439252,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.015562721124994402,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8363741434822092,
+"triggers": [
+[
+"а",
+12598
+],
+[
+"н",
+7576
+],
+[
+"р",
+7290
+],
+[
+"ә",
+6900
+],
+[
+"е",
+6703
+],
+[
+"л",
+6639
+],
+[
+"ы",
+6635
+],
+[
+"т",
+6112
+]
+],
+"tables": null,
+"seg_art": 2141,
+"seg_sent": 2474,
+"seg_nat_art": 2141,
+"seg_strip_art": 2141,
+"chars": 133243,
+"utf16": 133243,
+"utf8": 244688,
+"seg_codec_art": 517,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.48317757009345796,
+"codec_saving_art": 0.7585240541802896,
+"model_gz_bytes": 806192,
+"roundtrip_fail": 0,
+"codec_chars_art": 59885
+},
+{
+"code": "pan_Guru",
+"name": "Punjabi",
+"script": "Guru",
+"speakers": 219603181,
+"weight": 219603181,
+"ratio_sent": 1.9509881422924902,
+"ratio_art": 1.997196261682243,
+"ratio_nat_art": 1.030841121495327,
+"ratio_strip_art": 1.4327102803738319,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.3079145728643216,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7884965635094925,
+"triggers": [
+[
+"ਾ",
+8862
+],
+[
+"ਰ",
+6035
+],
+[
+"ੀ",
+5078
+],
+[
+"ੇ",
+4922
+],
+[
+"ਿ",
+4887
+],
+[
+"ਕ",
+4551
+],
+[
+"ਦ",
+4402
+],
+[
+"ਨ",
+4382
+]
+],
+"tables": {
+"Punjabi/Punjabi": 240,
+"Punjabi/Gujarati": 36,
+"Punjabi/Bengali": 1
+},
+"seg_art": 2137,
+"seg_sent": 2468,
+"seg_nat_art": 1103,
+"seg_strip_art": 1533,
+"chars": 133421,
+"utf16": 133421,
+"utf8": 343826
+},
+{
+"code": "grn_Latn",
+"name": "Guarani",
+"script": "Latn",
+"speakers": 6095531,
+"weight": 6095531,
+"ratio_sent": 1.9367588932806323,
+"ratio_art": 1.9962616822429906,
+"ratio_nat_art": 1.9747663551401868,
+"ratio_strip_art": 0.9691588785046729,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.05709584533113945,
+"ucs2_frac_sent": 0.9762845849802372,
+"sent_ucs2_le3": 0.30039525691699603,
+"trigger_char_frac": 0.038669213530464604,
+"triggers": [
+[
+"ã",
+1097
+],
+[
+"á",
+852
+],
+[
+"ĩ",
+726
+],
+[
+"ó",
+579
+],
+[
+"í",
+390
+],
+[
+"ẽ",
+324
+],
+[
+"ý",
+291
+],
+[
+"̃",
+209
+]
+],
+"tables": {
+"Default/Portuguese": 7
+},
+"seg_art": 2136,
+"seg_sent": 2450,
+"seg_nat_art": 2113,
+"seg_strip_art": 1037,
+"chars": 132974,
+"utf16": 132974,
+"utf8": 141067
+},
+{
+"code": "tat_Cyrl",
+"name": "Tatar",
+"script": "Cyrl",
+"speakers": 1971494,
+"weight": 1971494,
+"ratio_sent": 1.949407114624506,
+"ratio_art": 1.9953271028037383,
+"ratio_nat_art": 1.9953271028037383,
+"ratio_strip_art": 1.9953271028037383,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.00735733046800382,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.83605056833102,
+"triggers": [
+[
+"а",
+12661
+],
+[
+"н",
+8368
+],
+[
+"р",
+7906
+],
+[
+"е",
+7374
+],
+[
+"л",
+7371
+],
+[
+"ә",
+6789
+],
+[
+"к",
+5951
+],
+[
+"ы",
+5624
+]
+],
+"tables": null,
+"seg_art": 2135,
+"seg_sent": 2466,
+"seg_nat_art": 2135,
+"seg_strip_art": 2135,
+"chars": 133285,
+"utf16": 133285,
+"utf8": 244721
+},
+{
+"code": "tel_Telu",
+"name": "Telugu",
+"script": "Telu",
+"speakers": 101457360,
+"weight": 101457360,
+"ratio_sent": 1.9415019762845849,
+"ratio_art": 1.9925233644859812,
+"ratio_nat_art": 1.3878504672897196,
+"ratio_strip_art": 1.3271028037383177,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.35634177101162057,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8346013918451761,
+"triggers": [
+[
+"్",
+10134
+],
+[
+"ి",
+9096
+],
+[
+"ా",
+7600
+],
+[
+"ు",
+6654
+],
+[
+"ర",
+6577
+],
+[
+"న",
+6039
+],
+[
+"ం",
+5322
+],
+[
+"ల",
+5167
+]
+],
+"tables": {
+"Telugu/Bengali": 79,
+"Telugu/Default": 75,
+"Telugu/Telugu": 21
+},
+"seg_art": 2132,
+"seg_sent": 2456,
+"seg_nat_art": 1485,
+"seg_strip_art": 1420,
+"chars": 132486,
+"utf16": 132486,
+"utf8": 353630
+},
+{
+"code": "aka_Latn",
+"name": "Akan",
+"script": "Latn",
+"speakers": 13489749,
+"weight": 13489749,
+"ratio_sent": 1.9525691699604744,
+"ratio_art": 1.9915887850467289,
+"ratio_nat_art": 1.9915887850467289,
+"ratio_strip_art": 1.3981308411214954,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.06546869377473911,
+"ucs2_frac_sent": 0.9990118577075099,
+"sent_ucs2_le3": 0.044466403162055336,
+"trigger_char_frac": 0.08558657028064012,
+"triggers": [
+[
+"ɛ",
+4406
+],
+[
+"ɔ",
+4168
+],
+[
+"ԑ",
+1731
+],
+[
+"ↄ",
+593
+],
+[
+"ε",
+286
+],
+[
+"Ɛ",
+86
+],
+[
+"Ɔ",
+56
+],
+[
+"Ↄ",
+10
+]
+],
+"tables": null,
+"seg_art": 2131,
+"seg_sent": 2470,
+"seg_nat_art": 2131,
+"seg_strip_art": 1496,
+"chars": 132661,
+"utf16": 132661,
+"utf8": 144626,
+"seg_codec_art": 469,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4383177570093458,
+"codec_saving_art": 0.7799155326137963,
+"model_gz_bytes": 870309,
+"roundtrip_fail": 0,
+"codec_chars_art": 53863
+},
+{
+"code": "slk_Latn",
+"name": "Slovak",
+"script": "Latn",
+"speakers": 6809720,
+"weight": 6809720,
+"ratio_sent": 1.9367588932806323,
+"ratio_art": 1.9785046728971962,
+"ratio_nat_art": 1.9785046728971962,
+"ratio_strip_art": 0.9588785046728971,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0879787981063266,
+"ucs2_frac_sent": 0.9970355731225297,
+"sent_ucs2_le3": 0.06126482213438735,
+"trigger_char_frac": 0.07941690076683623,
+"triggers": [
+[
+"á",
+1994
+],
+[
+"í",
+1239
+],
+[
+"ž",
+1129
+],
+[
+"ý",
+1110
+],
+[
+"č",
+1091
+],
+[
+"ú",
+1017
+],
+[
+"š",
+858
+],
+[
+"ť",
+700
+]
+],
+"tables": null,
+"seg_art": 2117,
+"seg_sent": 2450,
+"seg_nat_art": 2117,
+"seg_strip_art": 1026,
+"chars": 131710,
+"utf16": 131710,
+"utf8": 143365
+},
+{
+"code": "umb_Latn",
+"name": "Umbundu",
+"script": "Latn",
+"speakers": 10788609,
+"weight": 10788609,
+"ratio_sent": 1.6798418972332017,
+"ratio_art": 1.9775700934579439,
+"ratio_nat_art": 1.802803738317757,
+"ratio_strip_art": 1.0037383177570094,
+"ucs2_frac": 0.9359430604982206,
+"strip_altered_frac": 0.011801870290138537,
+"ucs2_frac_sent": 0.6343873517786561,
+"sent_ucs2_le3": 0.5563241106719368,
+"trigger_char_frac": 0.009869690403395767,
+"triggers": [
+[
+"ã",
+485
+],
+[
+"ĩ",
+243
+],
+[
+"õ",
+221
+],
+[
+"ẽ",
+206
+],
+[
+"á",
+30
+],
+[
+"ũ",
+27
+],
+[
+"Á",
+21
+],
+[
+"ó",
+20
+]
+],
+"tables": {
+"Default/Portuguese": 50,
+"Default/Spanish": 5
+},
+"seg_art": 2116,
+"seg_sent": 2125,
+"seg_nat_art": 1929,
+"seg_strip_art": 1074,
+"chars": 134756,
+"utf16": 134756,
+"utf8": 136574
+},
+{
+"code": "dyu_Latn",
+"name": "Dyula",
+"script": "Latn",
+"speakers": 7373504,
+"weight": 7373504,
+"ratio_sent": 1.6814229249011858,
+"ratio_art": 1.9747663551401868,
+"ratio_nat_art": 1.188785046728972,
+"ratio_strip_art": 0.9990654205607477,
+"ucs2_frac": 0.9822064056939501,
+"strip_altered_frac": 0.06281299827078982,
+"ucs2_frac_sent": 0.6986166007905138,
+"sent_ucs2_le3": 0.27964426877470355,
+"trigger_char_frac": 0.027616366592400795,
+"triggers": [
+[
+"ô",
+3012
+],
+[
+"ɔ",
+250
+],
+[
+"ê",
+171
+],
+[
+"ɛ",
+153
+],
+[
+"â",
+27
+],
+[
+"ɲ",
+27
+],
+[
+"ç",
+7
+],
+[
+"Ɔ",
+5
+]
+],
+"tables": {
+"Default/Portuguese": 224
+},
+"seg_art": 2113,
+"seg_sent": 2127,
+"seg_nat_art": 1272,
+"seg_strip_art": 1069,
+"chars": 132856,
+"utf16": 132856,
+"utf8": 141274,
+"seg_codec_art": 495,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.46261682242990654,
+"codec_saving_art": 0.7657359204921912,
+"model_gz_bytes": 866204,
+"roundtrip_fail": 0,
+"codec_chars_art": 57290
+},
+{
+"code": "vec_Latn",
+"name": "Venetian",
+"script": "Latn",
+"speakers": 1381574,
+"weight": 1381574,
+"ratio_sent": 1.849802371541502,
+"ratio_art": 1.9738317757009345,
+"ratio_nat_art": 1.9738317757009345,
+"ratio_strip_art": 1.0037383177570094,
+"ucs2_frac": 0.9786476868327402,
+"strip_altered_frac": 0.03438393276959705,
+"ucs2_frac_sent": 0.8438735177865613,
+"sent_ucs2_le3": 0.5879446640316206,
+"trigger_char_frac": 0.018355646274839408,
+"triggers": [
+[
+"ł",
+2192
+],
+[
+"Ł",
+94
+],
+[
+"ó",
+93
+],
+[
+"í",
+50
+],
+[
+"°",
+10
+],
+[
+"ç",
+2
+],
+[
+"²",
+2
+],
+[
+"ğ",
+1
+]
+],
+"tables": null,
+"seg_art": 2112,
+"seg_sent": 2340,
+"seg_nat_art": 2112,
+"seg_strip_art": 1074,
+"chars": 133256,
+"utf16": 133256,
+"utf8": 137877
+},
+{
+"code": "bos_Latn",
+"name": "Bosnian",
+"script": "Latn",
+"speakers": 7521366,
+"weight": 7521366,
+"ratio_sent": 1.9051383399209487,
+"ratio_art": 1.97196261682243,
+"ratio_nat_art": 1.97196261682243,
+"ratio_strip_art": 0.9626168224299065,
+"ucs2_frac": 0.9928825622775801,
+"strip_altered_frac": 0.024895422672966384,
+"ucs2_frac_sent": 0.9357707509881423,
+"sent_ucs2_le3": 0.5316205533596838,
+"trigger_char_frac": 0.025015317816322363,
+"triggers": [
+[
+"č",
+1047
+],
+[
+"š",
+799
+],
+[
+"ž",
+637
+],
+[
+"ć",
+525
+],
+[
+"đ",
+226
+],
+[
+"Š",
+20
+],
+[
+"Č",
+15
+],
+[
+"́",
+14
+]
+],
+"tables": null,
+"seg_art": 2110,
+"seg_sent": 2410,
+"seg_nat_art": 2110,
+"seg_strip_art": 1030,
+"chars": 132199,
+"utf16": 132199,
+"utf8": 135513,
+"seg_codec_art": 498,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4654205607476635,
+"codec_saving_art": 0.7639810426540284,
+"model_gz_bytes": 890520,
+"roundtrip_fail": 0,
+"codec_chars_art": 57034
+},
+{
+"code": "epo_Latn",
+"name": "Esperanto",
+"script": "Latn",
+"speakers": 298,
+"weight": 298,
+"ratio_sent": 1.8371541501976285,
+"ratio_art": 1.9700934579439253,
+"ratio_nat_art": 1.9700934579439253,
+"ratio_strip_art": 0.9635514018691589,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.017413632473129683,
+"ucs2_frac_sent": 0.8656126482213439,
+"sent_ucs2_le3": 0.642292490118577,
+"trigger_char_frac": 0.017533436919233463,
+"triggers": [
+[
+"ĝ",
+733
+],
+[
+"ŭ",
+605
+],
+[
+"ĉ",
+482
+],
+[
+"ŝ",
+213
+],
+[
+"ĵ",
+135
+],
+[
+"Ĉ",
+55
+],
+[
+"Ĝ",
+35
+],
+[
+"Ŝ",
+19
+]
+],
+"tables": null,
+"seg_art": 2108,
+"seg_sent": 2324,
+"seg_nat_art": 2108,
+"seg_strip_art": 1031,
+"chars": 131292,
+"utf16": 131292,
+"utf8": 133602,
+"seg_codec_art": 463,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4327102803738318,
+"codec_saving_art": 0.780360531309298,
+"model_gz_bytes": 864180,
+"roundtrip_fail": 0,
+"codec_chars_art": 52150
+},
+{
+"code": "hin_Deva",
+"name": "Hindi",
+"script": "Deva",
+"speakers": 581727614,
+"weight": 581727614,
+"ratio_sent": 1.9375494071146244,
+"ratio_art": 1.969158878504673,
+"ratio_nat_art": 0.9990654205607477,
+"ratio_strip_art": 1.4093457943925234,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.3065868263473054,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7846609244947627,
+"triggers": [
+[
+"ा",
+8347
+],
+[
+"क",
+7483
+],
+[
+"े",
+6702
+],
+[
+"र",
+6628
+],
+[
+"्",
+4779
+],
+[
+"स",
+4554
+],
+[
+"ि",
+4278
+],
+[
+"न",
+4203
+]
+],
+"tables": {
+"Hindi/Gujarati": 141,
+"Hindi/Bengali": 38,
+"Hindi/Hindi": 79,
+"Hindi/Default": 18
+},
+"seg_art": 2107,
+"seg_sent": 2451,
+"seg_nat_art": 1069,
+"seg_strip_art": 1508,
+"chars": 131077,
+"utf16": 131077,
+"utf8": 336776
+},
+{
+"code": "sin_Sinh",
+"name": "Sinhala",
+"script": "Sinh",
+"speakers": 14948168,
+"weight": 14948168,
+"ratio_sent": 1.924901185770751,
+"ratio_art": 1.9644859813084112,
+"ratio_nat_art": 1.9644859813084112,
+"ratio_strip_art": 1.466355140186916,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.27977938108352113,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8198199572779982,
+"triggers": [
+[
+"්",
+9632
+],
+[
+"ි",
+7623
+],
+[
+"න",
+7306
+],
+[
+"ව",
+6371
+],
+[
+"ය",
+5587
+],
+[
+"ක",
+5226
+],
+[
+"ර",
+5126
+],
+[
+"ා",
+5048
+]
+],
+"tables": null,
+"seg_art": 2102,
+"seg_sent": 2435,
+"seg_nat_art": 2102,
+"seg_strip_art": 1569,
+"chars": 131080,
+"utf16": 131080,
+"utf8": 346006
+},
+{
+"code": "srp_Cyrl",
+"name": "Serbian",
+"script": "Cyrl",
+"speakers": 14898992,
+"weight": 14898992,
+"ratio_sent": 1.9296442687747035,
+"ratio_art": 1.9616822429906542,
+"ratio_nat_art": 1.9616822429906542,
+"ratio_strip_art": 1.9616822429906542,
+"ucs2_frac": 1,
+"strip_altered_frac": 1.5206928276522784e-05,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8163898828638713,
+"triggers": [
+[
+"а",
+12518
+],
+[
+"и",
+10248
+],
+[
+"е",
+10085
+],
+[
+"о",
+9768
+],
+[
+"н",
+6229
+],
+[
+"р",
+5314
+],
+[
+"у",
+4890
+],
+[
+"с",
+4867
+]
+],
+"tables": null,
+"seg_art": 2099,
+"seg_sent": 2441,
+"seg_nat_art": 2099,
+"seg_strip_art": 2099,
+"chars": 130788,
+"utf16": 130788,
+"utf8": 237564
+},
+{
+"code": "lit_Latn",
+"name": "Lithuanian",
+"script": "Latn",
+"speakers": 2405298,
+"weight": 2405298,
+"ratio_sent": 1.9185770750988143,
+"ratio_art": 1.9598130841121495,
+"ratio_nat_art": 1.9598130841121495,
+"ratio_strip_art": 0.9439252336448598,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.06104074469708531,
+"ucs2_frac_sent": 0.9940711462450593,
+"sent_ucs2_le3": 0.1067193675889328,
+"trigger_char_frac": 0.06137544215025052,
+"triggers": [
+[
+"ė",
+1654
+],
+[
+"ų",
+1502
+],
+[
+"š",
+1151
+],
+[
+"ž",
+986
+],
+[
+"ą",
+683
+],
+[
+"į",
+654
+],
+[
+"ū",
+533
+],
+[
+"č",
+481
+]
+],
+"tables": null,
+"seg_art": 2097,
+"seg_sent": 2427,
+"seg_nat_art": 2097,
+"seg_strip_art": 1010,
+"chars": 130329,
+"utf16": 130329,
+"utf8": 138332
+},
+{
+"code": "kab_Latn",
+"name": "Kabyle",
+"script": "Latn",
+"speakers": 3667755,
+"weight": 3667755,
+"ratio_sent": 1.915415019762846,
+"ratio_art": 1.9588785046728971,
+"ratio_nat_art": 1.9588785046728971,
+"ratio_strip_art": 1.3186915887850468,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.042640854187927436,
+"ucs2_frac_sent": 0.9881422924901185,
+"sent_ucs2_le3": 0.25296442687747034,
+"trigger_char_frac": 0.0448937392303274,
+"triggers": [
+[
+"ɣ",
+1606
+],
+[
+"ḍ",
+808
+],
+[
+"ḥ",
+700
+],
+[
+"ṛ",
+619
+],
+[
+"ṭ",
+598
+],
+[
+"ɛ",
+467
+],
+[
+"ε",
+258
+],
+[
+"ṣ",
+254
+]
+],
+"tables": null,
+"seg_art": 2096,
+"seg_sent": 2423,
+"seg_nat_art": 2096,
+"seg_strip_art": 1411,
+"chars": 130575,
+"utf16": 130575,
+"utf8": 139675
+},
+{
+"code": "kea_Latn",
+"name": "Kabuverdianu",
+"script": "Latn",
+"speakers": 556023,
+"weight": 556023,
+"ratio_sent": 1.7494071146245058,
+"ratio_art": 1.9588785046728971,
+"ratio_nat_art": 0.9841121495327103,
+"ratio_strip_art": 0.9700934579439252,
+"ucs2_frac": 0.9893238434163701,
+"strip_altered_frac": 0.02127611055368056,
+"ucs2_frac_sent": 0.7747035573122529,
+"sent_ucs2_le3": 0.6709486166007905,
+"trigger_char_frac": 0.012788075673609784,
+"triggers": [
+[
+"á",
+530
+],
+[
+"í",
+303
+],
+[
+"ô",
+262
+],
+[
+"ó",
+202
+],
+[
+"ê",
+175
+],
+[
+"ú",
+106
+],
+[
+"â",
+33
+],
+[
+"Á",
+29
+]
+],
+"tables": {
+"Default/Portuguese": 196,
+"Default/Spanish": 62,
+"Turkish/Portuguese": 2,
+"Portuguese/Default": 12
+},
+"seg_art": 2096,
+"seg_sent": 2213,
+"seg_nat_art": 1053,
+"seg_strip_art": 1038,
+"chars": 130825,
+"utf16": 130825,
+"utf8": 133635
+},
+{
+"code": "lao_Laoo",
+"name": "Lao",
+"script": "Laoo",
+"speakers": 5487956,
+"weight": 5487956,
+"ratio_sent": 1.9130434782608696,
+"ratio_art": 1.9588785046728971,
+"ratio_nat_art": 1.9588785046728971,
+"ratio_strip_art": 1.5532710280373832,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.21133015846322017,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8852238484718037,
+"triggers": [
+[
+"າ",
+8907
+],
+[
+"ນ",
+8804
+],
+[
+"່",
+6270
+],
+[
+"ກ",
+5603
+],
+[
+"ງ",
+4766
+],
+[
+"ດ",
+4661
+],
+[
+"ັ",
+4248
+],
+[
+"້",
+4196
+]
+],
+"tables": null,
+"seg_art": 2096,
+"seg_sent": 2420,
+"seg_nat_art": 2096,
+"seg_strip_art": 1662,
+"chars": 130088,
+"utf16": 130088,
+"utf8": 360393
+},
+{
+"code": "slv_Latn",
+"name": "Slovenian",
+"script": "Latn",
+"speakers": 1967012,
+"weight": 1967012,
+"ratio_sent": 1.8640316205533596,
+"ratio_art": 1.9579439252336448,
+"ratio_nat_art": 1.9579439252336448,
+"ratio_strip_art": 0.9542056074766355,
+"ucs2_frac": 0.9928825622775801,
+"strip_altered_frac": 0.023551137659021476,
+"ucs2_frac_sent": 0.9258893280632411,
+"sent_ucs2_le3": 0.5691699604743083,
+"trigger_char_frac": 0.02366741813457644,
+"triggers": [
+[
+"č",
+1433
+],
+[
+"š",
+868
+],
+[
+"ž",
+670
+],
+[
+"Č",
+50
+],
+[
+"Š",
+22
+],
+[
+"»",
+15
+],
+[
+"«",
+15
+],
+[
+"Ž",
+12
+]
+],
+"tables": null,
+"seg_art": 2095,
+"seg_sent": 2358,
+"seg_nat_art": 2095,
+"seg_strip_art": 1021,
+"chars": 130855,
+"utf16": 130855,
+"utf8": 133957
+},
+{
+"code": "kmr_Latn",
+"name": "Northern Kurdish",
+"script": "Latn",
+"speakers": 15000000.0,
+"weight": 15000000.0,
+"ratio_sent": 1.9304347826086956,
+"ratio_art": 1.9514018691588786,
+"ratio_nat_art": 1.9514018691588786,
+"ratio_strip_art": 0.9504672897196261,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.10938727565349382,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0.008893280632411068,
+"trigger_char_frac": 0.10963243641272666,
+"triggers": [
+[
+"ê",
+5868
+],
+[
+"î",
+4735
+],
+[
+"û",
+1906
+],
+[
+"ş",
+1140
+],
+[
+"ç",
+544
+],
+[
+"Î",
+43
+],
+[
+"Ş",
+32
+],
+[
+"Ê",
+6
+]
+],
+"tables": null,
+"seg_art": 2088,
+"seg_sent": 2442,
+"seg_nat_art": 2088,
+"seg_strip_art": 1017,
+"chars": 130372,
+"utf16": 130372,
+"utf8": 144721
+},
+{
+"code": "ltg_Latn",
+"name": "Latgalian",
+"script": "Latn",
+"speakers": 160311,
+"weight": 160311,
+"ratio_sent": 1.9106719367588934,
+"ratio_art": 1.9504672897196262,
+"ratio_nat_art": 1.9504672897196262,
+"ratio_strip_art": 0.9476635514018692,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.060923887247171224,
+"ucs2_frac_sent": 0.9920948616600791,
+"sent_ucs2_le3": 0.11462450592885376,
+"trigger_char_frac": 0.061289850720989136,
+"triggers": [
+[
+"ī",
+1996
+],
+[
+"ū",
+1623
+],
+[
+"ā",
+1479
+],
+[
+"š",
+984
+],
+[
+"ļ",
+677
+],
+[
+"ē",
+367
+],
+[
+"ņ",
+361
+],
+[
+"ž",
+289
+]
+],
+"tables": null,
+"seg_art": 2087,
+"seg_sent": 2417,
+"seg_nat_art": 2087,
+"seg_strip_art": 1014,
+"chars": 129891,
+"utf16": 129891,
+"utf8": 137853
+},
+{
+"code": "isl_Latn",
+"name": "Icelandic",
+"script": "Latn",
+"speakers": 364036,
+"weight": 364036,
+"ratio_sent": 1.9051383399209487,
+"ratio_art": 1.9467289719626168,
+"ratio_nat_art": 1.9467289719626168,
+"ratio_strip_art": 0.9495327102803738,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.09698873649528772,
+"ucs2_frac_sent": 0.9990118577075099,
+"sent_ucs2_le3": 0.03359683794466403,
+"trigger_char_frac": 0.08755653842301142,
+"triggers": [
+[
+"ð",
+4620
+],
+[
+"í",
+1753
+],
+[
+"á",
+1677
+],
+[
+"þ",
+1051
+],
+[
+"ó",
+1039
+],
+[
+"ú",
+517
+],
+[
+"ý",
+363
+],
+[
+"Þ",
+190
+]
+],
+"tables": null,
+"seg_art": 2083,
+"seg_sent": 2410,
+"seg_nat_art": 2083,
+"seg_strip_art": 1016,
+"chars": 129779,
+"utf16": 129779,
+"utf8": 143316
+},
+{
+"code": "ben_Beng",
+"name": "Bangla",
+"script": "Beng",
+"speakers": 279893704,
+"weight": 279893704,
+"ratio_sent": 1.9019762845849801,
+"ratio_art": 1.9457943925233645,
+"ratio_nat_art": 1.9130841121495328,
+"ratio_strip_art": 1.3897196261682243,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.31366971217644635,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8354566730211869,
+"triggers": [
+[
+"া",
+9982
+],
+[
+"র",
+9430
+],
+[
+"ে",
+8316
+],
+[
+"্",
+7619
+],
+[
+"ি",
+6492
+],
+[
+"ন",
+5070
+],
+[
+"ক",
+4979
+],
+[
+"ব",
+4147
+]
+],
+"tables": {
+"Bengali/Gujarati": 12,
+"Bengali/Bengali": 1
+},
+"seg_art": 2082,
+"seg_sent": 2406,
+"seg_nat_art": 2047,
+"seg_strip_art": 1487,
+"chars": 129042,
+"utf16": 129042,
+"utf8": 344660,
+"seg_codec_art": 549,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.5130841121495328,
+"codec_saving_art": 0.7363112391930835,
+"model_gz_bytes": 630229,
+"roundtrip_fail": 0,
+"codec_chars_art": 63972
+},
+{
+"code": "mai_Deva",
+"name": "Maithili",
+"script": "Deva",
+"speakers": 20333024,
+"weight": 20333024,
+"ratio_sent": 1.8948616600790513,
+"ratio_art": 1.9439252336448598,
+"ratio_nat_art": 0.9850467289719627,
+"ratio_strip_art": 1.4757009345794392,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.2671341238633571,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7953739267525523,
+"triggers": [
+[
+"क",
+7825
+],
+[
+"ा",
+7678
+],
+[
+"र",
+6444
+],
+[
+"ि",
+5864
+],
+[
+"्",
+5248
+],
+[
+"स",
+4787
+],
+[
+"े",
+4602
+],
+[
+"ल",
+4040
+]
+],
+"tables": {
+"Hindi/Gujarati": 223,
+"Hindi/Hindi": 55
+},
+"seg_art": 2080,
+"seg_sent": 2397,
+"seg_nat_art": 1054,
+"seg_strip_art": 1579,
+"chars": 129397,
+"utf16": 129397,
+"utf8": 335232
+},
+{
+"code": "urd_Arab",
+"name": "Urdu",
+"script": "Arab",
+"speakers": 313093257,
+"weight": 313093257,
+"ratio_sent": 1.907509881422925,
+"ratio_art": 1.9429906542056075,
+"ratio_nat_art": 1.9271028037383178,
+"ratio_strip_art": 1.9420560747663551,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.014971411951105634,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.782508967194692,
+"triggers": [
+[
+"ا",
+11902
+],
+[
+"ی",
+10882
+],
+[
+"ک",
+6812
+],
+[
+"ر",
+6704
+],
+[
+"و",
+6504
+],
+[
+"ے",
+5306
+],
+[
+"ن",
+5098
+],
+[
+"ہ",
+4993
+]
+],
+"tables": {
+"Urdu/Urdu": 7
+},
+"seg_art": 2079,
+"seg_sent": 2413,
+"seg_nat_art": 2062,
+"seg_strip_art": 2078,
+"chars": 129918,
+"utf16": 129918,
+"utf8": 231581
+},
+{
+"code": "hrv_Latn",
+"name": "Croatian",
+"script": "Latn",
+"speakers": 6790798,
+"weight": 6790798,
+"ratio_sent": 1.8529644268774703,
+"ratio_art": 1.936448598130841,
+"ratio_nat_art": 1.936448598130841,
+"ratio_strip_art": 0.9514018691588785,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.025478050925247415,
+"ucs2_frac_sent": 0.9357707509881423,
+"sent_ucs2_le3": 0.5395256916996047,
+"trigger_char_frac": 0.025622527344659064,
+"triggers": [
+[
+"č",
+1035
+],
+[
+"š",
+788
+],
+[
+"ž",
+623
+],
+[
+"ć",
+561
+],
+[
+"đ",
+243
+],
+[
+"Š",
+18
+],
+[
+"Č",
+14
+],
+[
+"Ž",
+6
+]
+],
+"tables": null,
+"seg_art": 2072,
+"seg_sent": 2344,
+"seg_nat_art": 2072,
+"seg_strip_art": 1018,
+"chars": 128910,
+"utf16": 128910,
+"utf8": 132221
+},
+{
+"code": "ckb_Arab",
+"name": "Central Kurdish",
+"script": "Arab",
+"speakers": 11863769,
+"weight": 11863769,
+"ratio_sent": 1.9043478260869566,
+"ratio_art": 1.9355140186915887,
+"ratio_nat_art": 1.9355140186915887,
+"ratio_strip_art": 1.9355140186915887,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.010655984905310207,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8381938935809498,
+"triggers": [
+[
+"ە",
+16869
+],
+[
+"ی",
+10811
+],
+[
+"ا",
+10576
+],
+[
+"و",
+8151
+],
+[
+"ن",
+7802
+],
+[
+"ر",
+6147
+],
+[
+"ک",
+5632
+],
+[
+"ت",
+4556
+]
+],
+"tables": null,
+"seg_art": 2071,
+"seg_sent": 2409,
+"seg_nat_art": 2071,
+"seg_strip_art": 2071,
+"chars": 128586,
+"utf16": 128586,
+"utf8": 236368,
+"seg_codec_art": 494,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4616822429906542,
+"codec_saving_art": 0.7614678899082569,
+"model_gz_bytes": 711934,
+"roundtrip_fail": 0,
+"codec_chars_art": 55880
+},
+{
+"code": "sag_Latn",
+"name": "Sango",
+"script": "Latn",
+"speakers": 2768970,
+"weight": 2768970,
+"ratio_sent": 1.68300395256917,
+"ratio_art": 1.9336448598130842,
+"ratio_nat_art": 1.7308411214953272,
+"ratio_strip_art": 1.0299065420560747,
+"ucs2_frac": 0.8113879003558719,
+"strip_altered_frac": 0.03278162555013845,
+"ucs2_frac_sent": 0.591897233201581,
+"sent_ucs2_le3": 0.32806324110671936,
+"trigger_char_frac": 0.016215420423157274,
+"triggers": [
+[
+"â",
+747
+],
+[
+"ô",
+523
+],
+[
+"ë",
+330
+],
+[
+"ê",
+317
+],
+[
+"ï",
+125
+],
+[
+"û",
+121
+],
+[
+"î",
+85
+],
+[
+"Â",
+41
+]
+],
+"tables": {
+"Default/Portuguese": 54
+},
+"seg_art": 2069,
+"seg_sent": 2129,
+"seg_nat_art": 1852,
+"seg_strip_art": 1102,
+"chars": 142642,
+"utf16": 142642,
+"utf8": 147347
+},
+{
+"code": "bho_Deva",
+"name": "Bhojpuri",
+"script": "Deva",
+"speakers": 34639016,
+"weight": 34639016,
+"ratio_sent": 1.900395256916996,
+"ratio_art": 1.9308411214953272,
+"ratio_nat_art": 0.9607476635514018,
+"ratio_strip_art": 1.4439252336448598,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.27674926494987767,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.776990889020181,
+"triggers": [
+[
+"ा",
+9087
+],
+[
+"े",
+8512
+],
+[
+"क",
+7340
+],
+[
+"र",
+7021
+],
+[
+"ल",
+4829
+],
+[
+"स",
+4553
+],
+[
+"न",
+4426
+],
+[
+"्",
+3797
+]
+],
+"tables": {
+"Hindi/Bengali": 107,
+"Hindi/Default": 38,
+"Hindi/Hindi": 101,
+"Hindi/Gujarati": 33
+},
+"seg_art": 2066,
+"seg_sent": 2404,
+"seg_nat_art": 1028,
+"seg_strip_art": 1545,
+"chars": 128636,
+"utf16": 128636,
+"utf8": 328531,
+"seg_codec_art": 546,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.5102803738317757,
+"codec_saving_art": 0.7357212003872217,
+"model_gz_bytes": 648754,
+"roundtrip_fail": 0,
+"codec_chars_art": 63508
+},
+{
+"code": "san_Deva",
+"name": "Sanskrit",
+"script": "Deva",
+"speakers": 16910,
+"weight": 16910,
+"ratio_sent": 1.8806324110671937,
+"ratio_art": 1.9299065420560748,
+"ratio_nat_art": 0.997196261682243,
+"ratio_strip_art": 1.3289719626168224,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.33382380273836815,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8505869797225186,
+"triggers": [
+[
+"्",
+12946
+],
+[
+"ा",
+8472
+],
+[
+"त",
+7664
+],
+[
+"र",
+6311
+],
+[
+"ि",
+5977
+],
+[
+"य",
+5357
+],
+[
+"न",
+5290
+],
+[
+"स",
+4757
+]
+],
+"tables": {
+"Hindi/Hindi": 44,
+"Hindi/Gujarati": 226,
+"Hindi/Bengali": 1,
+"Hindi/Default": 2
+},
+"seg_art": 2065,
+"seg_sent": 2379,
+"seg_nat_art": 1067,
+"seg_strip_art": 1422,
+"chars": 128369,
+"utf16": 128369,
+"utf8": 346745
+},
+{
+"code": "twi_Latn",
+"name": "Twi",
+"script": "Latn",
+"speakers": 0,
+"weight": 0,
+"ratio_sent": 1.9027667984189722,
+"ratio_art": 1.9271028037383178,
+"ratio_nat_art": 1.9271028037383178,
+"ratio_strip_art": 1.0420560747663552,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.07130211594807925,
+"ucs2_frac_sent": 0.9970355731225297,
+"sent_ucs2_le3": 0.08596837944664032,
+"trigger_char_frac": 0.07300575338205567,
+"triggers": [
+[
+"ɛ",
+4992
+],
+[
+"ɔ",
+4058
+],
+[
+"Ɛ",
+91
+],
+[
+"ↄ",
+63
+],
+[
+"Ɔ",
+61
+],
+[
+"ͻ",
+46
+],
+[
+"ԑ",
+34
+],
+[
+"ε",
+11
+]
+],
+"tables": null,
+"seg_art": 2062,
+"seg_sent": 2407,
+"seg_nat_art": 2062,
+"seg_strip_art": 1115,
+"chars": 128620,
+"utf16": 128620,
+"utf8": 138081
+},
+{
+"code": "ewe_Latn",
+"name": "Ewe",
+"script": "Latn",
+"speakers": 5320859,
+"weight": 5320859,
+"ratio_sent": 1.9043478260869566,
+"ratio_art": 1.9186915887850466,
+"ratio_nat_art": 1.9186915887850466,
+"ratio_strip_art": 1.925233644859813,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.07119213053321884,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0.038537549407114624,
+"trigger_char_frac": 0.09546634868085574,
+"triggers": [
+[
+"ɔ",
+4319
+],
+[
+"ɖ",
+2397
+],
+[
+"ƒ",
+1829
+],
+[
+"ŋ",
+987
+],
+[
+"ͻ",
+835
+],
+[
+"ã",
+614
+],
+[
+"̃",
+259
+],
+[
+"ɣ",
+229
+]
+],
+"tables": null,
+"seg_art": 2053,
+"seg_sent": 2409,
+"seg_nat_art": 2053,
+"seg_strip_art": 2060,
+"chars": 127469,
+"utf16": 127469,
+"utf8": 140018,
+"seg_codec_art": 445,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4158878504672897,
+"codec_saving_art": 0.7832440331222601,
+"model_gz_bytes": 870391,
+"roundtrip_fail": 0,
+"codec_chars_art": 50376
+},
+{
+"code": "awa_Deva",
+"name": "Awadhi",
+"script": "Deva",
+"speakers": 27458163,
+"weight": 27458163,
+"ratio_sent": 1.8822134387351779,
+"ratio_art": 1.9177570093457943,
+"ratio_nat_art": 0.9850467289719627,
+"ratio_strip_art": 1.4383177570093457,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.2760753313182981,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7891718999882982,
+"triggers": [
+[
+"ा",
+11049
+],
+[
+"क",
+7594
+],
+[
+"र",
+7098
+],
+[
+"्",
+4782
+],
+[
+"ि",
+4208
+],
+[
+"न",
+4202
+],
+[
+"स",
+4135
+],
+[
+"े",
+3863
+]
+],
+"tables": {
+"Hindi/Hindi": 73,
+"Hindi/Gujarati": 204
+},
+"seg_art": 2052,
+"seg_sent": 2381,
+"seg_nat_art": 1054,
+"seg_strip_art": 1539,
+"chars": 128185,
+"utf16": 128185,
+"utf8": 330502,
+"seg_codec_art": 534,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.49906542056074765,
+"codec_saving_art": 0.739766081871345,
+"model_gz_bytes": 623380,
+"roundtrip_fail": 0,
+"codec_chars_art": 62445
+},
+{
+"code": "bam_Latn",
+"name": "Bambara",
+"script": "Latn",
+"speakers": 10555488,
+"weight": 10555488,
+"ratio_sent": 1.8790513833992095,
+"ratio_art": 1.9121495327102804,
+"ratio_nat_art": 1.9121495327102804,
+"ratio_strip_art": 1.7457943925233645,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.08175616197183098,
+"ucs2_frac_sent": 0.9990118577075099,
+"sent_ucs2_le3": 0.05533596837944664,
+"trigger_char_frac": 0.08828388708389658,
+"triggers": [
+[
+"ɛ",
+4688
+],
+[
+"ɔ",
+4588
+],
+[
+"ɲ",
+738
+],
+[
+"ĩ",
+524
+],
+[
+"ũ",
+357
+],
+[
+"Ɛ",
+218
+],
+[
+"Ɲ",
+27
+],
+[
+"ŋ",
+16
+]
+],
+"tables": null,
+"seg_art": 2046,
+"seg_sent": 2377,
+"seg_nat_art": 2046,
+"seg_strip_art": 1868,
+"chars": 126501,
+"utf16": 126501,
+"utf8": 137671,
+"seg_codec_art": 461,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4308411214953271,
+"codec_saving_art": 0.7746823069403714,
+"model_gz_bytes": 862320,
+"roundtrip_fail": 0,
+"codec_chars_art": 52312
+},
+{
+"code": "est_Latn",
+"name": "Estonian",
+"script": "Latn",
+"speakers": 853780,
+"weight": 853780,
+"ratio_sent": 1.657707509881423,
+"ratio_art": 1.9121495327102804,
+"ratio_nat_art": 1.077570093457944,
+"ratio_strip_art": 0.9392523364485982,
+"ucs2_frac": 0.9430604982206405,
+"strip_altered_frac": 0.028510860548711173,
+"ucs2_frac_sent": 0.6936758893280632,
+"sent_ucs2_le3": 0.6195652173913043,
+"trigger_char_frac": 0.010751940678947977,
+"triggers": [
+[
+"õ",
+1339
+],
+[
+"š",
+22
+],
+[
+"Õ",
+9
+],
+[
+"ž",
+8
+],
+[
+"Š",
+2
+],
+[
+"²",
+2
+],
+[
+"ğ",
+1
+],
+[
+"¾",
+1
+]
+],
+"tables": {
+"Default/Portuguese": 236,
+"Turkish/Portuguese": 1
+},
+"seg_art": 2046,
+"seg_sent": 2097,
+"seg_nat_art": 1153,
+"seg_strip_art": 1005,
+"chars": 129465,
+"utf16": 129465,
+"utf8": 133185,
+"seg_codec_art": 481,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.44953271028037384,
+"codec_saving_art": 0.7649071358748778,
+"model_gz_bytes": 885746,
+"roundtrip_fail": 0,
+"codec_chars_art": 55447
+},
+{
+"code": "ces_Latn",
+"name": "Czech",
+"script": "Latn",
+"speakers": 13236058,
+"weight": 13236058,
+"ratio_sent": 1.883794466403162,
+"ratio_art": 1.9102803738317757,
+"ratio_nat_art": 1.9102803738317757,
+"ratio_strip_art": 0.9289719626168225,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.11473040230648425,
+"ucs2_frac_sent": 0.9990118577075099,
+"sent_ucs2_le3": 0.021739130434782608,
+"trigger_char_frac": 0.10429370717294273,
+"triggers": [
+[
+"í",
+3433
+],
+[
+"á",
+2197
+],
+[
+"ě",
+1650
+],
+[
+"ř",
+1319
+],
+[
+"ž",
+1212
+],
+[
+"ý",
+957
+],
+[
+"č",
+829
+],
+[
+"š",
+742
+]
+],
+"tables": null,
+"seg_art": 2044,
+"seg_sent": 2383,
+"seg_nat_art": 2044,
+"seg_strip_art": 994,
+"chars": 127256,
+"utf16": 127256,
+"utf8": 141945,
+"seg_codec_art": 518,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.48411214953271026,
+"codec_saving_art": 0.7465753424657534,
+"model_gz_bytes": 930694,
+"roundtrip_fail": 0,
+"codec_chars_art": 59927
+},
+{
+"code": "yor_Latn",
+"name": "Yoruba",
+"script": "Latn",
+"speakers": 31761816,
+"weight": 31761816,
+"ratio_sent": 1.7604743083003953,
+"ratio_art": 1.9093457943925234,
+"ratio_nat_art": 1.9093457943925234,
+"ratio_strip_art": 0.8859813084112149,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.26745614660864464,
+"ucs2_frac_sent": 0.8537549407114624,
+"sent_ucs2_le3": 0.003952569169960474,
+"trigger_char_frac": 0.1856129286558928,
+"triggers": [
+[
+"ọ",
+4330
+],
+[
+"í",
+3936
+],
+[
+"́",
+2823
+],
+[
+"ẹ",
+2791
+],
+[
+"̀",
+2733
+],
+[
+"á",
+2121
+],
+[
+"ó",
+1632
+],
+[
+"ú",
+1583
+]
+],
+"tables": null,
+"seg_art": 2043,
+"seg_sent": 2227,
+"seg_nat_art": 2043,
+"seg_strip_art": 948,
+"chars": 126850,
+"utf16": 126850,
+"utf8": 168529
+},
+{
+"code": "npi_Deva",
+"name": "Nepali",
+"script": "Deva",
+"speakers": 21735357,
+"weight": 21735357,
+"ratio_sent": 1.8774703557312253,
+"ratio_art": 1.908411214953271,
+"ratio_nat_art": 1.152336448598131,
+"ratio_strip_art": 1.3588785046728973,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.3075199398279455,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8362213659251554,
+"triggers": [
+[
+"ा",
+10216
+],
+[
+"्",
+9311
+],
+[
+"र",
+8695
+],
+[
+"न",
+6294
+],
+[
+"क",
+5719
+],
+[
+"ि",
+5153
+],
+[
+"स",
+3925
+],
+[
+"ो",
+3649
+]
+],
+"tables": {
+"Hindi/Gujarati": 228,
+"Hindi/Hindi": 1
+},
+"seg_art": 2042,
+"seg_sent": 2375,
+"seg_nat_art": 1233,
+"seg_strip_art": 1454,
+"chars": 126903,
+"utf16": 126903,
+"utf8": 339139
+},
+{
+"code": "guj_Gujr",
+"name": "Gujarati",
+"script": "Gujr",
+"speakers": 65626183,
+"weight": 65626183,
+"ratio_sent": 1.8806324110671937,
+"ratio_art": 1.9074766355140187,
+"ratio_nat_art": 0.9504672897196261,
+"ratio_strip_art": 1.3401869158878505,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.31616033722091585,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8092639172322149,
+"triggers": [
+[
+"ા",
+10523
+],
+[
+"ે",
+7327
+],
+[
+"ર",
+6450
+],
+[
+"ન",
+6189
+],
+[
+"્",
+5652
+],
+[
+"ક",
+4462
+],
+[
+"ી",
+4450
+],
+[
+"મ",
+3958
+]
+],
+"tables": {
+"Gujarati/Bengali": 141,
+"Gujarati/Default": 137,
+"Gujarati/Gujarati": 1
+},
+"seg_art": 2041,
+"seg_sent": 2379,
+"seg_nat_art": 1017,
+"seg_strip_art": 1434,
+"chars": 126426,
+"utf16": 126426,
+"utf8": 331054,
+"seg_codec_art": 540,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.5046728971962616,
+"codec_saving_art": 0.735423811856933,
+"model_gz_bytes": 639808,
+"roundtrip_fail": 0,
+"codec_chars_art": 63533
+},
+{
+"code": "hne_Deva",
+"name": "Chhattisgarhi",
+"script": "Deva",
+"speakers": 15500430,
+"weight": 15500430,
+"ratio_sent": 1.865612648221344,
+"ratio_art": 1.905607476635514,
+"ratio_nat_art": 1.1168224299065421,
+"ratio_strip_art": 1.45607476635514,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.26128002003945267,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7841382624244764,
+"triggers": [
+[
+"ा",
+7584
+],
+[
+"र",
+7223
+],
+[
+"क",
+6811
+],
+[
+"े",
+6213
+],
+[
+"्",
+4919
+],
+[
+"न",
+4677
+],
+[
+"ि",
+4385
+],
+[
+"म",
+4217
+]
+],
+"tables": {
+"Hindi/Gujarati": 186,
+"Hindi/Hindi": 49
+},
+"seg_art": 2039,
+"seg_sent": 2360,
+"seg_nat_art": 1195,
+"seg_strip_art": 1558,
+"chars": 126947,
+"utf16": 126947,
+"utf8": 326035
+},
+{
+"code": "kas_Arab",
+"name": "Kashmiri (Arabic)",
+"script": "Arab",
+"speakers": 5951564,
+"weight": 5951564,
+"ratio_sent": 1.883794466403162,
+"ratio_art": 1.905607476635514,
+"ratio_nat_art": 1.8934579439252337,
+"ratio_strip_art": 1.7644859813084113,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.08680561033715666,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8082264491748992,
+"triggers": [
+[
+"ن",
+8644
+],
+[
+"ی",
+8264
+],
+[
+"ا",
+8066
+],
+[
+"ہ",
+5932
+],
+[
+"ر",
+5803
+],
+[
+"و",
+5162
+],
+[
+"م",
+4703
+],
+[
+"ت",
+4440
+]
+],
+"tables": {
+"Urdu/Urdu": 6
+},
+"seg_art": 2039,
+"seg_sent": 2383,
+"seg_nat_art": 2026,
+"seg_strip_art": 1888,
+"chars": 126227,
+"utf16": 126227,
+"utf8": 228253
+},
+{
+"code": "min_Arab",
+"name": "Minangkabau (Arabic)",
+"script": "Arab",
+"speakers": 8446860,
+"weight": 0,
+"ratio_sent": 1.8640316205533596,
+"ratio_art": 1.9037383177570093,
+"ratio_nat_art": 1.9037383177570093,
+"ratio_strip_art": 1.9037383177570093,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0027447680317103287,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8298212308179086,
+"triggers": [
+[
+"ا",
+18451
+],
+[
+"و",
+12876
+],
+[
+"ن",
+9272
+],
+[
+"ي",
+8377
+],
+[
+"ت",
+4885
+],
+[
+"م",
+4848
+],
+[
+"د",
+4580
+],
+[
+"ر",
+4546
+]
+],
+"tables": null,
+"seg_art": 2037,
+"seg_sent": 2358,
+"seg_nat_art": 2037,
+"seg_strip_art": 2037,
+"chars": 126420,
+"utf16": 126420,
+"utf8": 231354
+},
+{
+"code": "hau_Latn",
+"name": "Hausa",
+"script": "Latn",
+"speakers": 45194358,
+"weight": 45194358,
+"ratio_sent": 1.467193675889328,
+"ratio_art": 1.902803738317757,
+"ratio_nat_art": 1.8962616822429907,
+"ratio_strip_art": 1.0149532710280373,
+"ucs2_frac": 0.7864768683274022,
+"strip_altered_frac": 0.006278409090909091,
+"ucs2_frac_sent": 0.41304347826086957,
+"sent_ucs2_le3": 0.35276679841897235,
+"trigger_char_frac": 0.006311175206505365,
+"triggers": [
+[
+"ƙ",
+465
+],
+[
+"ɗ",
+306
+],
+[
+"ɓ",
+72
+],
+[
+"Ƙ",
+21
+],
+[
+"á",
+4
+],
+[
+"Ɗ",
+3
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+]
+],
+"tables": {
+"Default/Spanish": 2
+},
+"seg_art": 2036,
+"seg_sent": 1856,
+"seg_nat_art": 2029,
+"seg_strip_art": 1086,
+"chars": 140069,
+"utf16": 140069,
+"utf8": 140961
+},
+{
+"code": "kas_Deva",
+"name": "Kashmiri (Devanagari)",
+"script": "Deva",
+"speakers": 5951564,
+"weight": 0,
+"ratio_sent": 1.875098814229249,
+"ratio_art": 1.902803738317757,
+"ratio_nat_art": 1.0186915887850467,
+"ratio_strip_art": 1.4654205607476636,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.2613179810045718,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7547764910477847,
+"triggers": [
+[
+"ा",
+6705
+],
+[
+"ि",
+6662
+],
+[
+"न",
+6086
+],
+[
+"र",
+5694
+],
+[
+"स",
+4988
+],
+[
+"क",
+4639
+],
+[
+"म",
+4586
+],
+[
+"त",
+4130
+]
+],
+"tables": {
+"Hindi/Hindi": 267,
+"Hindi/Gujarati": 4
+},
+"seg_art": 2036,
+"seg_sent": 2372,
+"seg_nat_art": 1090,
+"seg_strip_art": 1568,
+"chars": 126505,
+"utf16": 126505,
+"utf8": 317468
+},
+{
+"code": "mag_Deva",
+"name": "Magahi",
+"script": "Deva",
+"speakers": 16909560,
+"weight": 16909560,
+"ratio_sent": 1.8766798418972332,
+"ratio_art": 1.902803738317757,
+"ratio_nat_art": 0.9672897196261683,
+"ratio_strip_art": 1.4308411214953272,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.27206678487925057,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7892077527335886,
+"triggers": [
+[
+"ा",
+7414
+],
+[
+"क",
+7338
+],
+[
+"े",
+7245
+],
+[
+"र",
+6719
+],
+[
+"्",
+4896
+],
+[
+"ल",
+4189
+],
+[
+"स",
+3954
+],
+[
+"ि",
+3808
+]
+],
+"tables": {
+"Hindi/Gujarati": 249,
+"Hindi/Hindi": 30
+},
+"seg_art": 2036,
+"seg_sent": 2374,
+"seg_nat_art": 1035,
+"seg_strip_art": 1531,
+"chars": 126665,
+"utf16": 126665,
+"utf8": 326592
+},
+{
+"code": "wol_Latn",
+"name": "Wolof",
+"script": "Latn",
+"speakers": 13203204,
+"weight": 13203204,
+"ratio_sent": 1.6458498023715415,
+"ratio_art": 1.9018691588785046,
+"ratio_nat_art": 1.8962616822429907,
+"ratio_strip_art": 0.9317757009345794,
+"ucs2_frac": 0.9822064056939501,
+"strip_altered_frac": 0.03668204206082402,
+"ucs2_frac_sent": 0.7065217391304348,
+"sent_ucs2_le3": 0.6116600790513834,
+"trigger_char_frac": 0.01191234401905975,
+"triggers": [
+[
+"ë",
+1276
+],
+[
+"ó",
+119
+],
+[
+"ŋ",
+62
+],
+[
+"ê",
+10
+],
+[
+"«",
+5
+],
+[
+"»",
+5
+],
+[
+"Ó",
+5
+],
+[
+"Ë",
+5
+]
+],
+"tables": {
+"Default/Spanish": 2
+},
+"seg_art": 2035,
+"seg_sent": 2082,
+"seg_nat_art": 2029,
+"seg_strip_art": 997,
+"chars": 127179,
+"utf16": 127179,
+"utf8": 131878
+},
+{
+"code": "tha_Thai",
+"name": "Thai",
+"script": "Thai",
+"speakers": 55936800,
+"weight": 55936800,
+"ratio_sent": 1.8774703557312253,
+"ratio_art": 1.9,
+"ratio_nat_art": 1.9,
+"ratio_strip_art": 1.5392523364485982,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.2044395832677599,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9446550536987646,
+"triggers": [
+[
+"า",
+8625
+],
+[
+"น",
+7228
+],
+[
+"่",
+6058
+],
+[
+"ร",
+5873
+],
+[
+"ก",
+5379
+],
+[
+"อ",
+4984
+],
+[
+"ง",
+4876
+],
+[
+"เ",
+4614
+]
+],
+"tables": null,
+"seg_art": 2033,
+"seg_sent": 2375,
+"seg_nat_art": 2033,
+"seg_strip_art": 1647,
+"chars": 126353,
+"utf16": 126353,
+"utf8": 365063
+},
+{
+"code": "asm_Beng",
+"name": "Assamese",
+"script": "Beng",
+"speakers": 18318690,
+"weight": 18318690,
+"ratio_sent": 1.8727272727272728,
+"ratio_art": 1.8925233644859814,
+"ratio_nat_art": 1.8813084112149532,
+"ratio_strip_art": 1.3953271028037384,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.29288875728579,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.829502235138118,
+"triggers": [
+[
+"ৰ",
+9935
+],
+[
+"া",
+9474
+],
+[
+"ি",
+6671
+],
+[
+"্",
+6485
+],
+[
+"ক",
+5324
+],
+[
+"ে",
+4795
+],
+[
+"ত",
+4588
+],
+[
+"ন",
+4389
+]
+],
+"tables": {
+"Bengali/Gujarati": 4
+},
+"seg_art": 2025,
+"seg_sent": 2369,
+"seg_nat_art": 2013,
+"seg_strip_art": 1493,
+"chars": 125943,
+"utf16": 125943,
+"utf8": 334880,
+"seg_codec_art": 545,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.5093457943925234,
+"codec_saving_art": 0.7308641975308642,
+"model_gz_bytes": 656244,
+"roundtrip_fail": 0,
+"codec_chars_art": 64106
+},
+{
+"code": "cym_Latn",
+"name": "Welsh",
+"script": "Latn",
+"speakers": 920984,
+"weight": 920984,
+"ratio_sent": 1.4316205533596837,
+"ratio_art": 1.8813084112149532,
+"ratio_nat_art": 1.3691588785046729,
+"ratio_strip_art": 1.005607476635514,
+"ucs2_frac": 0.7615658362989324,
+"strip_altered_frac": 0.003703912345435597,
+"ucs2_frac_sent": 0.36561264822134387,
+"sent_ucs2_le3": 0.3577075098814229,
+"trigger_char_frac": 0.0036664519645245998,
+"triggers": [
+[
+"â",
+211
+],
+[
+"ô",
+127
+],
+[
+"ŵ",
+56
+],
+[
+"ï",
+39
+],
+[
+"î",
+25
+],
+[
+"ê",
+24
+],
+[
+"á",
+16
+],
+[
+"ŷ",
+10
+]
+],
+"tables": {
+"Default/Portuguese": 126,
+"Default/Spanish": 4,
+"Portuguese/Default": 1,
+"Turkish/Portuguese": 1
+},
+"seg_art": 2013,
+"seg_sent": 1811,
+"seg_nat_art": 1465,
+"seg_strip_art": 1076,
+"chars": 141281,
+"utf16": 141281,
+"utf8": 141811,
+"seg_codec_art": 483,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4514018691588785,
+"codec_saving_art": 0.760059612518629,
+"model_gz_bytes": 879324,
+"roundtrip_fail": 0,
+"codec_chars_art": 55631
+},
+{
+"code": "taq_Tfng",
+"name": "Tamasheq (Tifinagh)",
+"script": "Tfng",
+"speakers": 900000.0,
+"weight": 900000.0,
+"ratio_sent": 1.841897233201581,
+"ratio_art": 1.8663551401869158,
+"ratio_nat_art": 1.8663551401869158,
+"ratio_strip_art": 1.8654205607476635,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0005134129123347452,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7224853742182772,
+"triggers": [
+[
+"ⴰ",
+19892
+],
+[
+"ⵏ",
+10739
+],
+[
+"ⵜ",
+6883
+],
+[
+"ⵉ",
+6640
+],
+[
+"ⴷ",
+5508
+],
+[
+"ⵓ",
+4577
+],
+[
+"ⵙ",
+4414
+],
+[
+"ⵍ",
+4382
+]
+],
+"tables": null,
+"seg_art": 1997,
+"seg_sent": 2330,
+"seg_nat_art": 1997,
+"seg_strip_art": 1996,
+"chars": 123925,
+"utf16": 123925,
+"utf8": 302925
+},
+{
+"code": "pes_Arab",
+"name": "Iranian Persian",
+"script": "Arab",
+"speakers": 89208446,
+"weight": 89208446,
+"ratio_sent": 1.8458498023715415,
+"ratio_art": 1.8626168224299064,
+"ratio_nat_art": 1.8626168224299064,
+"ratio_strip_art": 1.860747663551402,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.010492850892333877,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7908584349511427,
+"triggers": [
+[
+"ا",
+13788
+],
+[
+"ی",
+9570
+],
+[
+"ر",
+7857
+],
+[
+"د",
+7177
+],
+[
+"ن",
+6787
+],
+[
+"ه",
+5753
+],
+[
+"و",
+5518
+],
+[
+"م",
+4863
+]
+],
+"tables": null,
+"seg_art": 1993,
+"seg_sent": 2335,
+"seg_nat_art": 1993,
+"seg_strip_art": 1991,
+"chars": 123830,
+"utf16": 123830,
+"utf8": 223504
+},
+{
+"code": "bjn_Arab",
+"name": "Banjar (Arabic)",
+"script": "Arab",
+"speakers": 4228269,
+"weight": 0,
+"ratio_sent": 1.816600790513834,
+"ratio_art": 1.844859813084112,
+"ratio_nat_art": 1.844859813084112,
+"ratio_strip_art": 1.844859813084112,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.008293492048004683,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8274059775229433,
+"triggers": [
+[
+"ا",
+18913
+],
+[
+"ي",
+10138
+],
+[
+"ن",
+9380
+],
+[
+"و",
+9140
+],
+[
+"م",
+4881
+],
+[
+"ت",
+4859
+],
+[
+"س",
+4787
+],
+[
+"ر",
+4774
+]
+],
+"tables": null,
+"seg_art": 1974,
+"seg_sent": 2298,
+"seg_nat_art": 1974,
+"seg_strip_art": 1974,
+"chars": 122258,
+"utf16": 122258,
+"utf8": 223406,
+"seg_codec_art": 522,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.48785046728971965,
+"codec_saving_art": 0.7355623100303952,
+"model_gz_bytes": 718195,
+"roundtrip_fail": 0,
+"codec_chars_art": 60544
+},
+{
+"code": "pbt_Arab",
+"name": "Southern Pashto",
+"script": "Arab",
+"speakers": 58062881,
+"weight": 58062881,
+"ratio_sent": 1.8245059288537548,
+"ratio_art": 1.8429906542056074,
+"ratio_nat_art": 1.8429906542056074,
+"ratio_strip_art": 1.8420560747663552,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0024028509501814316,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7543199189913111,
+"triggers": [
+[
+"و",
+10653
+],
+[
+"ا",
+8636
+],
+[
+"ه",
+6712
+],
+[
+"ر",
+5692
+],
+[
+"د",
+5552
+],
+[
+"ی",
+5456
+],
+[
+"ن",
+4987
+],
+[
+"ل",
+4886
+]
+],
+"tables": null,
+"seg_art": 1972,
+"seg_sent": 2308,
+"seg_nat_art": 1972,
+"seg_strip_art": 1971,
+"chars": 122456,
+"utf16": 122456,
+"utf8": 214830
+},
+{
+"code": "taq_Latn",
+"name": "Tamasheq (Latin)",
+"script": "Latn",
+"speakers": 900000.0,
+"weight": 0,
+"ratio_sent": 1.8,
+"ratio_art": 1.8429906542056074,
+"ratio_nat_art": 1.8392523364485982,
+"ratio_strip_art": 1.4794392523364486,
+"ucs2_frac": 0.9572953736654805,
+"strip_altered_frac": 0.049935631411871004,
+"ucs2_frac_sent": 0.9377470355731226,
+"sent_ucs2_le3": 0.1956521739130435,
+"trigger_char_frac": 0.0634854304955078,
+"triggers": [
+[
+"ă",
+2264
+],
+[
+"ɣ",
+2079
+],
+[
+"ǝ",
+1661
+],
+[
+"ǧ",
+455
+],
+[
+"š",
+388
+],
+[
+"ḍ",
+387
+],
+[
+"ǎ",
+258
+],
+[
+"ẓ",
+181
+]
+],
+"tables": {
+"Default/Urdu": 1
+},
+"seg_art": 1972,
+"seg_sent": 2277,
+"seg_nat_art": 1968,
+"seg_strip_art": 1583,
+"chars": 124438,
+"utf16": 124438,
+"utf8": 132990
+},
+{
+"code": "prs_Arab",
+"name": "Persian (Afghanistan)",
+"script": "Arab",
+"speakers": 20060800,
+"weight": 20060800,
+"ratio_sent": 1.8023715415019763,
+"ratio_art": 1.8233644859813085,
+"ratio_nat_art": 1.8233644859813085,
+"ratio_strip_art": 1.8233644859813085,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.007455063676952732,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7813662846108583,
+"triggers": [
+[
+"ا",
+13440
+],
+[
+"ی",
+9438
+],
+[
+"ر",
+7651
+],
+[
+"د",
+7033
+],
+[
+"ن",
+6596
+],
+[
+"ه",
+5657
+],
+[
+"و",
+5454
+],
+[
+"م",
+5007
+]
+],
+"tables": null,
+"seg_art": 1951,
+"seg_sent": 2280,
+"seg_nat_art": 1951,
+"seg_strip_art": 1951,
+"chars": 120663,
+"utf16": 120663,
+"utf8": 215009
+},
+{
+"code": "snd_Arab",
+"name": "Sindhi",
+"script": "Arab",
+"speakers": 43491120,
+"weight": 43491120,
+"ratio_sent": 1.799209486166008,
+"ratio_art": 1.8046728971962618,
+"ratio_nat_art": 1.8046728971962618,
+"ratio_strip_art": 1.8,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.025025141498848893,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7712563133424758,
+"triggers": [
+[
+"ي",
+12753
+],
+[
+"ا",
+9632
+],
+[
+"ن",
+8091
+],
+[
+"و",
+7008
+],
+[
+"ر",
+5640
+],
+[
+"ه",
+5076
+],
+[
+"ج",
+3456
+],
+[
+"ڪ",
+3410
+]
+],
+"tables": null,
+"seg_art": 1931,
+"seg_sent": 2276,
+"seg_nat_art": 1931,
+"seg_strip_art": 1926,
+"chars": 119588,
+"utf16": 119588,
+"utf8": 211827
+},
+{
+"code": "mos_Latn",
+"name": "Mossi",
+"script": "Latn",
+"speakers": 9216880,
+"weight": 9216880,
+"ratio_sent": 1.7501976284584981,
+"ratio_art": 1.7925233644859813,
+"ratio_nat_art": 1.7925233644859813,
+"ratio_strip_art": 1.6757009345794394,
+"ucs2_frac": 0.9181494661921709,
+"strip_altered_frac": 0.05955725093369937,
+"ucs2_frac_sent": 0.8784584980237155,
+"sent_ucs2_le3": 0.07509881422924901,
+"trigger_char_frac": 0.06622447506456425,
+"triggers": [
+[
+"ã",
+2115
+],
+[
+"ẽ",
+1659
+],
+[
+"ʋ",
+1532
+],
+[
+"ɩ",
+966
+],
+[
+"õ",
+733
+],
+[
+"ĩ",
+441
+],
+[
+"ɛ",
+426
+],
+[
+"ũ",
+217
+]
+],
+"tables": null,
+"seg_art": 1918,
+"seg_sent": 2214,
+"seg_nat_art": 1918,
+"seg_strip_art": 1793,
+"chars": 124682,
+"utf16": 124682,
+"utf8": 134779
+},
+{
+"code": "tzm_Tfng",
+"name": "Central Atlas Tamazight",
+"script": "Tfng",
+"speakers": 3663985,
+"weight": 3663985,
+"ratio_sent": 1.7818181818181817,
+"ratio_art": 1.785981308411215,
+"ratio_nat_art": 1.785981308411215,
+"ratio_strip_art": 1.785981308411215,
+"ucs2_frac": 1,
+"strip_altered_frac": 0,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7838041718581805,
+"triggers": [
+[
+"ⴰ",
+13635
+],
+[
+"ⵏ",
+11372
+],
+[
+"ⵉ",
+9762
+],
+[
+"ⵜ",
+8225
+],
+[
+"ⵓ",
+5988
+],
+[
+"ⵙ",
+5586
+],
+[
+"ⴷ",
+4382
+],
+[
+"ⵔ",
+4367
+]
+],
+"tables": null,
+"seg_art": 1911,
+"seg_sent": 2254,
+"seg_nat_art": 1911,
+"seg_strip_art": 1911,
+"chars": 117981,
+"utf16": 117981,
+"utf8": 302927
+},
+{
+"code": "ace_Latn",
+"name": "Acehnese (Latin)",
+"script": "Latn",
+"speakers": 3941868,
+"weight": 3941868,
+"ratio_sent": 1.4877470355731226,
+"ratio_art": 1.7822429906542057,
+"ratio_nat_art": 1.4990654205607477,
+"ratio_strip_art": 1.2289719626168225,
+"ucs2_frac": 0.6797153024911032,
+"strip_altered_frac": 0.016470423324922906,
+"ucs2_frac_sent": 0.4090909090909091,
+"sent_ucs2_le3": 0.35177865612648224,
+"trigger_char_frac": 0.005649916519313274,
+"triggers": [
+[
+"ô",
+546
+],
+[
+"ë",
+134
+],
+[
+"ѐ",
+109
+],
+[
+"á",
+4
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+]
+],
+"tables": {
+"Default/Portuguese": 72,
+"Turkish/Portuguese": 1,
+"Default/Spanish": 2
+},
+"seg_art": 1907,
+"seg_sent": 1882,
+"seg_nat_art": 1604,
+"seg_strip_art": 1315,
+"chars": 141949,
+"utf16": 141949,
+"utf8": 144307,
+"seg_codec_art": 479,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.44766355140186914,
+"codec_saving_art": 0.7488201363398007,
+"model_gz_bytes": 868920,
+"roundtrip_fail": 0,
+"codec_chars_art": 54121
+},
+{
+"code": "ayr_Latn",
+"name": "Central Aymara",
+"script": "Latn",
+"speakers": 2984003,
+"weight": 2984003,
+"ratio_sent": 1.3533596837944664,
+"ratio_art": 1.7822429906542057,
+"ratio_nat_art": 1.6906542056074767,
+"ratio_strip_art": 1.0009345794392523,
+"ucs2_frac": 0.6832740213523132,
+"strip_altered_frac": 0.019503304367792997,
+"ucs2_frac_sent": 0.2826086956521739,
+"sent_ucs2_le3": 0.2598814229249012,
+"trigger_char_frac": 0.0037582052946692635,
+"triggers": [
+[
+"´",
+205
+],
+[
+"ï",
+174
+],
+[
+"á",
+45
+],
+[
+"í",
+41
+],
+[
+"ó",
+34
+],
+[
+"ú",
+9
+],
+[
+"Á",
+3
+],
+[
+"²",
+2
+]
+],
+"tables": {
+"Default/Spanish": 25
+},
+"seg_art": 1907,
+"seg_sent": 1712,
+"seg_nat_art": 1809,
+"seg_strip_art": 1071,
+"chars": 138630,
+"utf16": 138630,
+"utf8": 141357,
+"seg_codec_art": 461,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4308411214953271,
+"codec_saving_art": 0.7582590456213949,
+"model_gz_bytes": 865708,
+"roundtrip_fail": 0,
+"codec_chars_art": 52271
+},
+{
+"code": "arb_Arab",
+"name": "Standard Arabic (Arabic)",
+"script": "Arab",
+"speakers": 378792524,
+"weight": 378792524,
+"ratio_sent": 1.7636363636363637,
+"ratio_art": 1.7747663551401869,
+"ratio_nat_art": 1.7747663551401869,
+"ratio_strip_art": 1.7523364485981308,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.03971772987842906,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8162310866574966,
+"triggers": [
+[
+"ا",
+13688
+],
+[
+"ل",
+10746
+],
+[
+"ي",
+7035
+],
+[
+"م",
+5909
+],
+[
+"ن",
+5025
+],
+[
+"و",
+4765
+],
+[
+"ت",
+4460
+],
+[
+"ر",
+4275
+]
+],
+"tables": null,
+"seg_art": 1899,
+"seg_sent": 2231,
+"seg_nat_art": 1899,
+"seg_strip_art": 1875,
+"chars": 116320,
+"utf16": 116320,
+"utf8": 211266,
+"seg_codec_art": 501,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.46822429906542057,
+"codec_saving_art": 0.7361769352290679,
+"model_gz_bytes": 753579,
+"roundtrip_fail": 0,
+"codec_chars_art": 57622
+},
+{
+"code": "azb_Arab",
+"name": "South Azerbaijani",
+"script": "Arab",
+"speakers": 24000000.0,
+"weight": 24000000.0,
+"ratio_sent": 1.758102766798419,
+"ratio_art": 1.7738317757009345,
+"ratio_nat_art": 1.7738317757009345,
+"ratio_strip_art": 1.7728971962616822,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.01184506384964575,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8364553806222466,
+"triggers": [
+[
+"ا",
+14227
+],
+[
+"ی",
+12566
+],
+[
+"ر",
+8257
+],
+[
+"ن",
+8116
+],
+[
+"و",
+7412
+],
+[
+"ل",
+6930
+],
+[
+"د",
+5143
+],
+[
+"م",
+4376
+]
+],
+"tables": null,
+"seg_art": 1898,
+"seg_sent": 2224,
+"seg_nat_art": 1898,
+"seg_strip_art": 1897,
+"chars": 117124,
+"utf16": 117124,
+"utf8": 215102,
+"seg_codec_art": 502,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4691588785046729,
+"codec_saving_art": 0.7355110642781876,
+"model_gz_bytes": 743526,
+"roundtrip_fail": 0,
+"codec_chars_art": 57600
+},
+{
+"code": "ars_Arab",
+"name": "Najdi Arabic",
+"script": "Arab",
+"speakers": 1096332,
+"weight": 0,
+"ratio_sent": 1.76600790513834,
+"ratio_art": 1.7728971962616822,
+"ratio_nat_art": 1.7728971962616822,
+"ratio_strip_art": 1.7523364485981308,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.039620354722520956,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8168099561113449,
+"triggers": [
+[
+"ا",
+13699
+],
+[
+"ل",
+10775
+],
+[
+"ي",
+7039
+],
+[
+"م",
+5913
+],
+[
+"ن",
+5021
+],
+[
+"و",
+4790
+],
+[
+"ت",
+4446
+],
+[
+"ر",
+4287
+]
+],
+"tables": null,
+"seg_art": 1897,
+"seg_sent": 2234,
+"seg_nat_art": 1897,
+"seg_strip_art": 1875,
+"chars": 116431,
+"utf16": 116431,
+"utf8": 211535,
+"seg_codec_art": 500,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4672897196261682,
+"codec_saving_art": 0.7364259356879284,
+"model_gz_bytes": 752249,
+"roundtrip_fail": 0,
+"codec_chars_art": 57612
+},
+{
+"code": "kam_Latn",
+"name": "Kamba",
+"script": "Latn",
+"speakers": 4426726,
+"weight": 4426726,
+"ratio_sent": 1.3367588932806325,
+"ratio_art": 1.766355140186916,
+"ratio_nat_art": 1.7542056074766355,
+"ratio_strip_art": 0.9196261682242991,
+"ucs2_frac": 0.797153024911032,
+"strip_altered_frac": 0.03852052672347018,
+"ucs2_frac_sent": 0.3942687747035573,
+"sent_ucs2_le3": 0.09189723320158102,
+"trigger_char_frac": 0.038739882681955926,
+"triggers": [
+[
+"ĩ",
+2691
+],
+[
+"ũ",
+2050
+],
+[
+"î",
+116
+],
+[
+"û",
+59
+],
+[
+"í",
+19
+],
+[
+"ú",
+19
+],
+[
+"Ũ",
+10
+],
+[
+"Ĩ",
+6
+]
+],
+"tables": {
+"Default/Spanish": 4
+},
+"seg_art": 1890,
+"seg_sent": 1691,
+"seg_nat_art": 1877,
+"seg_strip_art": 984,
+"chars": 128369,
+"utf16": 128369,
+"utf8": 133343
+},
+{
+"code": "fuv_Latn",
+"name": "Nigerian Fulfulde",
+"script": "Latn",
+"speakers": 15862049,
+"weight": 15862049,
+"ratio_sent": 1.3723320158102768,
+"ratio_art": 1.7598130841121495,
+"ratio_nat_art": 1.7551401869158878,
+"ratio_strip_art": 0.8906542056074767,
+"ucs2_frac": 0.8896797153024911,
+"strip_altered_frac": 0.019342029244952926,
+"ucs2_frac_sent": 0.4772727272727273,
+"sent_ucs2_le3": 0.191699604743083,
+"trigger_char_frac": 0.019425025785432457,
+"triggers": [
+[
+"ɗ",
+1177
+],
+[
+"ɓ",
+1149
+],
+[
+"Ɓ",
+24
+],
+[
+"Ɗ",
+4
+],
+[
+"`",
+4
+],
+[
+"ƴ",
+3
+],
+[
+"ŋ",
+3
+],
+[
+"ı",
+2
+]
+],
+"tables": {
+"Portuguese/Default": 2
+},
+"seg_art": 1883,
+"seg_sent": 1736,
+"seg_nat_art": 1878,
+"seg_strip_art": 953,
+"chars": 122162,
+"utf16": 122162,
+"utf8": 124541,
+"seg_codec_art": 447,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4177570093457944,
+"codec_saving_art": 0.7626128518321826,
+"model_gz_bytes": 840413,
+"roundtrip_fail": 0,
+"codec_chars_art": 49843
+},
+{
+"code": "knc_Arab",
+"name": "Central Kanuri (Arabic)",
+"script": "Arab",
+"speakers": 4000000.0,
+"weight": 0,
+"ratio_sent": 1.7288537549407115,
+"ratio_art": 1.7560747663551401,
+"ratio_nat_art": 1.7560747663551401,
+"ratio_strip_art": 1.3467289719626168,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.2671131972043305,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8209117314968842,
+"triggers": [
+[
+"َ",
+9769
+],
+[
+"ن",
+7773
+],
+[
+"ي",
+7126
+],
+[
+"ْ",
+7009
+],
+[
+"و",
+6666
+],
+[
+"ِ",
+5187
+],
+[
+"د",
+4991
+],
+[
+"ا",
+4811
+]
+],
+"tables": null,
+"seg_art": 1879,
+"seg_sent": 2187,
+"seg_nat_art": 1879,
+"seg_strip_art": 1441,
+"chars": 116021,
+"utf16": 116021,
+"utf8": 211266
+},
+{
+"code": "acq_Arab",
+"name": "Ta'izzi-Adeni Arabic",
+"script": "Arab",
+"speakers": 0,
+"weight": 0,
+"ratio_sent": 1.7486166007905137,
+"ratio_art": 1.750467289719626,
+"ratio_nat_art": 1.750467289719626,
+"ratio_strip_art": 1.7327102803738317,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.03460389800956376,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8179078029585748,
+"triggers": [
+[
+"ا",
+13501
+],
+[
+"ل",
+10681
+],
+[
+"ي",
+6734
+],
+[
+"م",
+5858
+],
+[
+"ن",
+5143
+],
+[
+"و",
+5084
+],
+[
+"ر",
+4312
+],
+[
+"ت",
+4256
+]
+],
+"tables": null,
+"seg_art": 1873,
+"seg_sent": 2212,
+"seg_nat_art": 1873,
+"seg_strip_art": 1854,
+"chars": 115123,
+"utf16": 115123,
+"utf8": 209285,
+"seg_codec_art": 497,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.46448598130841123,
+"codec_saving_art": 0.7346502936465563,
+"model_gz_bytes": 751468,
+"roundtrip_fail": 0,
+"codec_chars_art": 57221
+},
+{
+"code": "arz_Arab",
+"name": "Egyptian Arabic",
+"script": "Arab",
+"speakers": 71198080,
+"weight": 0,
+"ratio_sent": 1.7296442687747036,
+"ratio_art": 1.7261682242990655,
+"ratio_nat_art": 1.7261682242990655,
+"ratio_strip_art": 1.7242990654205608,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.022952165521096253,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.81498312354968,
+"triggers": [
+[
+"ا",
+13132
+],
+[
+"ل",
+9990
+],
+[
+"ي",
+7683
+],
+[
+"م",
+5679
+],
+[
+"و",
+5297
+],
+[
+"ن",
+5254
+],
+[
+"ت",
+4749
+],
+[
+"ر",
+4176
+]
+],
+"tables": null,
+"seg_art": 1847,
+"seg_sent": 2188,
+"seg_nat_art": 1847,
+"seg_strip_art": 1845,
+"chars": 113768,
+"utf16": 113768,
+"utf8": 206489,
+"seg_codec_art": 483,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4514018691588785,
+"codec_saving_art": 0.7384948565240932,
+"model_gz_bytes": 730955,
+"roundtrip_fail": 0,
+"codec_chars_art": 55192
+},
+{
+"code": "ary_Arab",
+"name": "Moroccan Arabic",
+"script": "Arab",
+"speakers": 32527212,
+"weight": 0,
+"ratio_sent": 1.7146245059288538,
+"ratio_art": 1.7242990654205608,
+"ratio_nat_art": 1.7242990654205608,
+"ratio_strip_art": 1.716822429906542,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.02127789880749276,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.815147139108536,
+"triggers": [
+[
+"ا",
+14329
+],
+[
+"ل",
+10707
+],
+[
+"ي",
+7946
+],
+[
+"و",
+5614
+],
+[
+"م",
+4956
+],
+[
+"ن",
+4739
+],
+[
+"ت",
+4504
+],
+[
+"ر",
+4097
+]
+],
+"tables": null,
+"seg_art": 1845,
+"seg_sent": 2169,
+"seg_nat_art": 1845,
+"seg_strip_art": 1837,
+"chars": 113566,
+"utf16": 113566,
+"utf8": 206139,
+"seg_codec_art": 489,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4570093457943925,
+"codec_saving_art": 0.734959349593496,
+"model_gz_bytes": 748654,
+"roundtrip_fail": 0,
+"codec_chars_art": 56019
+},
+{
+"code": "acm_Arab",
+"name": "Mesopotamian Arabic",
+"script": "Arab",
+"speakers": 0,
+"weight": 0,
+"ratio_sent": 1.7272727272727273,
+"ratio_art": 1.722429906542056,
+"ratio_nat_art": 1.722429906542056,
+"ratio_strip_art": 1.7121495327102805,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.029801411369658175,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8169521060320701,
+"triggers": [
+[
+"ا",
+13449
+],
+[
+"ل",
+10661
+],
+[
+"ي",
+6467
+],
+[
+"م",
+5924
+],
+[
+"و",
+5269
+],
+[
+"ن",
+4988
+],
+[
+"ت",
+4518
+],
+[
+"ر",
+4430
+]
+],
+"tables": null,
+"seg_art": 1843,
+"seg_sent": 2185,
+"seg_nat_art": 1843,
+"seg_strip_art": 1832,
+"chars": 113626,
+"utf16": 113626,
+"utf8": 206455,
+"seg_codec_art": 488,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.45607476635514016,
+"codec_saving_art": 0.7352143244709712,
+"model_gz_bytes": 748191,
+"roundtrip_fail": 0,
+"codec_chars_art": 56236
+},
+{
+"code": "aeb_Arab",
+"name": "Tunisian Arabic",
+"script": "Arab",
+"speakers": 10843920,
+"weight": 0,
+"ratio_sent": 1.7122529644268776,
+"ratio_art": 1.705607476635514,
+"ratio_nat_art": 1.705607476635514,
+"ratio_strip_art": 1.6953271028037382,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.027890776634495226,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8156500330056555,
+"triggers": [
+[
+"ا",
+13670
+],
+[
+"ل",
+9861
+],
+[
+"ي",
+7364
+],
+[
+"م",
+5749
+],
+[
+"و",
+5592
+],
+[
+"ت",
+4431
+],
+[
+"ن",
+4405
+],
+[
+"ر",
+4292
+]
+],
+"tables": null,
+"seg_art": 1825,
+"seg_sent": 2166,
+"seg_nat_art": 1825,
+"seg_strip_art": 1814,
+"chars": 112102,
+"utf16": 112102,
+"utf8": 203540,
+"seg_codec_art": 487,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.45514018691588787,
+"codec_saving_art": 0.7331506849315068,
+"model_gz_bytes": 746814,
+"roundtrip_fail": 0,
+"codec_chars_art": 55981
+},
+{
+"code": "ace_Arab",
+"name": "Acehnese (Arabic)",
+"script": "Arab",
+"speakers": 3941868,
+"weight": 0,
+"ratio_sent": 1.7122529644268776,
+"ratio_art": 1.7,
+"ratio_nat_art": 1.7,
+"ratio_strip_art": 1.7,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0021091038533416393,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7879325325379124,
+"triggers": [
+[
+"ا",
+10245
+],
+[
+"و",
+8956
+],
+[
+"ي",
+8685
+],
+[
+"ن",
+6611
+],
+[
+"ت",
+5192
+],
+[
+"ر",
+4497
+],
+[
+"م",
+4155
+],
+[
+"ڠ",
+3822
+]
+],
+"tables": null,
+"seg_art": 1819,
+"seg_sent": 2166,
+"seg_nat_art": 1819,
+"seg_strip_art": 1819,
+"chars": 111639,
+"utf16": 111639,
+"utf8": 199812,
+"seg_codec_art": 462,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.43177570093457945,
+"codec_saving_art": 0.7460142935678944,
+"model_gz_bytes": 717099,
+"roundtrip_fail": 0,
+"codec_chars_art": 52556
+},
+{
+"code": "afr_Latn",
+"name": "Afrikaans",
+"script": "Latn",
+"speakers": 9966165,
+"weight": 9966165,
+"ratio_sent": 1.3185770750988142,
+"ratio_art": 1.6934579439252337,
+"ratio_nat_art": 1.505607476635514,
+"ratio_strip_art": 1.0130841121495326,
+"ucs2_frac": 0.6227758007117438,
+"strip_altered_frac": 0.002371288186284982,
+"ucs2_frac_sent": 0.26679841897233203,
+"sent_ucs2_le3": 0.26679841897233203,
+"trigger_char_frac": 0.002355063386280503,
+"triggers": [
+[
+"ë",
+159
+],
+[
+"ê",
+109
+],
+[
+"ï",
+30
+],
+[
+"á",
+11
+],
+[
+"ó",
+4
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ğ",
+1
+]
+],
+"tables": {
+"Default/Portuguese": 49,
+"Default/Spanish": 2
+},
+"seg_art": 1812,
+"seg_sent": 1668,
+"seg_nat_art": 1611,
+"seg_strip_art": 1084,
+"chars": 139699,
+"utf16": 139699,
+"utf8": 140040,
+"seg_codec_art": 484,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4523364485981308,
+"codec_saving_art": 0.7328918322295805,
+"model_gz_bytes": 870023,
+"roundtrip_fail": 0,
+"codec_chars_art": 54871
+},
+{
+"code": "dik_Latn",
+"name": "Southwestern Dinka",
+"script": "Latn",
+"speakers": 1400000.0,
+"weight": 1400000.0,
+"ratio_sent": 1.7043478260869565,
+"ratio_art": 1.6934579439252337,
+"ratio_nat_art": 1.6934579439252337,
+"ratio_strip_art": 1.1065420560747663,
+"ucs2_frac": 0.99644128113879,
+"strip_altered_frac": 0.1255437001793101,
+"ucs2_frac_sent": 0.9940711462450593,
+"sent_ucs2_le3": 0.07905138339920949,
+"trigger_char_frac": 0.10669835511914441,
+"triggers": [
+[
+"ë",
+2488
+],
+[
+"ɔ",
+2486
+],
+[
+"ɛ",
+1721
+],
+[
+"ï",
+1698
+],
+[
+"̈",
+1527
+],
+[
+"ŋ",
+1338
+],
+[
+"ε",
+386
+],
+[
+"ɣ",
+266
+]
+],
+"tables": null,
+"seg_art": 1812,
+"seg_sent": 2156,
+"seg_nat_art": 1812,
+"seg_strip_art": 1184,
+"chars": 111923,
+"utf16": 111923,
+"utf8": 126455,
+"seg_codec_art": 457,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.42710280373831777,
+"codec_saving_art": 0.7477924944812362,
+"model_gz_bytes": 857891,
+"roundtrip_fail": 0,
+"codec_chars_art": 49986
+},
+{
+"code": "ajp_Arab",
+"name": "South Levantine Arabic",
+"script": "Arab",
+"speakers": 0,
+"weight": 0,
+"ratio_sent": 1.6656126482213438,
+"ratio_art": 1.6560747663551403,
+"ratio_nat_art": 1.6560747663551403,
+"ratio_strip_art": 1.6542056074766356,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.022918146872893553,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.804761075093305,
+"triggers": [
+[
+"ا",
+12671
+],
+[
+"ل",
+9844
+],
+[
+"ي",
+6858
+],
+[
+"م",
+5494
+],
+[
+"و",
+4955
+],
+[
+"ن",
+4708
+],
+[
+"ت",
+4226
+],
+[
+"ر",
+4146
+]
+],
+"tables": null,
+"seg_art": 1772,
+"seg_sent": 2107,
+"seg_nat_art": 1772,
+"seg_strip_art": 1770,
+"chars": 109051,
+"utf16": 109051,
+"utf8": 196818,
+"seg_codec_art": 470,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4392523364485981,
+"codec_saving_art": 0.734762979683973,
+"model_gz_bytes": 748232,
+"roundtrip_fail": 0,
+"codec_chars_art": 54136
+},
+{
+"code": "apc_Arab",
+"name": "North Levantine Arabic",
+"script": "Arab",
+"speakers": 43682528,
+"weight": 0,
+"ratio_sent": 1.6624505928853754,
+"ratio_art": 1.638317757009346,
+"ratio_nat_art": 1.638317757009346,
+"ratio_strip_art": 1.6327102803738318,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.027264197803410783,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.81421149625404,
+"triggers": [
+[
+"ا",
+12304
+],
+[
+"ل",
+9908
+],
+[
+"ي",
+6730
+],
+[
+"م",
+5696
+],
+[
+"و",
+4927
+],
+[
+"ن",
+4803
+],
+[
+"ت",
+4605
+],
+[
+"ب",
+4515
+]
+],
+"tables": null,
+"seg_art": 1753,
+"seg_sent": 2103,
+"seg_nat_art": 1753,
+"seg_strip_art": 1747,
+"chars": 107983,
+"utf16": 107983,
+"utf8": 195908,
+"seg_codec_art": 467,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.43644859813084114,
+"codec_saving_art": 0.7335995436394751,
+"model_gz_bytes": 746451,
+"roundtrip_fail": 0,
+"codec_chars_art": 53164
+},
+{
+"code": "heb_Hebr",
+"name": "Hebrew",
+"script": "Hebr",
+"speakers": 9402620,
+"weight": 9402620,
+"ratio_sent": 1.5810276679841897,
+"ratio_art": 1.5579439252336449,
+"ratio_nat_art": 1.5579439252336449,
+"ratio_strip_art": 1.5579439252336449,
+"ucs2_frac": 1,
+"strip_altered_frac": 1.9458092134066255e-05,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7938738315009701,
+"triggers": [
+[
+"י",
+9754
+],
+[
+"ו",
+9556
+],
+[
+"ה",
+6570
+],
+[
+"ל",
+5271
+],
+[
+"ת",
+4711
+],
+[
+"ר",
+4627
+],
+[
+"מ",
+4394
+],
+[
+"ב",
+4023
+]
+],
+"tables": null,
+"seg_art": 1667,
+"seg_sent": 2000,
+"seg_nat_art": 1667,
+"seg_strip_art": 1667,
+"chars": 102054,
+"utf16": 102054,
+"utf8": 183077
+},
+{
+"code": "lim_Latn",
+"name": "Limburgish",
+"script": "Latn",
+"speakers": 977482,
+"weight": 977482,
+"ratio_sent": 1.2324110671936759,
+"ratio_art": 1.5514018691588785,
+"ratio_nat_art": 1.2887850467289719,
+"ratio_strip_art": 0.9962616822429906,
+"ucs2_frac": 0.47686832740213525,
+"strip_altered_frac": 0.013543969141420708,
+"ucs2_frac_sent": 0.20553359683794467,
+"sent_ucs2_le3": 0.20454545454545456,
+"trigger_char_frac": 0.00180818694764972,
+"triggers": [
+[
+"ó",
+133
+],
+[
+"ë",
+73
+],
+[
+"ï",
+25
+],
+[
+"á",
+5
+],
+[
+"í",
+4
+],
+[
+"ú",
+2
+],
+[
+"²",
+2
+],
+[
+"ğ",
+1
+]
+],
+"tables": {
+"Default/Spanish": 69
+},
+"seg_art": 1660,
+"seg_sent": 1559,
+"seg_nat_art": 1379,
+"seg_strip_art": 1066,
+"chars": 137707,
+"utf16": 137707,
+"utf8": 139588
+},
+{
+"code": "quy_Latn",
+"name": "Ayacucho Quechua",
+"script": "Latn",
+"speakers": 11942570,
+"weight": 11942570,
+"ratio_sent": 1.2379446640316205,
+"ratio_art": 1.5327102803738317,
+"ratio_nat_art": 1.0261682242990655,
+"ratio_strip_art": 1.0093457943925233,
+"ucs2_frac": 0.44483985765124556,
+"strip_altered_frac": 0.005374940925025922,
+"ucs2_frac_sent": 0.16304347826086957,
+"sent_ucs2_le3": 0.16106719367588934,
+"trigger_char_frac": 0.0016024050255959387,
+"triggers": [
+[
+"ó",
+71
+],
+[
+"á",
+69
+],
+[
+"í",
+63
+],
+[
+"ú",
+12
+],
+[
+"Á",
+6
+],
+[
+"²",
+2
+],
+[
+"°",
+1
+],
+[
+"ş",
+1
+]
+],
+"tables": {
+"Default/Spanish": 120,
+"Portuguese/Default": 1
+},
+"seg_art": 1640,
+"seg_sent": 1566,
+"seg_nat_art": 1098,
+"seg_strip_art": 1080,
+"chars": 141038,
+"utf16": 141038,
+"utf8": 141807
+},
+{
+"code": "kmb_Latn",
+"name": "Kimbundu",
+"script": "Latn",
+"speakers": 9300525,
+"weight": 9300525,
+"ratio_sent": 1.258498023715415,
+"ratio_art": 1.5158878504672897,
+"ratio_nat_art": 1.0691588785046728,
+"ratio_strip_art": 1.0644859813084113,
+"ucs2_frac": 0.3914590747330961,
+"strip_altered_frac": 0.0015973132372214941,
+"ucs2_frac_sent": 0.1442687747035573,
+"sent_ucs2_le3": 0.13932806324110672,
+"trigger_char_frac": 0.0013309093403766337,
+"triggers": [
+[
+"á",
+50
+],
+[
+"ã",
+38
+],
+[
+"ó",
+23
+],
+[
+"ç",
+18
+],
+[
+"Á",
+14
+],
+[
+"â",
+14
+],
+[
+"í",
+11
+],
+[
+"Í",
+5
+]
+],
+"tables": {
+"Default/Spanish": 60,
+"Default/Portuguese": 37,
+"Portuguese/Default": 3,
+"Default/Turkish": 4
+},
+"seg_art": 1622,
+"seg_sent": 1592,
+"seg_nat_art": 1144,
+"seg_strip_art": 1139,
+"chars": 145765,
+"utf16": 145765,
+"utf8": 146010
+},
+{
+"code": "cjk_Latn",
+"name": "Chokwe",
+"script": "Latn",
+"speakers": 1300000.0,
+"weight": 1300000.0,
+"ratio_sent": 1.1984189723320158,
+"ratio_art": 1.4598130841121495,
+"ratio_nat_art": 1.0448598130841122,
+"ratio_strip_art": 0.994392523364486,
+"ucs2_frac": 0.38434163701067614,
+"strip_altered_frac": 0.0015783572229483142,
+"ucs2_frac_sent": 0.14525691699604742,
+"sent_ucs2_le3": 0.14130434782608695,
+"trigger_char_frac": 0.0014574119809315949,
+"triggers": [
+[
+"á",
+93
+],
+[
+"ã",
+29
+],
+[
+"ç",
+22
+],
+[
+"í",
+16
+],
+[
+"´",
+11
+],
+[
+"ó",
+10
+],
+[
+"Á",
+6
+],
+[
+"ê",
+4
+]
+],
+"tables": {
+"Default/Spanish": 69,
+"Default/Portuguese": 20,
+"Turkish/Spanish": 1,
+"Portuguese/Default": 1,
+"Default/Turkish": 6
+},
+"seg_art": 1562,
+"seg_sent": 1516,
+"seg_nat_art": 1118,
+"seg_strip_art": 1064,
+"chars": 139288,
+"utf16": 139288,
+"utf8": 139515,
+"seg_codec_art": 485,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4532710280373832,
+"codec_saving_art": 0.6895006402048656,
+"model_gz_bytes": 864052,
+"roundtrip_fail": 0,
+"codec_chars_art": 55401
+},
+{
+"code": "lmo_Latn",
+"name": "Lombard",
+"script": "Latn",
+"speakers": 3838282,
+"weight": 3838282,
+"ratio_sent": 1.2766798418972332,
+"ratio_art": 1.4504672897196262,
+"ratio_nat_art": 1.3794392523364487,
+"ratio_strip_art": 1.0224299065420561,
+"ucs2_frac": 0.3914590747330961,
+"strip_altered_frac": 0.05314264049203808,
+"ucs2_frac_sent": 0.20948616600790515,
+"sent_ucs2_le3": 0.20355731225296442,
+"trigger_char_frac": 0.0021807095421921426,
+"triggers": [
+[
+"œ",
+190
+],
+[
+"ç",
+63
+],
+[
+"ó",
+37
+],
+[
+"á",
+5
+],
+[
+"í",
+3
+],
+[
+"²",
+2
+],
+[
+"ú",
+2
+],
+[
+"ł",
+1
+]
+],
+"tables": {
+"Default/Turkish": 4,
+"Default/Spanish": 16
+},
+"seg_art": 1552,
+"seg_sent": 1615,
+"seg_nat_art": 1476,
+"seg_strip_art": 1094,
+"chars": 141697,
+"utf16": 141697,
+"utf8": 149274
+},
+{
+"code": "nld_Latn",
+"name": "Dutch",
+"script": "Latn",
+"speakers": 32854897,
+"weight": 32854897,
+"ratio_sent": 1.2308300395256917,
+"ratio_art": 1.4457943925233645,
+"ratio_nat_art": 1.425233644859813,
+"ratio_strip_art": 1.0570093457943925,
+"ucs2_frac": 0.3096085409252669,
+"strip_altered_frac": 0.001402940779711318,
+"ucs2_frac_sent": 0.13339920948616601,
+"sent_ucs2_le3": 0.13339920948616601,
+"trigger_char_frac": 0.0010641975476008106,
+"triggers": [
+[
+"ë",
+98
+],
+[
+"ï",
+29
+],
+[
+"ó",
+9
+],
+[
+"á",
+7
+],
+[
+"í",
+2
+],
+[
+"İ",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+]
+],
+"tables": {
+"Default/Spanish": 6
+},
+"seg_art": 1547,
+"seg_sent": 1557,
+"seg_nat_art": 1525,
+"seg_strip_art": 1131,
+"chars": 147529,
+"utf16": 147529,
+"utf8": 147745
+},
+{
+"code": "tir_Ethi",
+"name": "Tigrinya",
+"script": "Ethi",
+"speakers": 10929719,
+"weight": 10929719,
+"ratio_sent": 1.4292490118577075,
+"ratio_art": 1.408411214953271,
+"ratio_nat_art": 1.408411214953271,
+"ratio_strip_art": 1.408411214953271,
+"ucs2_frac": 1,
+"strip_altered_frac": 7.655627980226606e-05,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7765062565459456,
+"triggers": [
+[
+"ን",
+3754
+],
+[
+"ብ",
+2997
+],
+[
+"ም",
+2994
+],
+[
+"ት",
+2838
+],
+[
+"ይ",
+2421
+],
+[
+"እ",
+2181
+],
+[
+"ኣ",
+1840
+],
+[
+"ር",
+1805
+]
+],
+"tables": null,
+"seg_art": 1507,
+"seg_sent": 1808,
+"seg_nat_art": 1507,
+"seg_strip_art": 1507,
+"chars": 90705,
+"utf16": 90705,
+"utf8": 231560
+},
+{
+"code": "lus_Latn",
+"name": "Mizo",
+"script": "Latn",
+"speakers": 900000.0,
+"weight": 900000.0,
+"ratio_sent": 1.2466403162055335,
+"ratio_art": 1.3934579439252337,
+"ratio_nat_art": 1.2607476635514019,
+"ratio_strip_art": 1.04392523364486,
+"ucs2_frac": 0.30604982206405695,
+"strip_altered_frac": 0.0018286506733377293,
+"ucs2_frac_sent": 0.1600790513833992,
+"sent_ucs2_le3": 0.15019762845849802,
+"trigger_char_frac": 0.0018377831825759025,
+"triggers": [
+[
+"â",
+87
+],
+[
+"ê",
+67
+],
+[
+"î",
+50
+],
+[
+"ṭ",
+35
+],
+[
+"û",
+19
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ô",
+1
+]
+],
+"tables": {
+"Default/Portuguese": 31,
+"Portuguese/Default": 1,
+"Default/Spanish": 3
+},
+"seg_art": 1491,
+"seg_sent": 1577,
+"seg_nat_art": 1349,
+"seg_strip_art": 1117,
+"chars": 146372,
+"utf16": 146372,
+"utf8": 146682
+},
+{
+"code": "plt_Latn",
+"name": "Plateau Malagasy",
+"script": "Latn",
+"speakers": 26507430,
+"weight": 26507430,
+"ratio_sent": 1.2482213438735177,
+"ratio_art": 1.3841121495327102,
+"ratio_nat_art": 1.1607476635514018,
+"ratio_strip_art": 1.1411214953271027,
+"ucs2_frac": 0.20640569395017794,
+"strip_altered_frac": 0.0016756425872910857,
+"ucs2_frac_sent": 0.07114624505928854,
+"sent_ucs2_le3": 0.0691699604743083,
+"trigger_char_frac": 0.0006894495583796072,
+"triggers": [
+[
+"ô",
+85
+],
+[
+"á",
+6
+],
+[
+"Â",
+4
+],
+[
+"ỳ",
+2
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+]
+],
+"tables": {
+"Default/Portuguese": 45,
+"Default/Turkish": 1,
+"Default/Spanish": 5
+},
+"seg_art": 1481,
+"seg_sent": 1579,
+"seg_nat_art": 1242,
+"seg_strip_art": 1221,
+"chars": 160998,
+"utf16": 160998,
+"utf8": 161279
+},
+{
+"code": "amh_Ethi",
+"name": "Amharic",
+"script": "Ethi",
+"speakers": 39176975,
+"weight": 39176975,
+"ratio_sent": 1.3794466403162056,
+"ratio_art": 1.3504672897196262,
+"ratio_nat_art": 1.3504672897196262,
+"ratio_strip_art": 1.3504672897196262,
+"ucs2_frac": 1,
+"strip_altered_frac": 6.828191325920953e-05,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.7920702318108791,
+"triggers": [
+[
+"ን",
+3481
+],
+[
+"የ",
+2236
+],
+[
+"ት",
+2222
+],
+[
+"በ",
+2208
+],
+[
+"ው",
+2032
+],
+[
+"ስ",
+1788
+],
+[
+"ር",
+1765
+],
+[
+"መ",
+1753
+]
+],
+"tables": null,
+"seg_art": 1445,
+"seg_sent": 1745,
+"seg_nat_art": 1445,
+"seg_strip_art": 1445,
+"chars": 87140,
+"utf16": 87140,
+"utf8": 225174,
+"seg_codec_art": 499,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4663551401869159,
+"codec_saving_art": 0.6546712802768166,
+"model_gz_bytes": 792039,
+"roundtrip_fail": 0,
+"codec_chars_art": 57815
+},
+{
+"code": "gla_Latn",
+"name": "Scottish Gaelic",
+"script": "Latn",
+"speakers": 75305,
+"weight": 75305,
+"ratio_sent": 1.2466403162055335,
+"ratio_art": 1.344859813084112,
+"ratio_nat_art": 1.2672897196261683,
+"ratio_strip_art": 1.1560747663551403,
+"ucs2_frac": 0.1601423487544484,
+"strip_altered_frac": 0.022997019018296004,
+"ucs2_frac_sent": 0.05434782608695652,
+"sent_ucs2_le3": 0.0533596837944664,
+"trigger_char_frac": 0.0004611468414515673,
+"triggers": [
+[
+"À",
+14
+],
+[
+"È",
+9
+],
+[
+"á",
+8
+],
+[
+"Ì",
+5
+],
+[
+"ī",
+4
+],
+[
+"Ù",
+3
+],
+[
+"Ò",
+3
+],
+[
+"í",
+3
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Portuguese": 9,
+"Default/Spanish": 8
+},
+"seg_art": 1439,
+"seg_sent": 1577,
+"seg_nat_art": 1356,
+"seg_strip_art": 1237,
+"chars": 162638,
+"utf16": 162638,
+"utf8": 166403
+},
+{
+"code": "srd_Latn",
+"name": "Sardinian",
+"script": "Latn",
+"speakers": 1036403,
+"weight": 1036403,
+"ratio_sent": 1.1889328063241107,
+"ratio_art": 1.2887850467289719,
+"ratio_nat_art": 1.2018691588785047,
+"ratio_strip_art": 1.094392523364486,
+"ucs2_frac": 0.17793594306049823,
+"strip_altered_frac": 0.01508780126932212,
+"ucs2_frac_sent": 0.06225296442687747,
+"sent_ucs2_le3": 0.06225296442687747,
+"trigger_char_frac": 0.0004825027548299178,
+"triggers": [
+[
+"À",
+21
+],
+[
+"Ì",
+16
+],
+[
+"·",
+14
+],
+[
+"á",
+6
+],
+[
+"ó",
+3
+],
+[
+"È",
+2
+],
+[
+"²",
+2
+],
+[
+"ğ",
+1
+]
+],
+"tables": {
+"Default/Spanish": 4,
+"Default/Turkish": 2,
+"Default/Portuguese": 14
+},
+"seg_art": 1379,
+"seg_sent": 1504,
+"seg_nat_art": 1286,
+"seg_strip_art": 1171,
+"chars": 153367,
+"utf16": 153367,
+"utf8": 155700
+},
+{
+"code": "tgl_Latn",
+"name": "Filipino",
+"script": "Latn",
+"speakers": 73198318,
+"weight": 73198318,
+"ratio_sent": 1.2395256916996047,
+"ratio_art": 1.2691588785046728,
+"ratio_nat_art": 1.2242990654205608,
+"ratio_strip_art": 1.2149532710280373,
+"ucs2_frac": 0.07829181494661921,
+"strip_altered_frac": 0.0002451478660177224,
+"ucs2_frac_sent": 0.025691699604743084,
+"sent_ucs2_le3": 0.023715415019762844,
+"trigger_char_frac": 0.00029426778368315165,
+"triggers": [
+[
+"Ã",
+11
+],
+[
+"â",
+9
+],
+[
+"Â",
+8
+],
+[
+"á",
+4
+],
+[
+"Ÿ",
+2
+],
+[
+"¶",
+2
+],
+[
+"²",
+2
+],
+[
+"³",
+2
+]
+],
+"tables": {
+"Default/Portuguese": 8
+},
+"seg_art": 1358,
+"seg_sent": 1568,
+"seg_nat_art": 1310,
+"seg_strip_art": 1300,
+"chars": 166515,
+"utf16": 166515,
+"utf8": 166592
+},
+{
+"code": "tsn_Latn",
+"name": "Tswana",
+"script": "Latn",
+"speakers": 6529139,
+"weight": 6529139,
+"ratio_sent": 1.1960474308300395,
+"ratio_art": 1.2345794392523364,
+"ratio_nat_art": 1.2074766355140187,
+"ratio_strip_art": 1.1560747663551403,
+"ucs2_frac": 0.0711743772241993,
+"strip_altered_frac": 0.0002320355625030531,
+"ucs2_frac_sent": 0.021739130434782608,
+"sent_ucs2_le3": 0.020750988142292492,
+"trigger_char_frac": 0.00021467519642780474,
+"triggers": [
+[
+"š",
+17
+],
+[
+"á",
+6
+],
+[
+"²",
+2
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ô",
+1
+],
+[
+"ú",
+1
+]
+],
+"tables": {
+"Default/Spanish": 4,
+"Default/Portuguese": 1,
+"Default/Turkish": 1
+},
+"seg_art": 1321,
+"seg_sent": 1513,
+"seg_nat_art": 1292,
+"seg_strip_art": 1237,
+"chars": 163037,
+"utf16": 163037,
+"utf8": 163083
+},
+{
+"code": "tpi_Latn",
+"name": "Tok Pisin",
+"script": "Latn",
+"speakers": 7132802,
+"weight": 7132802,
+"ratio_sent": 1.2237154150197629,
+"ratio_art": 1.2158878504672896,
+"ratio_nat_art": 1.1962616822429906,
+"ratio_strip_art": 1.1906542056074767,
+"ucs2_frac": 0.03914590747330961,
+"strip_altered_frac": 0.0001178196299285424,
+"ucs2_frac_sent": 0.01383399209486166,
+"sent_ucs2_le3": 0.01383399209486166,
+"trigger_char_frac": 0.00011241273222103894,
+"triggers": [
+[
+"á",
+6
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"‌",
+1
+],
+[
+"ú",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 4
+},
+"seg_art": 1301,
+"seg_sent": 1548,
+"seg_nat_art": 1280,
+"seg_strip_art": 1274,
+"chars": 169020,
+"utf16": 169020,
+"utf8": 169050
+},
+{
+"code": "ita_Latn",
+"name": "Italian",
+"script": "Latn",
+"speakers": 70475319,
+"weight": 70475319,
+"ratio_sent": 1.182608695652174,
+"ratio_art": 1.2112149532710281,
+"ratio_nat_art": 1.1953271028037382,
+"ratio_strip_art": 1.1018691588785046,
+"ucs2_frac": 0.09252669039145907,
+"strip_altered_frac": 0.006559278925527642,
+"ucs2_frac_sent": 0.03557312252964427,
+"sent_ucs2_le3": 0.03557312252964427,
+"trigger_char_frac": 0.00024976624441228084,
+"triggers": [
+[
+"È",
+20
+],
+[
+"á",
+6
+],
+[
+"š",
+3
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"í",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 3
+},
+"seg_art": 1296,
+"seg_sent": 1496,
+"seg_nat_art": 1279,
+"seg_strip_art": 1179,
+"chars": 156146,
+"utf16": 156146,
+"utf8": 157181
+},
+{
+"code": "war_Latn",
+"name": "Waray",
+"script": "Latn",
+"speakers": 3434688,
+"weight": 3434688,
+"ratio_sent": 1.1944664031620553,
+"ratio_art": 1.2093457943925234,
+"ratio_nat_art": 1.1841121495327103,
+"ratio_strip_art": 1.1700934579439253,
+"ucs2_frac": 0.042704626334519574,
+"strip_altered_frac": 0.00011480570644785102,
+"ucs2_frac_sent": 0.014822134387351778,
+"sent_ucs2_le3": 0.014822134387351778,
+"trigger_char_frac": 0.00012138426617141886,
+"triggers": [
+[
+"á",
+6
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 4
+},
+"seg_art": 1294,
+"seg_sent": 1511,
+"seg_nat_art": 1267,
+"seg_strip_art": 1252,
+"chars": 164766,
+"utf16": 164766,
+"utf8": 164793
+},
+{
+"code": "kac_Latn",
+"name": "Kachin",
+"script": "Latn",
+"speakers": 977961,
+"weight": 977961,
+"ratio_sent": 1.2260869565217392,
+"ratio_art": 1.1953271028037382,
+"ratio_nat_art": 1.183177570093458,
+"ratio_strip_art": 1.183177570093458,
+"ucs2_frac": 0.014234875444839857,
+"strip_altered_frac": 5.858779967659535e-05,
+"ucs2_frac_sent": 0.005928853754940711,
+"sent_ucs2_le3": 0.005928853754940711,
+"trigger_char_frac": 4.707183750801692e-05,
+"triggers": [
+[
+"á",
+5
+],
+[
+"í",
+1
+],
+[
+"˚",
+1
+],
+[
+"ó",
+1
+]
+],
+"tables": {
+"Default/Spanish": 3
+},
+"seg_art": 1279,
+"seg_sent": 1551,
+"seg_nat_art": 1266,
+"seg_strip_art": 1266,
+"chars": 169953,
+"utf16": 169953,
+"utf8": 169967
+},
+{
+"code": "nob_Latn",
+"name": "Norwegian Bokmål",
+"script": "Latn",
+"speakers": 5511222,
+"weight": 5511222,
+"ratio_sent": 1.0861660079051383,
+"ratio_art": 1.1897196261682244,
+"ratio_nat_art": 1.1757009345794394,
+"ratio_strip_art": 0.9644859813084112,
+"ucs2_frac": 0.2277580071174377,
+"strip_altered_frac": 0.012869722284940167,
+"ucs2_frac_sent": 0.08399209486166008,
+"sent_ucs2_le3": 0.07509881422924901,
+"trigger_char_frac": 0.0013394985583362973,
+"triggers": [
+[
+"»",
+80
+],
+[
+"«",
+79
+],
+[
+"á",
+4
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 4
+},
+"seg_art": 1273,
+"seg_sent": 1374,
+"seg_nat_art": 1258,
+"seg_strip_art": 1032,
+"chars": 132139,
+"utf16": 132139,
+"utf8": 134985
+},
+{
+"code": "bem_Latn",
+"name": "Bemba",
+"script": "Latn",
+"speakers": 7071694,
+"weight": 7071694,
+"ratio_sent": 1.1794466403162056,
+"ratio_art": 1.1803738317757009,
+"ratio_nat_art": 1.1504672897196262,
+"ratio_strip_art": 1.144859813084112,
+"ucs2_frac": 0.042704626334519574,
+"strip_altered_frac": 0.00013622037980718624,
+"ucs2_frac_sent": 0.014822134387351778,
+"sent_ucs2_le3": 0.014822134387351778,
+"trigger_char_frac": 0.00012439977110442117,
+"triggers": [
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 5
+},
+"seg_art": 1263,
+"seg_sent": 1492,
+"seg_nat_art": 1231,
+"seg_strip_art": 1225,
+"chars": 160772,
+"utf16": 160772,
+"utf8": 160802,
+"seg_codec_art": 495,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.46261682242990654,
+"codec_saving_art": 0.6080760095011877,
+"model_gz_bytes": 864200,
+"roundtrip_fail": 0,
+"codec_chars_art": 57083
+},
+{
+"code": "sot_Latn",
+"name": "Southern Sotho",
+"script": "Latn",
+"speakers": 6957964,
+"weight": 6957964,
+"ratio_sent": 1.1731225296442689,
+"ratio_art": 1.1785046728971962,
+"ratio_nat_art": 1.1485981308411215,
+"ratio_strip_art": 1.125233644859813,
+"ucs2_frac": 0.05338078291814947,
+"strip_altered_frac": 0.0001567535708463439,
+"ucs2_frac_sent": 0.017786561264822136,
+"sent_ucs2_le3": 0.017786561264822136,
+"trigger_char_frac": 0.0001448773266983717,
+"triggers": [
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ō",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 5
+},
+"seg_art": 1261,
+"seg_sent": 1484,
+"seg_nat_art": 1229,
+"seg_strip_art": 1204,
+"chars": 158755,
+"utf16": 158755,
+"utf8": 158788
+},
+{
+"code": "run_Latn",
+"name": "Rundi",
+"script": "Latn",
+"speakers": 8561763,
+"weight": 8561763,
+"ratio_sent": 1.1509881422924901,
+"ratio_art": 1.1607476635514018,
+"ratio_nat_art": 1.1373831775700936,
+"ratio_strip_art": 1.0579439252336449,
+"ucs2_frac": 0.10320284697508897,
+"strip_altered_frac": 0.0011351888264985507,
+"ucs2_frac_sent": 0.058300395256917,
+"sent_ucs2_le3": 0.04940711462450593,
+"trigger_char_frac": 0.0009438959134060382,
+"triggers": [
+[
+"´",
+95
+],
+[
+"«",
+9
+],
+[
+"»",
+9
+],
+[
+"á",
+7
+],
+[
+"â",
+4
+],
+[
+"î",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 5,
+"Default/Portuguese": 1
+},
+"seg_art": 1242,
+"seg_sent": 1456,
+"seg_nat_art": 1217,
+"seg_strip_art": 1132,
+"chars": 147262,
+"utf16": 147262,
+"utf8": 147435
+},
+{
+"code": "ilo_Latn",
+"name": "Iloko",
+"script": "Latn",
+"speakers": 11354592,
+"weight": 11354592,
+"ratio_sent": 1.173913043478261,
+"ratio_art": 1.155140186915888,
+"ratio_nat_art": 1.1345794392523365,
+"ratio_strip_art": 1.1299065420560748,
+"ucs2_frac": 0.03558718861209965,
+"strip_altered_frac": 0.00011220616011819049,
+"ucs2_frac_sent": 0.010869565217391304,
+"sent_ucs2_le3": 0.010869565217391304,
+"trigger_char_frac": 0.00010019538099293623,
+"triggers": [
+[
+"á",
+5
+],
+[
+"ğ",
+1
+],
+[
+"ӧ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"²",
+1
+],
+[
+"ú",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 3
+},
+"seg_art": 1236,
+"seg_sent": 1485,
+"seg_nat_art": 1214,
+"seg_strip_art": 1209,
+"chars": 159688,
+"utf16": 159688,
+"utf8": 159713
+},
+{
+"code": "tso_Latn",
+"name": "Tsonga",
+"script": "Latn",
+"speakers": 5313551,
+"weight": 5313551,
+"ratio_sent": 1.1470355731225297,
+"ratio_art": 1.152336448598131,
+"ratio_nat_art": 1.1336448598130842,
+"ratio_strip_art": 1.122429906542056,
+"ucs2_frac": 0.03914590747330961,
+"strip_altered_frac": 0.00011325669630216887,
+"ucs2_frac_sent": 0.012845849802371542,
+"sent_ucs2_le3": 0.012845849802371542,
+"trigger_char_frac": 0.0001011378002528445,
+"triggers": [
+[
+"á",
+3
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 4
+},
+"seg_art": 1233,
+"seg_sent": 1451,
+"seg_nat_art": 1213,
+"seg_strip_art": 1201,
+"chars": 158200,
+"utf16": 158200,
+"utf8": 158226
+},
+{
+"code": "arb_Latn",
+"name": "Standard Arabic (Latin)",
+"script": "Latn",
+"speakers": 378792524,
+"weight": 0,
+"ratio_sent": 1.1438735177865613,
+"ratio_art": 1.1514018691588785,
+"ratio_nat_art": 1.094392523364486,
+"ratio_strip_art": 1.1299065420560748,
+"ucs2_frac": 0.05338078291814947,
+"strip_altered_frac": 9.055686000556278e-05,
+"ucs2_frac_sent": 0.016798418972332016,
+"sent_ucs2_le3": 0.016798418972332016,
+"trigger_char_frac": 0.00014947877401409,
+"triggers": [
+[
+"ـ",
+12
+],
+[
+"á",
+3
+],
+[
+"ó",
+2
+],
+[
+"ز",
+1
+],
+[
+"×",
+1
+],
+[
+"ُ",
+1
+],
+[
+"ú",
+1
+],
+[
+"ş",
+1
+]
+],
+"tables": {
+"Urdu/Bengali": 1,
+"Default/Spanish": 4,
+"Urdu/Urdu": 1,
+"Default/Urdu": 7
+},
+"seg_art": 1232,
+"seg_sent": 1447,
+"seg_nat_art": 1171,
+"seg_strip_art": 1209,
+"chars": 153868,
+"utf16": 153868,
+"utf8": 153896,
+"seg_codec_art": 554,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.5177570093457944,
+"codec_saving_art": 0.5503246753246753,
+"model_gz_bytes": 893223,
+"roundtrip_fail": 0,
+"codec_chars_art": 64947
+},
+{
+"code": "ceb_Latn",
+"name": "Cebuano",
+"script": "Latn",
+"speakers": 28386480,
+"weight": 28386480,
+"ratio_sent": 1.1707509881422924,
+"ratio_art": 1.1476635514018692,
+"ratio_nat_art": 1.125233644859813,
+"ratio_strip_art": 1.1196261682242992,
+"ucs2_frac": 0.03914590747330961,
+"strip_altered_frac": 0.00012545792141315803,
+"ucs2_frac_sent": 0.014822134387351778,
+"sent_ucs2_le3": 0.014822134387351778,
+"trigger_char_frac": 0.0001260358572013738,
+"triggers": [
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 5
+},
+"seg_art": 1228,
+"seg_sent": 1481,
+"seg_nat_art": 1204,
+"seg_strip_art": 1198,
+"chars": 158685,
+"utf16": 158685,
+"utf8": 158713,
+"seg_codec_art": 486,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4542056074766355,
+"codec_saving_art": 0.6042345276872965,
+"model_gz_bytes": 859228,
+"roundtrip_fail": 0,
+"codec_chars_art": 55411
+},
+{
+"code": "kon_Latn",
+"name": "Kongo",
+"script": "Latn",
+"speakers": 1731045,
+"weight": 1731045,
+"ratio_sent": 1.1367588932806325,
+"ratio_art": 1.1345794392523365,
+"ratio_nat_art": 1.0850467289719625,
+"ratio_strip_art": 1.060747663551402,
+"ucs2_frac": 0.0711743772241993,
+"strip_altered_frac": 0.001061944553220015,
+"ucs2_frac_sent": 0.021739130434782608,
+"sent_ucs2_le3": 0.021739130434782608,
+"trigger_char_frac": 0.000180076832781987,
+"triggers": [
+[
+"â",
+4
+],
+[
+"û",
+4
+],
+[
+"Â",
+3
+],
+[
+"ç",
+2
+],
+[
+"ô",
+2
+],
+[
+"ê",
+1
+],
+[
+"î",
+1
+],
+[
+"¾",
+1
+]
+],
+"tables": {
+"Default/Portuguese": 8,
+"Default/Turkish": 2,
+"Default/Spanish": 2
+},
+"seg_art": 1214,
+"seg_sent": 1438,
+"seg_nat_art": 1161,
+"seg_strip_art": 1135,
+"chars": 149936,
+"utf16": 149936,
+"utf8": 150100
+},
+{
+"code": "gaz_Latn",
+"name": "West Central Oromo",
+"script": "Latn",
+"speakers": 38264431,
+"weight": 38264431,
+"ratio_sent": 1.1454545454545455,
+"ratio_art": 1.1308411214953271,
+"ratio_nat_art": 1.122429906542056,
+"ratio_strip_art": 1.122429906542056,
+"ucs2_frac": 0.021352313167259787,
+"strip_altered_frac": 5.090645302925212e-05,
+"ucs2_frac_sent": 0.005928853754940711,
+"sent_ucs2_le3": 0.005928853754940711,
+"trigger_char_frac": 6.393044367727913e-05,
+"triggers": [
+[
+"`",
+5
+],
+[
+"²",
+2
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": {
+"Portuguese/Default": 2
+},
+"seg_art": 1210,
+"seg_sent": 1449,
+"seg_nat_art": 1201,
+"seg_strip_art": 1201,
+"chars": 156420,
+"utf16": 156420,
+"utf8": 156431,
+"seg_codec_art": 491,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4588785046728972,
+"codec_saving_art": 0.5942148760330579,
+"model_gz_bytes": 864277,
+"roundtrip_fail": 0,
+"codec_chars_art": 56547
+},
+{
+"code": "fij_Latn",
+"name": "Fijian",
+"script": "Latn",
+"speakers": 371128,
+"weight": 371128,
+"ratio_sent": 1.1533596837944664,
+"ratio_art": 1.1261682242990654,
+"ratio_nat_art": 1.1046728971962616,
+"ratio_strip_art": 1.0925233644859813,
+"ucs2_frac": 0.028469750889679714,
+"strip_altered_frac": 0.00012828078097339455,
+"ucs2_frac_sent": 0.010869565217391304,
+"sent_ucs2_le3": 0.010869565217391304,
+"trigger_char_frac": 0.00010310806369500634,
+"triggers": [
+[
+"á",
+6
+],
+[
+"ó",
+2
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+],
+[
+"ş",
+1
+],
+[
+"ă",
+1
+]
+],
+"tables": {
+"Default/Spanish": 4,
+"Default/Turkish": 1
+},
+"seg_art": 1205,
+"seg_sent": 1459,
+"seg_nat_art": 1182,
+"seg_strip_art": 1169,
+"chars": 155177,
+"utf16": 155177,
+"utf8": 155202,
+"seg_codec_art": 440,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.411214953271028,
+"codec_saving_art": 0.6348547717842323,
+"model_gz_bytes": 793231,
+"roundtrip_fail": 0,
+"codec_chars_art": 48360
+},
+{
+"code": "deu_Latn",
+"name": "German",
+"script": "Latn",
+"speakers": 141873198,
+"weight": 141873198,
+"ratio_sent": 1.1375494071146246,
+"ratio_art": 1.1242990654205607,
+"ratio_nat_art": 1.102803738317757,
+"ratio_strip_art": 1.091588785046729,
+"ucs2_frac": 0.042704626334519574,
+"strip_altered_frac": 0.012883562618902795,
+"ucs2_frac_sent": 0.015810276679841896,
+"sent_ucs2_le3": 0.015810276679841896,
+"trigger_char_frac": 0.00013003309342227596,
+"triggers": [
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 5
+},
+"seg_art": 1203,
+"seg_sent": 1439,
+"seg_nat_art": 1180,
+"seg_strip_art": 1168,
+"chars": 153807,
+"utf16": 153807,
+"utf8": 156032,
+"seg_codec_art": 530,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.4953271028037383,
+"codec_saving_art": 0.5594347464671654,
+"model_gz_bytes": 912064,
+"roundtrip_fail": 0,
+"codec_chars_art": 61584
+},
+{
+"code": "ind_Latn",
+"name": "Indonesian",
+"script": "Latn",
+"speakers": 180519583,
+"weight": 180519583,
+"ratio_sent": 1.0885375494071146,
+"ratio_art": 1.1233644859813083,
+"ratio_nat_art": 1.0654205607476634,
+"ratio_strip_art": 1.0570093457943925,
+"ucs2_frac": 0.09252669039145907,
+"strip_altered_frac": 0.0003353477486289168,
+"ucs2_frac_sent": 0.030632411067193676,
+"sent_ucs2_le3": 0.02766798418972332,
+"trigger_char_frac": 0.0004072919300019662,
+"triggers": [
+[
+"Ã",
+19
+],
+[
+"â",
+12
+],
+[
+"Â",
+8
+],
+[
+"Ÿ",
+2
+],
+[
+"¶",
+2
+],
+[
+"²",
+2
+],
+[
+"³",
+2
+],
+[
+"°",
+2
+]
+],
+"tables": {
+"Default/Portuguese": 11,
+"Portuguese/Default": 1
+},
+"seg_art": 1202,
+"seg_sent": 1377,
+"seg_nat_art": 1140,
+"seg_strip_art": 1131,
+"chars": 142404,
+"utf16": 142404,
+"utf8": 142501
+},
+{
+"code": "lin_Latn",
+"name": "Lingala",
+"script": "Latn",
+"speakers": 3986653,
+"weight": 3986653,
+"ratio_sent": 1.0774703557312253,
+"ratio_art": 1.1065420560747663,
+"ratio_nat_art": 1.060747663551402,
+"ratio_strip_art": 1.0252336448598132,
+"ucs2_frac": 0.08185053380782918,
+"strip_altered_frac": 0.0010214933393037054,
+"ucs2_frac_sent": 0.024703557312252964,
+"sent_ucs2_le3": 0.024703557312252964,
+"trigger_char_frac": 0.00021800741225201656,
+"triggers": [
+[
+"á",
+5
+],
+[
+"ï",
+4
+],
+[
+"Â",
+3
+],
+[
+"ê",
+2
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"î",
+1
+],
+[
+"ğ",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Portuguese": 5,
+"Default/Spanish": 5
+},
+"seg_art": 1184,
+"seg_sent": 1363,
+"seg_nat_art": 1135,
+"seg_strip_art": 1097,
+"chars": 142197,
+"utf16": 142197,
+"utf8": 142351
+},
+{
+"code": "nno_Latn",
+"name": "Norwegian Nynorsk",
+"script": "Latn",
+"speakers": 1377432,
+"weight": 1377432,
+"ratio_sent": 1.0521739130434782,
+"ratio_art": 1.105607476635514,
+"ratio_nat_art": 1.0738317757009346,
+"ratio_strip_art": 0.974766355140187,
+"ucs2_frac": 0.12811387900355872,
+"strip_altered_frac": 0.013197409700953105,
+"ucs2_frac_sent": 0.04841897233201581,
+"sent_ucs2_le3": 0.043478260869565216,
+"trigger_char_frac": 0.0006968275614032458,
+"triggers": [
+[
+"«",
+34
+],
+[
+"»",
+33
+],
+[
+"ê",
+8
+],
+[
+"á",
+3
+],
+[
+"ó",
+3
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ğ",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Portuguese": 2,
+"Default/Spanish": 5
+},
+"seg_art": 1183,
+"seg_sent": 1331,
+"seg_nat_art": 1149,
+"seg_strip_art": 1043,
+"chars": 133462,
+"utf16": 133462,
+"utf8": 136208
+},
+{
+"code": "som_Latn",
+"name": "Somali",
+"script": "Latn",
+"speakers": 18630626,
+"weight": 18630626,
+"ratio_sent": 1.1177865612648221,
+"ratio_art": 1.097196261682243,
+"ratio_nat_art": 1.0859813084112149,
+"ratio_strip_art": 1.0859813084112149,
+"ucs2_frac": 0.02491103202846975,
+"strip_altered_frac": 6.5619811933619e-05,
+"ucs2_frac_sent": 0.007905138339920948,
+"sent_ucs2_le3": 0.007905138339920948,
+"trigger_char_frac": 6.593609473698091e-05,
+"triggers": [
+[
+"á",
+2
+],
+[
+"²",
+2
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+],
+[
+"ó",
+1
+],
+[
+"°",
+1
+],
+[
+"í",
+1
+]
+],
+"tables": {
+"Default/Spanish": 3
+},
+"seg_art": 1174,
+"seg_sent": 1414,
+"seg_nat_art": 1162,
+"seg_strip_art": 1162,
+"chars": 151662,
+"utf16": 151662,
+"utf8": 151680
+},
+{
+"code": "zul_Latn",
+"name": "Zulu",
+"script": "Latn",
+"speakers": 14969091,
+"weight": 14969091,
+"ratio_sent": 1.1114624505928854,
+"ratio_art": 1.094392523364486,
+"ratio_nat_art": 1.0710280373831775,
+"ratio_strip_art": 1.0598130841121496,
+"ucs2_frac": 0.042704626334519574,
+"strip_altered_frac": 0.00014755494745031757,
+"ucs2_frac_sent": 0.014822134387351778,
+"sent_ucs2_le3": 0.014822134387351778,
+"trigger_char_frac": 0.00013480177399134572,
+"triggers": [
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+],
+[
+"ó",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 4
+},
+"seg_art": 1171,
+"seg_sent": 1406,
+"seg_nat_art": 1146,
+"seg_strip_art": 1134,
+"chars": 148366,
+"utf16": 148366,
+"utf8": 148396
+},
+{
+"code": "uzn_Latn",
+"name": "Northern Uzbek",
+"script": "Latn",
+"speakers": 38930972,
+"weight": 38930972,
+"ratio_sent": 1.1098814229249012,
+"ratio_art": 1.0906542056074766,
+"ratio_nat_art": 1.0906542056074766,
+"ratio_strip_art": 1.0710280373831775,
+"ucs2_frac": 0.03202846975088968,
+"strip_altered_frac": 5.997401126178656e-05,
+"ucs2_frac_sent": 0.008893280632411068,
+"sent_ucs2_le3": 0.007905138339920948,
+"trigger_char_frac": 0.00010044598015187433,
+"triggers": [
+[
+"ʻ",
+8
+],
+[
+"²",
+2
+],
+[
+"ʼ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": null,
+"seg_art": 1167,
+"seg_sent": 1404,
+"seg_nat_art": 1167,
+"seg_strip_art": 1146,
+"chars": 149334,
+"utf16": 149334,
+"utf8": 149352
+},
+{
+"code": "lua_Latn",
+"name": "Luba-Lulua",
+"script": "Latn",
+"speakers": 11078688,
+"weight": 11078688,
+"ratio_sent": 1.0687747035573123,
+"ratio_art": 1.0878504672897196,
+"ratio_nat_art": 1.0598130841121496,
+"ratio_strip_art": 1.0448598130841122,
+"ucs2_frac": 0.060498220640569395,
+"strip_altered_frac": 0.0001948029359585348,
+"ucs2_frac_sent": 0.019762845849802372,
+"sent_ucs2_le3": 0.019762845849802372,
+"trigger_char_frac": 0.0001748202847472798,
+"triggers": [
+[
+"á",
+5
+],
+[
+"⁣",
+4
+],
+[
+"â",
+4
+],
+[
+"î",
+2
+],
+[
+"ç",
+2
+],
+[
+"²",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+]
+],
+"tables": {
+"Default/Turkish": 3,
+"Default/Portuguese": 2,
+"Default/Spanish": 2
+},
+"seg_art": 1164,
+"seg_sent": 1352,
+"seg_nat_art": 1134,
+"seg_strip_art": 1118,
+"chars": 143004,
+"utf16": 143004,
+"utf8": 143045
+},
+{
+"code": "fin_Latn",
+"name": "Finnish",
+"script": "Latn",
+"speakers": 5789396,
+"weight": 5789396,
+"ratio_sent": 1.0561264822134386,
+"ratio_art": 1.0850467289719625,
+"ratio_nat_art": 1.063551401869159,
+"ratio_strip_art": 1.02803738317757,
+"ucs2_frac": 0.07473309608540925,
+"strip_altered_frac": 0.039596229200976774,
+"ucs2_frac_sent": 0.022727272727272728,
+"sent_ucs2_le3": 0.022727272727272728,
+"trigger_char_frac": 0.0002640198086213171,
+"triggers": [
+[
+"‎",
+14
+],
+[
+"š",
+6
+],
+[
+"á",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"ë",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 4
+},
+"seg_art": 1161,
+"seg_sent": 1336,
+"seg_nat_art": 1138,
+"seg_strip_art": 1100,
+"chars": 140141,
+"utf16": 140141,
+"utf8": 145750
+},
+{
+"code": "ssw_Latn",
+"name": "Swati",
+"script": "Latn",
+"speakers": 2345503,
+"weight": 2345503,
+"ratio_sent": 1.1059288537549408,
+"ratio_art": 1.080373831775701,
+"ratio_nat_art": 1.0691588785046728,
+"ratio_strip_art": 1.0644859813084113,
+"ucs2_frac": 0.021352313167259787,
+"strip_altered_frac": 4.682900722504683e-05,
+"ucs2_frac_sent": 0.005928853754940711,
+"sent_ucs2_le3": 0.005928853754940711,
+"trigger_char_frac": 4.705913989337743e-05,
+"triggers": [
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"´",
+1
+],
+[
+"²",
+1
+],
+[
+"ó",
+1
+],
+[
+"°",
+1
+],
+[
+"İ",
+1
+]
+],
+"tables": {
+"Default/Spanish": 1,
+"Default/Turkish": 1
+},
+"seg_art": 1156,
+"seg_sent": 1399,
+"seg_nat_art": 1144,
+"seg_strip_art": 1139,
+"chars": 148749,
+"utf16": 148749,
+"utf8": 148763
+},
+{
+"code": "nya_Latn",
+"name": "Nyanja",
+"script": "Latn",
+"speakers": 18855692,
+"weight": 18855692,
+"ratio_sent": 1.091699604743083,
+"ratio_art": 1.0794392523364487,
+"ratio_nat_art": 1.0570093457943925,
+"ratio_strip_art": 1.0523364485981308,
+"ucs2_frac": 0.03558718861209965,
+"strip_altered_frac": 0.00011491611123879568,
+"ucs2_frac_sent": 0.012845849802371542,
+"sent_ucs2_le3": 0.012845849802371542,
+"trigger_char_frac": 0.0001086934369544099,
+"triggers": [
+[
+"á",
+6
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"⁰",
+1
+],
+[
+"ş",
+1
+],
+[
+"ă",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 4,
+"Portuguese/Default": 1
+},
+"seg_art": 1155,
+"seg_sent": 1381,
+"seg_nat_art": 1131,
+"seg_strip_art": 1126,
+"chars": 147203,
+"utf16": 147203,
+"utf8": 147227
+},
+{
+"code": "zsm_Latn",
+"name": "Standard Malay",
+"script": "Latn",
+"speakers": 40201996,
+"weight": 40201996,
+"ratio_sent": 1.0948616600790513,
+"ratio_art": 1.0785046728971963,
+"ratio_nat_art": 1.0579439252336449,
+"ratio_strip_art": 1.047663551401869,
+"ucs2_frac": 0.042704626334519574,
+"strip_altered_frac": 0.0001361016407052787,
+"ucs2_frac_sent": 0.014822134387351778,
+"sent_ucs2_le3": 0.014822134387351778,
+"trigger_char_frac": 0.00013678206513561942,
+"triggers": [
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 5
+},
+"seg_art": 1154,
+"seg_sent": 1385,
+"seg_nat_art": 1132,
+"seg_strip_art": 1121,
+"chars": 146218,
+"utf16": 146218,
+"utf8": 146246
+},
+{
+"code": "kin_Latn",
+"name": "Kinyarwanda",
+"script": "Latn",
+"speakers": 11963415,
+"weight": 11963415,
+"ratio_sent": 1.083794466403162,
+"ratio_art": 1.0682242990654205,
+"ratio_nat_art": 1.0532710280373832,
+"ratio_strip_art": 1.0429906542056075,
+"ucs2_frac": 0.028469750889679714,
+"strip_altered_frac": 0.00012277805819679958,
+"ucs2_frac_sent": 0.009881422924901186,
+"sent_ucs2_le3": 0.009881422924901186,
+"trigger_char_frac": 8.911739502999143e-05,
+"triggers": [
+[
+"á",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"í",
+1
+],
+[
+"ú",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 3
+},
+"seg_art": 1143,
+"seg_sent": 1371,
+"seg_nat_art": 1127,
+"seg_strip_art": 1116,
+"chars": 145875,
+"utf16": 145875,
+"utf8": 145899
+},
+{
+"code": "min_Latn",
+"name": "Minangkabau (Latin)",
+"script": "Latn",
+"speakers": 8446860,
+"weight": 8446860,
+"ratio_sent": 1.066403162055336,
+"ratio_art": 1.063551401869159,
+"ratio_nat_art": 1.033644859813084,
+"ratio_strip_art": 1.0233644859813085,
+"ucs2_frac": 0.046263345195729534,
+"strip_altered_frac": 0.0001620688440263538,
+"ucs2_frac_sent": 0.015810276679841896,
+"sent_ucs2_le3": 0.015810276679841896,
+"trigger_char_frac": 0.0001487420670897552,
+"triggers": [
+[
+"á",
+5
+],
+[
+"`",
+2
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Portuguese/Default": 1,
+"Default/Spanish": 4
+},
+"seg_art": 1138,
+"seg_sent": 1349,
+"seg_nat_art": 1106,
+"seg_strip_art": 1095,
+"chars": 141184,
+"utf16": 141184,
+"utf8": 141213
+},
+{
+"code": "kor_Hang",
+"name": "Korean",
+"script": "Hang",
+"speakers": 79278717,
+"weight": 79278717,
+"ratio_sent": 1.0980237154150199,
+"ratio_art": 1.0570093457943925,
+"ratio_nat_art": 1.0570093457943925,
+"ratio_strip_art": 1.0570093457943925,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0001049443794788762,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.6959876309287414,
+"triggers": [
+[
+"다",
+1547
+],
+[
+"이",
+1521
+],
+[
+"는",
+1206
+],
+[
+"에",
+1139
+],
+[
+"의",
+892
+],
+[
+"을",
+814
+],
+[
+"니",
+723
+],
+[
+"은",
+720
+]
+],
+"tables": null,
+"seg_art": 1131,
+"seg_sent": 1389,
+"seg_nat_art": 1131,
+"seg_strip_art": 1131,
+"chars": 65971,
+"utf16": 65971,
+"utf8": 157795
+},
+{
+"code": "sna_Latn",
+"name": "Shona",
+"script": "Latn",
+"speakers": 13891824,
+"weight": 13891824,
+"ratio_sent": 1.0853754940711462,
+"ratio_art": 1.0542056074766355,
+"ratio_nat_art": 1.0448598130841122,
+"ratio_strip_art": 1.0448598130841122,
+"ucs2_frac": 0.010676156583629894,
+"strip_altered_frac": 8.088379021440944e-05,
+"ucs2_frac_sent": 0.004940711462450593,
+"sent_ucs2_le3": 0.004940711462450593,
+"trigger_char_frac": 4.74158368895211e-05,
+"triggers": [
+[
+"á",
+2
+],
+[
+"¾",
+2
+],
+[
+"`",
+1
+],
+[
+"ú",
+1
+],
+[
+"ó",
+1
+]
+],
+"tables": {
+"Default/Spanish": 1,
+"Portuguese/Default": 1
+},
+"seg_art": 1128,
+"seg_sent": 1373,
+"seg_nat_art": 1118,
+"seg_strip_art": 1118,
+"chars": 147630,
+"utf16": 147630,
+"utf8": 147643
+},
+{
+"code": "ban_Latn",
+"name": "Balinese",
+"script": "Latn",
+"speakers": 5068116,
+"weight": 5068116,
+"ratio_sent": 1.074308300395257,
+"ratio_art": 1.0495327102803738,
+"ratio_nat_art": 1.0420560747663552,
+"ratio_strip_art": 1.0373831775700935,
+"ucs2_frac": 0.017793594306049824,
+"strip_altered_frac": 0.0024112680674335365,
+"ucs2_frac_sent": 0.00691699604743083,
+"sent_ucs2_le3": 0.00691699604743083,
+"trigger_char_frac": 7.551573816634058e-05,
+"triggers": [
+[
+"á",
+5
+],
+[
+"ğ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"°",
+1
+],
+[
+"ş",
+1
+],
+[
+"ă",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 1
+},
+"seg_art": 1123,
+"seg_sent": 1359,
+"seg_nat_art": 1115,
+"seg_strip_art": 1110,
+"chars": 145665,
+"utf16": 145665,
+"utf8": 146024,
+"seg_codec_art": 476,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.44485981308411215,
+"codec_saving_art": 0.5761353517364203,
+"model_gz_bytes": 865056,
+"roundtrip_fail": 0,
+"codec_chars_art": 53690
+},
+{
+"code": "eus_Latn",
+"name": "Basque",
+"script": "Latn",
+"speakers": 1034495,
+"weight": 1034495,
+"ratio_sent": 1.049802371541502,
+"ratio_art": 1.0495327102803738,
+"ratio_nat_art": 1.0271028037383179,
+"ratio_strip_art": 1.016822429906542,
+"ucs2_frac": 0.042704626334519574,
+"strip_altered_frac": 0.000184941494469538,
+"ucs2_frac_sent": 0.014822134387351778,
+"sent_ucs2_le3": 0.014822134387351778,
+"trigger_char_frac": 0.00014300627797560314,
+"triggers": [
+[
+"á",
+6
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 4,
+"Portuguese/Default": 1
+},
+"seg_art": 1123,
+"seg_sent": 1328,
+"seg_nat_art": 1099,
+"seg_strip_art": 1088,
+"chars": 139854,
+"utf16": 139854,
+"utf8": 139888,
+"seg_codec_art": 475,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4439252336448598,
+"codec_saving_art": 0.5770258236865539,
+"model_gz_bytes": 865340,
+"roundtrip_fail": 0,
+"codec_chars_art": 53043
+},
+{
+"code": "bug_Latn",
+"name": "Buginese",
+"script": "Latn",
+"speakers": 4532298,
+"weight": 4532298,
+"ratio_sent": 1.049802371541502,
+"ratio_art": 1.04392523364486,
+"ratio_nat_art": 1.0158878504672897,
+"ratio_strip_art": 1.0037383177570094,
+"ucs2_frac": 0.03914590747330961,
+"strip_altered_frac": 0.024122525300104197,
+"ucs2_frac_sent": 0.012845849802371542,
+"sent_ucs2_le3": 0.012845849802371542,
+"trigger_char_frac": 0.00012913501065363837,
+"triggers": [
+[
+"á",
+4
+],
+[
+"`",
+2
+],
+[
+"²",
+2
+],
+[
+"́",
+2
+],
+[
+"ŕ",
+1
+],
+[
+"⅓",
+1
+],
+[
+"ú",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": {
+"Portuguese/Default": 2,
+"Default/Spanish": 4
+},
+"seg_art": 1117,
+"seg_sent": 1328,
+"seg_nat_art": 1087,
+"seg_strip_art": 1074,
+"chars": 139389,
+"utf16": 139389,
+"utf8": 142772,
+"seg_codec_art": 501,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.46822429906542057,
+"codec_saving_art": 0.5514771709937332,
+"model_gz_bytes": 885734,
+"roundtrip_fail": 0,
+"codec_chars_art": 57692
+},
+{
+"code": "xho_Latn",
+"name": "Xhosa",
+"script": "Latn",
+"speakers": 10901721,
+"weight": 10901721,
+"ratio_sent": 1.051383399209486,
+"ratio_art": 1.0327102803738317,
+"ratio_nat_art": 1.0149532710280373,
+"ratio_strip_art": 1.0084112149532711,
+"ucs2_frac": 0.03558718861209965,
+"strip_altered_frac": 0.0001287001287001287,
+"ucs2_frac_sent": 0.01383399209486166,
+"sent_ucs2_le3": 0.01383399209486166,
+"trigger_char_frac": 0.0001365639083153045,
+"triggers": [
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"í",
+1
+],
+[
+"ú",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": {
+"Default/Spanish": 4,
+"Default/Turkish": 1
+},
+"seg_art": 1105,
+"seg_sent": 1330,
+"seg_nat_art": 1086,
+"seg_strip_art": 1079,
+"chars": 139129,
+"utf16": 139129,
+"utf8": 139155
+},
+{
+"code": "bjn_Latn",
+"name": "Banjar (Latin)",
+"script": "Latn",
+"speakers": 4228269,
+"weight": 4228269,
+"ratio_sent": 1.051383399209486,
+"ratio_art": 1.0233644859813085,
+"ratio_nat_art": 1.005607476635514,
+"ratio_strip_art": 1.0,
+"ucs2_frac": 0.03558718861209965,
+"strip_altered_frac": 0.0001223540927444023,
+"ucs2_frac_sent": 0.011857707509881422,
+"sent_ucs2_le3": 0.011857707509881422,
+"trigger_char_frac": 0.00010853049706967658,
+"triggers": [
+[
+"á",
+3
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"í",
+1
+],
+[
+"ú",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": {
+"Default/Spanish": 4,
+"Default/Turkish": 1
+},
+"seg_art": 1095,
+"seg_sent": 1330,
+"seg_nat_art": 1076,
+"seg_strip_art": 1070,
+"chars": 138210,
+"utf16": 138210,
+"utf8": 138235,
+"seg_codec_art": 453,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.42336448598130844,
+"codec_saving_art": 0.5863013698630137,
+"model_gz_bytes": 843843,
+"roundtrip_fail": 0,
+"codec_chars_art": 51657
+},
+{
+"code": "dan_Latn",
+"name": "Danish",
+"script": "Latn",
+"speakers": 7247744,
+"weight": 7247744,
+"ratio_sent": 1.0213438735177867,
+"ratio_art": 1.0233644859813085,
+"ratio_nat_art": 1.0037383177570094,
+"ratio_strip_art": 0.9934579439252337,
+"ucs2_frac": 0.042704626334519574,
+"strip_altered_frac": 0.007665986224722071,
+"ucs2_frac_sent": 0.01383399209486166,
+"sent_ucs2_le3": 0.01383399209486166,
+"trigger_char_frac": 0.0001255029345539109,
+"triggers": [
+[
+"á",
+3
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 5
+},
+"seg_art": 1095,
+"seg_sent": 1292,
+"seg_nat_art": 1074,
+"seg_strip_art": 1063,
+"chars": 135455,
+"utf16": 135455,
+"utf8": 138322,
+"seg_codec_art": 482,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4504672897196262,
+"codec_saving_art": 0.5598173515981735,
+"model_gz_bytes": 882341,
+"roundtrip_fail": 0,
+"codec_chars_art": 55730
+},
+{
+"code": "luo_Latn",
+"name": "Luo (Kenya and Tanzania)",
+"script": "Latn",
+"speakers": 5708147,
+"weight": 5708147,
+"ratio_sent": 1.0363636363636364,
+"ratio_art": 1.014018691588785,
+"ratio_nat_art": 0.9990654205607477,
+"ratio_strip_art": 0.9934579439252337,
+"ucs2_frac": 0.028469750889679714,
+"strip_altered_frac": 0.0001157097709669721,
+"ucs2_frac_sent": 0.009881422924901186,
+"sent_ucs2_le3": 0.009881422924901186,
+"trigger_char_frac": 0.00010178413040001163,
+"triggers": [
+[
+"á",
+5
+],
+[
+"ó",
+2
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"²",
+1
+],
+[
+"°",
+1
+],
+[
+"ş",
+1
+],
+[
+"ă",
+1
+]
+],
+"tables": {
+"Default/Spanish": 3,
+"Default/Turkish": 1
+},
+"seg_art": 1085,
+"seg_sent": 1311,
+"seg_nat_art": 1069,
+"seg_strip_art": 1063,
+"chars": 137546,
+"utf16": 137546,
+"utf8": 137569
+},
+{
+"code": "jav_Latn",
+"name": "Javanese",
+"script": "Latn",
+"speakers": 96145858,
+"weight": 96145858,
+"ratio_sent": 1.0197628458498025,
+"ratio_art": 1.0130841121495326,
+"ratio_nat_art": 1.002803738317757,
+"ratio_strip_art": 0.9981308411214953,
+"ucs2_frac": 0.03202846975088968,
+"strip_altered_frac": 0.00016707952258842503,
+"ucs2_frac_sent": 0.010869565217391304,
+"sent_ucs2_le3": 0.010869565217391304,
+"trigger_char_frac": 0.00010954662304276701,
+"triggers": [
+[
+"á",
+5
+],
+[
+"²",
+2
+],
+[
+"ğ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"°",
+1
+],
+[
+"ó",
+1
+],
+[
+"ş",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 3
+},
+"seg_art": 1084,
+"seg_sent": 1290,
+"seg_nat_art": 1073,
+"seg_strip_art": 1068,
+"chars": 136928,
+"utf16": 136928,
+"utf8": 136959
+},
+{
+"code": "sun_Latn",
+"name": "Sundanese",
+"script": "Latn",
+"speakers": 33787440,
+"weight": 33787440,
+"ratio_sent": 1.024505928853755,
+"ratio_art": 1.0102803738317756,
+"ratio_nat_art": 0.994392523364486,
+"ratio_strip_art": 0.9897196261682243,
+"ucs2_frac": 0.03558718861209965,
+"strip_altered_frac": 0.009987061884894387,
+"ucs2_frac_sent": 0.012845849802371542,
+"sent_ucs2_le3": 0.012845849802371542,
+"trigger_char_frac": 0.00013153375667716502,
+"triggers": [
+[
+"á",
+6
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+],
+[
+"°",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 4
+},
+"seg_art": 1081,
+"seg_sent": 1296,
+"seg_nat_art": 1064,
+"seg_strip_art": 1059,
+"chars": 136847,
+"utf16": 136847,
+"utf8": 138229
+},
+{
+"code": "lug_Latn",
+"name": "Ganda",
+"script": "Latn",
+"speakers": 6406790,
+"weight": 6406790,
+"ratio_sent": 1.0197628458498025,
+"ratio_art": 1.0084112149532711,
+"ratio_nat_art": 0.9878504672897196,
+"ratio_strip_art": 0.983177570093458,
+"ucs2_frac": 0.03914590747330961,
+"strip_altered_frac": 0.00011778649725042145,
+"ucs2_frac_sent": 0.010869565217391304,
+"sent_ucs2_le3": 0.010869565217391304,
+"trigger_char_frac": 0.00010362080705805725,
+"triggers": [
+[
+"á",
+3
+],
+[
+"²",
+2
+],
+[
+"ğ",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"ú",
+1
+],
+[
+"°",
+1
+],
+[
+"ó",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 5
+},
+"seg_art": 1079,
+"seg_sent": 1290,
+"seg_nat_art": 1057,
+"seg_strip_art": 1052,
+"chars": 135108,
+"utf16": 135108,
+"utf8": 135132
+},
+{
+"code": "eng_Latn",
+"name": "English",
+"script": "Latn",
+"speakers": 1728003523,
+"weight": 1728003523,
+"ratio_sent": 1.0,
+"ratio_art": 1.0,
+"ratio_nat_art": 0.9766355140186916,
+"ratio_strip_art": 0.9654205607476636,
+"ucs2_frac": 0.046263345195729534,
+"strip_altered_frac": 0.00018086589547458456,
+"ucs2_frac_sent": 0.016798418972332016,
+"sent_ucs2_le3": 0.016798418972332016,
+"trigger_char_frac": 0.00016671213361219727,
+"triggers": [
+[
+"á",
+7
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 5
+},
+"seg_art": 1070,
+"seg_sent": 1265,
+"seg_nat_art": 1045,
+"seg_strip_art": 1033,
+"chars": 131964,
+"utf16": 131964,
+"utf8": 131996,
+"seg_codec_art": 464,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4336448598130841,
+"codec_saving_art": 0.5663551401869159,
+"model_gz_bytes": 863075,
+"roundtrip_fail": 0,
+"codec_chars_art": 52254
+},
+{
+"code": "swh_Latn",
+"name": "Swahili",
+"script": "Latn",
+"speakers": 194102079,
+"weight": 194102079,
+"ratio_sent": 1.0347826086956522,
+"ratio_art": 0.9934579439252337,
+"ratio_nat_art": 0.9803738317757009,
+"ratio_strip_art": 0.9850467289719627,
+"ucs2_frac": 0.014234875444839857,
+"strip_altered_frac": 5.041520522589613e-05,
+"ucs2_frac_sent": 0.005928853754940711,
+"sent_ucs2_le3": 0.005928853754940711,
+"trigger_char_frac": 7.240290770077326e-05,
+"triggers": [
+[
+"á",
+5
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+],
+[
+"í",
+1
+],
+[
+"ú",
+1
+],
+[
+"º",
+1
+]
+],
+"tables": {
+"Default/Spanish": 2,
+"Portuguese/Default": 1
+},
+"seg_art": 1063,
+"seg_sent": 1309,
+"seg_nat_art": 1049,
+"seg_strip_art": 1054,
+"chars": 138116,
+"utf16": 138116,
+"utf8": 138126
+},
+{
+"code": "pag_Latn",
+"name": "Pangasinan",
+"script": "Latn",
+"speakers": 1655878,
+"weight": 1655878,
+"ratio_sent": 0.9928853754940712,
+"ratio_art": 0.9878504672897196,
+"ratio_nat_art": 0.9682242990654205,
+"ratio_strip_art": 0.9429906542056075,
+"ucs2_frac": 0.0498220640569395,
+"strip_altered_frac": 0.00017603612567448625,
+"ucs2_frac_sent": 0.016798418972332016,
+"sent_ucs2_le3": 0.016798418972332016,
+"trigger_char_frac": 0.00018472337674332686,
+"triggers": [
+[
+"á",
+7
+],
+[
+"ķ",
+2
+],
+[
+"`",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"ý",
+1
+],
+[
+"¾",
+1
+],
+[
+"½",
+1
+]
+],
+"tables": {
+"Default/Turkish": 1,
+"Default/Spanish": 2,
+"Portuguese/Default": 2
+},
+"seg_art": 1057,
+"seg_sent": 1256,
+"seg_nat_art": 1036,
+"seg_strip_art": 1009,
+"chars": 129924,
+"utf16": 129924,
+"utf8": 129952
+},
+{
+"code": "swe_Latn",
+"name": "Swedish",
+"script": "Latn",
+"speakers": 13338376,
+"weight": 13338376,
+"ratio_sent": 1.0063241106719367,
+"ratio_art": 0.985981308411215,
+"ratio_nat_art": 0.9607476635514018,
+"ratio_strip_art": 0.9551401869158879,
+"ucs2_frac": 0.042704626334519574,
+"strip_altered_frac": 0.03887016192138686,
+"ucs2_frac_sent": 0.014822134387351778,
+"sent_ucs2_le3": 0.014822134387351778,
+"trigger_char_frac": 0.00012861930954128302,
+"triggers": [
+[
+"á",
+5
+],
+[
+"²",
+2
+],
+[
+"í",
+2
+],
+[
+"ó",
+2
+],
+[
+"ç",
+1
+],
+[
+"ú",
+1
+],
+[
+"°",
+1
+],
+[
+"ş",
+1
+]
+],
+"tables": {
+"Default/Spanish": 7,
+"Default/Turkish": 1
+},
+"seg_art": 1055,
+"seg_sent": 1273,
+"seg_nat_art": 1028,
+"seg_strip_art": 1022,
+"chars": 132173,
+"utf16": 132173,
+"utf8": 137342
+},
+{
+"code": "jpn_Jpan",
+"name": "Japanese",
+"script": "Jpan",
+"speakers": 117608755,
+"weight": 117608755,
+"ratio_sent": 0.966798418972332,
+"ratio_art": 0.9317757009345794,
+"ratio_nat_art": 0.9317757009345794,
+"ratio_strip_art": 0.9317757009345794,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.07474253614896495,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9672502502326725,
+"triggers": [
+[
+"の",
+2193
+],
+[
+"、",
+1745
+],
+[
+"に",
+1461
+],
+[
+"し",
+1302
+],
+[
+"は",
+1291
+],
+[
+"で",
+1200
+],
+[
+"。",
+1168
+],
+[
+"ま",
+1129
+]
+],
+"tables": null,
+"seg_art": 997,
+"seg_sent": 1223,
+"seg_nat_art": 997,
+"seg_strip_art": 997,
+"chars": 56947,
+"utf16": 56947,
+"utf8": 167109
+},
+{
+"code": "hat_Latn",
+"name": "Haitian Creole",
+"script": "Latn",
+"speakers": 9520659,
+"weight": 9520659,
+"ratio_sent": 0.9343873517786562,
+"ratio_art": 0.9289719626168225,
+"ratio_nat_art": 0.9130841121495327,
+"ratio_strip_art": 0.8878504672897196,
+"ucs2_frac": 0.05338078291814947,
+"strip_altered_frac": 0.02729947466336658,
+"ucs2_frac_sent": 0.015810276679841896,
+"sent_ucs2_le3": 0.01383399209486166,
+"trigger_char_frac": 0.0002638391900136867,
+"triggers": [
+[
+"»",
+6
+],
+[
+"«",
+5
+],
+[
+"´",
+4
+],
+[
+"²",
+2
+],
+[
+"ó",
+2
+],
+[
+"ğ",
+1
+],
+[
+"ł",
+1
+],
+[
+"Ò",
+1
+]
+],
+"tables": {
+"Default/Turkish": 2,
+"Default/Spanish": 3
+},
+"seg_art": 994,
+"seg_sent": 1182,
+"seg_nat_art": 977,
+"seg_strip_art": 950,
+"chars": 121286,
+"utf16": 121286,
+"utf8": 124624
+},
+{
+"code": "zho_Hans",
+"name": "Chinese (Simplified)",
+"script": "Hans",
+"speakers": 1325522927,
+"weight": 1325522927,
+"ratio_sent": 0.8537549407114624,
+"ratio_art": 0.7392523364485981,
+"ratio_nat_art": 0.7392523364485981,
+"ratio_strip_art": 0.7392523364485981,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.002454210789437804,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.8914384748700174,
+"triggers": [
+[
+"的",
+1490
+],
+[
+"，",
+1381
+],
+[
+"。",
+1153
+],
+[
+"在",
+445
+],
+[
+"是",
+420
+],
+[
+"一",
+392
+],
+[
+"有",
+332
+],
+[
+"和",
+329
+]
+],
+"tables": null,
+"seg_art": 791,
+"seg_sent": 1080,
+"seg_nat_art": 791,
+"seg_strip_art": 791,
+"chars": 43275,
+"utf16": 43275,
+"utf8": 120324
+},
+{
+"code": "zho_Hant",
+"name": "Chinese (Traditional)",
+"script": "Hant",
+"speakers": 1325522927,
+"weight": 0,
+"ratio_sent": 0.833201581027668,
+"ratio_art": 0.6962616822429907,
+"ratio_nat_art": 0.6962616822429907,
+"ratio_strip_art": 0.6962616822429907,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.001398736314088651,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9271879219344544,
+"triggers": [
+[
+"的",
+1451
+],
+[
+"，",
+1297
+],
+[
+"。",
+1116
+],
+[
+"在",
+417
+],
+[
+"是",
+358
+],
+[
+"有",
+342
+],
+[
+"一",
+332
+],
+[
+"人",
+299
+]
+],
+"tables": null,
+"seg_art": 745,
+"seg_sent": 1054,
+"seg_nat_art": 745,
+"seg_strip_art": 745,
+"chars": 40735,
+"utf16": 40735,
+"utf8": 116221
+},
+{
+"code": "yue_Hant",
+"name": "Cantonese",
+"script": "Hant",
+"speakers": 155166300,
+"weight": 155166300,
+"ratio_sent": 0.8292490118577075,
+"ratio_art": 0.6934579439252336,
+"ratio_nat_art": 0.6934579439252336,
+"ratio_strip_art": 0.6934579439252336,
+"ucs2_frac": 1,
+"strip_altered_frac": 0.0017164856183026409,
+"ucs2_frac_sent": 1,
+"sent_ucs2_le3": 0,
+"trigger_char_frac": 0.9292883895131087,
+"triggers": [
+[
+"的",
+1440
+],
+[
+"，",
+1234
+],
+[
+"。",
+1139
+],
+[
+"在",
+461
+],
+[
+"一",
+394
+],
+[
+"是",
+367
+],
+[
+"和",
+355
+],
+[
+"有",
+334
+]
+],
+"tables": null,
+"seg_art": 742,
+"seg_sent": 1049,
+"seg_nat_art": 742,
+"seg_strip_art": 742,
+"chars": 40050,
+"utf16": 40050,
+"utf8": 114418
+}
+]
