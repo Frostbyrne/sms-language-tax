@@ -36,6 +36,8 @@ for c, r in raw.items():
         row.update(seg_codec_art=k['seg_codec_art'], seg_codec_sent=k['seg_codec_sent'], ratio_codec_art=k['seg_codec_art']/E['seg_default_art'],
                    codec_saving_art=1-k['seg_codec_art']/r['seg_default_art'], model_gz_bytes=k['model_gz_bytes'], roundtrip_fail=k['roundtrip_fail'],
                    codec_chars_art=k['codec_chars_art'])
+    if script != 'Latn':
+        row['ratio_strip_art'] = None; row['strip_altered_frac'] = None; row['seg_strip_art'] = None
     rows.append(row)
 rows.sort(key=lambda x: -x['ratio_art'])
 json.dump(rows, open('results/summary.json','w'), ensure_ascii=False, indent=0)

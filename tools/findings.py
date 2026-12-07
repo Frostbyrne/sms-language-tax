@@ -111,6 +111,6 @@ open('site/findings.html', 'w').write(out)
 lines = ["# Per-language results", "", "Generated from `results/summary.json`. Ratios are SMS segments relative to English plain SMS for the same FLORES-200 devtest content (multi-sentence messages).", "",
          "| Language | Code | Plain | National tables | Accents stripped | fairsms | UCS-2 share |", "|---|---|---|---|---|---|---|"]
 for r in R:
-    lines.append(f"| {r['name']} | `{r['code']}` | {r['ratio_art']:.2f} | {r['ratio_nat_art']:.2f} | {r['ratio_strip_art']:.2f} | {r.get('ratio_codec_art', float('nan')):.2f} | {100*r['ucs2_frac']:.0f}% |")
+    lines.append(f"| {r['name']} | `{r['code']}` | {r['ratio_art']:.2f} | {r['ratio_nat_art']:.2f} | {'–' if r['ratio_strip_art'] is None else format(r['ratio_strip_art'], '.2f')} | {r.get('ratio_codec_art', float('nan')):.2f} | {100*r['ucs2_frac']:.0f}% |")
 open('results/RESULTS.md', 'w').write('\n'.join(lines) + '\n')
 print('pay15', len(pay15), 'pay2', len(pay2), 'median', round(med, 3), 'codec', has_codec)

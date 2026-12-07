@@ -421,7 +421,14 @@
 "seg_strip_art": 1155,
 "chars": 153630,
 "utf16": 153630,
-"utf8": 170702
+"utf8": 170702,
+"seg_codec_art": 509,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.47570093457943924,
+"codec_saving_art": 0.7920751633986928,
+"model_gz_bytes": 869124,
+"roundtrip_fail": 0,
+"codec_chars_art": 58629
 },
 {
 "code": "tam_Taml",
@@ -670,7 +677,14 @@
 "seg_strip_art": 1586,
 "chars": 149336,
 "utf16": 149336,
-"utf8": 411721
+"utf8": 411721,
+"seg_codec_art": 601,
+"seg_codec_sent": 1021,
+"ratio_codec_art": 0.5616822429906542,
+"codec_saving_art": 0.7466273187183812,
+"model_gz_bytes": 645798,
+"roundtrip_fail": 0,
+"codec_chars_art": 70821
 },
 {
 "code": "ron_Latn",
@@ -1042,7 +1056,14 @@
 "seg_strip_art": 1106,
 "chars": 146566,
 "utf16": 146566,
-"utf8": 153840
+"utf8": 153840,
+"seg_codec_art": 440,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.411214953271028,
+"codec_saving_art": 0.8116438356164384,
+"model_gz_bytes": 803668,
+"roundtrip_fail": 0,
+"codec_chars_art": 48901
 },
 {
 "code": "glg_Latn",
@@ -1104,7 +1125,14 @@
 "seg_strip_art": 1144,
 "chars": 146153,
 "utf16": 146153,
-"utf8": 149696
+"utf8": 149696,
+"seg_codec_art": 493,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.46074766355140184,
+"codec_saving_art": 0.7882302405498282,
+"model_gz_bytes": 886847,
+"roundtrip_fail": 0,
+"codec_chars_art": 57044
 },
 {
 "code": "hye_Armn",
@@ -1162,7 +1190,14 @@
 "seg_strip_art": 2327,
 "chars": 145956,
 "utf16": 145956,
-"utf8": 269653
+"utf8": 269653,
+"seg_codec_art": 549,
+"seg_codec_sent": 1018,
+"ratio_codec_art": 0.5130841121495328,
+"codec_saving_art": 0.7640739149119038,
+"model_gz_bytes": 776932,
+"roundtrip_fail": 0,
+"codec_chars_art": 64570
 },
 {
 "code": "mlt_Latn",
@@ -1220,7 +1255,14 @@
 "seg_strip_art": 1123,
 "chars": 146288,
 "utf16": 146288,
-"utf8": 152047
+"utf8": 152047,
+"seg_codec_art": 510,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4766355140186916,
+"codec_saving_art": 0.7808336914482166,
+"model_gz_bytes": 917042,
+"roundtrip_fail": 0,
+"codec_chars_art": 59188
 },
 {
 "code": "lij_Latn",
@@ -1281,7 +1323,14 @@
 "seg_strip_art": 1115,
 "chars": 146024,
 "utf16": 146024,
-"utf8": 152214
+"utf8": 152214,
+"seg_codec_art": 503,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4700934579439252,
+"codec_saving_art": 0.7834696513129573,
+"model_gz_bytes": 892281,
+"roundtrip_fail": 0,
+"codec_chars_art": 58231
 },
 {
 "code": "tgk_Cyrl",
@@ -1397,7 +1446,14 @@
 "seg_strip_art": 1539,
 "chars": 145563,
 "utf16": 145563,
-"utf8": 412025
+"utf8": 412025,
+"seg_codec_art": 668,
+"seg_codec_sent": 1031,
+"ratio_codec_art": 0.6242990654205608,
+"codec_saving_art": 0.7120689655172414,
+"model_gz_bytes": 734660,
+"roundtrip_fail": 0,
+"codec_chars_art": 81061
 },
 {
 "code": "ltz_Latn",
@@ -1455,7 +1511,14 @@
 "seg_strip_art": 1123,
 "chars": 147556,
 "utf16": 147556,
-"utf8": 151530
+"utf8": 151530,
+"seg_codec_art": 513,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4794392523364486,
+"codec_saving_art": 0.7775368603642672,
+"model_gz_bytes": 913766,
+"roundtrip_fail": 0,
+"codec_chars_art": 59649
 },
 {
 "code": "azj_Latn",
@@ -1581,7 +1644,14 @@
 "seg_strip_art": 1110,
 "chars": 144538,
 "utf16": 144538,
-"utf8": 149104
+"utf8": 149104,
+"seg_codec_art": 486,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4542056074766355,
+"codec_saving_art": 0.788695652173913,
+"model_gz_bytes": 874220,
+"roundtrip_fail": 0,
+"codec_chars_art": 55857
 },
 {
 "code": "kat_Geor",
@@ -1639,7 +1709,14 @@
 "seg_strip_art": 2296,
 "chars": 143932,
 "utf16": 143932,
-"utf8": 389079
+"utf8": 389079,
+"seg_codec_art": 585,
+"seg_codec_sent": 1019,
+"ratio_codec_art": 0.5467289719626168,
+"codec_saving_art": 0.7452090592334495,
+"model_gz_bytes": 569424,
+"roundtrip_fail": 0,
+"codec_chars_art": 68683
 },
 {
 "code": "nus_Latn",
@@ -1818,7 +1895,14 @@
 "seg_strip_art": 2308,
 "chars": 143040,
 "utf16": 143040,
-"utf8": 180714
+"utf8": 180714,
+"seg_codec_art": 485,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4532710280373832,
+"codec_saving_art": 0.7870939420544337,
+"model_gz_bytes": 880536,
+"roundtrip_fail": 0,
+"codec_chars_art": 55247
 },
 {
 "code": "cat_Latn",
@@ -2424,7 +2508,14 @@
 "seg_strip_art": 1946,
 "chars": 139000,
 "utf16": 139000,
-"utf8": 146390
+"utf8": 146390,
+"seg_codec_art": 498,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.4654205607476635,
+"codec_saving_art": 0.7763807813201616,
+"model_gz_bytes": 886576,
+"roundtrip_fail": 0,
+"codec_chars_art": 57621
 },
 {
 "code": "pap_Latn",
@@ -2605,7 +2696,14 @@
 "seg_strip_art": 1502,
 "chars": 138140,
 "utf16": 138140,
-"utf8": 375476
+"utf8": 375476,
+"seg_codec_art": 574,
+"seg_codec_sent": 1020,
+"ratio_codec_art": 0.5364485981308411,
+"codec_saving_art": 0.7408577878103837,
+"model_gz_bytes": 636436,
+"roundtrip_fail": 0,
+"codec_chars_art": 67624
 },
 {
 "code": "scn_Latn",
@@ -2725,7 +2823,14 @@
 "seg_strip_art": 1075,
 "chars": 138635,
 "utf16": 138635,
-"utf8": 152365
+"utf8": 152365,
+"seg_codec_art": 524,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.4897196261682243,
+"codec_saving_art": 0.7631103074141049,
+"model_gz_bytes": 932953,
+"roundtrip_fail": 0,
+"codec_chars_art": 60794
 },
 {
 "code": "bul_Cyrl",
@@ -2964,7 +3069,14 @@
 "seg_strip_art": 2193,
 "chars": 137064,
 "utf16": 137064,
-"utf8": 251934
+"utf8": 251934,
+"seg_codec_art": 506,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.47289719626168225,
+"codec_saving_art": 0.769265845873233,
+"model_gz_bytes": 746776,
+"roundtrip_fail": 0,
+"codec_chars_art": 58711
 },
 {
 "code": "tur_Latn",
@@ -3088,7 +3200,14 @@
 "seg_strip_art": 1520,
 "chars": 136829,
 "utf16": 136829,
-"utf8": 367963
+"utf8": 367963,
+"seg_codec_art": 527,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.49252336448598133,
+"codec_saving_art": 0.7591407678244972,
+"model_gz_bytes": 592765,
+"roundtrip_fail": 0,
+"codec_chars_art": 61674
 },
 {
 "code": "ast_Latn",
@@ -3215,7 +3334,14 @@
 "seg_strip_art": 2174,
 "chars": 135435,
 "utf16": 135435,
-"utf8": 249902
+"utf8": 249902,
+"seg_codec_art": 505,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.4719626168224299,
+"codec_saving_art": 0.7677092916283349,
+"model_gz_bytes": 782969,
+"roundtrip_fail": 0,
+"codec_chars_art": 58398
 },
 {
 "code": "kir_Cyrl",
@@ -3273,7 +3399,14 @@
 "seg_strip_art": 2173,
 "chars": 135552,
 "utf16": 135552,
-"utf8": 250040
+"utf8": 250040,
+"seg_codec_art": 508,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4747663551401869,
+"codec_saving_art": 0.7662218131615278,
+"model_gz_bytes": 768943,
+"roundtrip_fail": 0,
+"codec_chars_art": 58609
 },
 {
 "code": "fon_Latn",
@@ -3514,7 +3647,14 @@
 "seg_strip_art": 1045,
 "chars": 134560,
 "utf16": 134560,
-"utf8": 160194
+"utf8": 160194,
+"seg_codec_art": 468,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4373831775700935,
+"codec_saving_art": 0.7830319888734354,
+"model_gz_bytes": 853984,
+"roundtrip_fail": 0,
+"codec_chars_art": 52984
 },
 {
 "code": "lvs_Latn",
@@ -3572,7 +3712,14 @@
 "seg_strip_art": 1043,
 "chars": 134151,
 "utf16": 134151,
-"utf8": 146325
+"utf8": 146325,
+"seg_codec_art": 493,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.46074766355140184,
+"codec_saving_art": 0.7713358070500927,
+"model_gz_bytes": 917497,
+"roundtrip_fail": 0,
+"codec_chars_art": 57765
 },
 {
 "code": "crh_Latn",
@@ -3769,7 +3916,14 @@
 "seg_strip_art": 1485,
 "chars": 133252,
 "utf16": 133252,
-"utf8": 355696
+"utf8": 355696,
+"seg_codec_art": 561,
+"seg_codec_sent": 1019,
+"ratio_codec_art": 0.5242990654205607,
+"codec_saving_art": 0.738339552238806,
+"model_gz_bytes": 642689,
+"roundtrip_fail": 0,
+"codec_chars_art": 66031
 },
 {
 "code": "bak_Cyrl",
@@ -3956,7 +4110,14 @@
 "seg_strip_art": 1037,
 "chars": 132974,
 "utf16": 132974,
-"utf8": 141067
+"utf8": 141067,
+"seg_codec_art": 465,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.43457943925233644,
+"codec_saving_art": 0.7823033707865168,
+"model_gz_bytes": 891952,
+"roundtrip_fail": 0,
+"codec_chars_art": 52470
 },
 {
 "code": "tat_Cyrl",
@@ -4578,7 +4739,14 @@
 "seg_strip_art": 1508,
 "chars": 131077,
 "utf16": 131077,
-"utf8": 336776
+"utf8": 336776,
+"seg_codec_art": 538,
+"seg_codec_sent": 1015,
+"ratio_codec_art": 0.502803738317757,
+"codec_saving_art": 0.7446606549596583,
+"model_gz_bytes": 631323,
+"roundtrip_fail": 0,
+"codec_chars_art": 62931
 },
 {
 "code": "sin_Sinh",
@@ -4752,7 +4920,14 @@
 "seg_strip_art": 1010,
 "chars": 130329,
 "utf16": 130329,
-"utf8": 138332
+"utf8": 138332,
+"seg_codec_art": 489,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4570093457943925,
+"codec_saving_art": 0.7668097281831188,
+"model_gz_bytes": 906077,
+"roundtrip_fail": 0,
+"codec_chars_art": 56048
 },
 {
 "code": "kab_Latn",
@@ -4810,7 +4985,14 @@
 "seg_strip_art": 1411,
 "chars": 130575,
 "utf16": 130575,
-"utf8": 139675
+"utf8": 139675,
+"seg_codec_art": 488,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.45607476635514016,
+"codec_saving_art": 0.767175572519084,
+"model_gz_bytes": 899749,
+"roundtrip_fail": 0,
+"codec_chars_art": 56247
 },
 {
 "code": "kea_Latn",
@@ -4873,7 +5055,14 @@
 "seg_strip_art": 1038,
 "chars": 130825,
 "utf16": 130825,
-"utf8": 133635
+"utf8": 133635,
+"seg_codec_art": 460,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.42990654205607476,
+"codec_saving_art": 0.7805343511450382,
+"model_gz_bytes": 866653,
+"roundtrip_fail": 0,
+"codec_chars_art": 51707
 },
 {
 "code": "lao_Laoo",
@@ -4931,7 +5120,14 @@
 "seg_strip_art": 1662,
 "chars": 130088,
 "utf16": 130088,
-"utf8": 360393
+"utf8": 360393,
+"seg_codec_art": 595,
+"seg_codec_sent": 1022,
+"ratio_codec_art": 0.5560747663551402,
+"codec_saving_art": 0.7161259541984732,
+"model_gz_bytes": 728901,
+"roundtrip_fail": 0,
+"codec_chars_art": 69597
 },
 {
 "code": "slv_Latn",
@@ -5047,7 +5243,14 @@
 "seg_strip_art": 1017,
 "chars": 130372,
 "utf16": 130372,
-"utf8": 144721
+"utf8": 144721,
+"seg_codec_art": 491,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4588785046728972,
+"codec_saving_art": 0.7648467432950191,
+"model_gz_bytes": 895213,
+"roundtrip_fail": 0,
+"codec_chars_art": 55538
 },
 {
 "code": "ltg_Latn",
@@ -5105,7 +5308,14 @@
 "seg_strip_art": 1014,
 "chars": 129891,
 "utf16": 129891,
-"utf8": 137853
+"utf8": 137853,
+"seg_codec_art": 490,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.45794392523364486,
+"codec_saving_art": 0.7652132247244849,
+"model_gz_bytes": 910335,
+"roundtrip_fail": 0,
+"codec_chars_art": 55681
 },
 {
 "code": "isl_Latn",
@@ -5163,7 +5373,14 @@
 "seg_strip_art": 1016,
 "chars": 129779,
 "utf16": 129779,
-"utf8": 143316
+"utf8": 143316,
+"seg_codec_art": 494,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4616822429906542,
+"codec_saving_art": 0.7628420547287567,
+"model_gz_bytes": 904094,
+"roundtrip_fail": 0,
+"codec_chars_art": 56684
 },
 {
 "code": "ben_Beng",
@@ -5292,7 +5509,14 @@
 "seg_strip_art": 1579,
 "chars": 129397,
 "utf16": 129397,
-"utf8": 335232
+"utf8": 335232,
+"seg_codec_art": 534,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.49906542056074765,
+"codec_saving_art": 0.7432692307692308,
+"model_gz_bytes": 634381,
+"roundtrip_fail": 0,
+"codec_chars_art": 62687
 },
 {
 "code": "urd_Arab",
@@ -5410,7 +5634,14 @@
 "seg_strip_art": 1018,
 "chars": 128910,
 "utf16": 128910,
-"utf8": 132221
+"utf8": 132221,
+"seg_codec_art": 487,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.45514018691588787,
+"codec_saving_art": 0.76496138996139,
+"model_gz_bytes": 889743,
+"roundtrip_fail": 0,
+"codec_chars_art": 55910
 },
 {
 "code": "ckb_Arab",
@@ -6306,7 +6537,14 @@
 "seg_strip_art": 1558,
 "chars": 126947,
 "utf16": 126947,
-"utf8": 326035
+"utf8": 326035,
+"seg_codec_art": 538,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.502803738317757,
+"codec_saving_art": 0.7361451692005885,
+"model_gz_bytes": 631622,
+"roundtrip_fail": 0,
+"codec_chars_art": 63652
 },
 {
 "code": "kas_Arab",
@@ -6366,7 +6604,14 @@
 "seg_strip_art": 1888,
 "chars": 126227,
 "utf16": 126227,
-"utf8": 228253
+"utf8": 228253,
+"seg_codec_art": 570,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.5327102803738317,
+"codec_saving_art": 0.7204512015693967,
+"model_gz_bytes": 815666,
+"roundtrip_fail": 0,
+"codec_chars_art": 66570
 },
 {
 "code": "min_Arab",
@@ -6424,7 +6669,14 @@
 "seg_strip_art": 2037,
 "chars": 126420,
 "utf16": 126420,
-"utf8": 231354
+"utf8": 231354,
+"seg_codec_art": 492,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.45981308411214955,
+"codec_saving_art": 0.7584683357879234,
+"model_gz_bytes": 691191,
+"roundtrip_fail": 0,
+"codec_chars_art": 56056
 },
 {
 "code": "hau_Latn",
@@ -6484,7 +6736,14 @@
 "seg_strip_art": 1086,
 "chars": 140069,
 "utf16": 140069,
-"utf8": 140961
+"utf8": 140961,
+"seg_codec_art": 456,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4261682242990654,
+"codec_saving_art": 0.7760314341846758,
+"model_gz_bytes": 834057,
+"roundtrip_fail": 0,
+"codec_chars_art": 51148
 },
 {
 "code": "kas_Deva",
@@ -6545,7 +6804,14 @@
 "seg_strip_art": 1568,
 "chars": 126505,
 "utf16": 126505,
-"utf8": 317468
+"utf8": 317468,
+"seg_codec_art": 597,
+"seg_codec_sent": 1021,
+"ratio_codec_art": 0.5579439252336449,
+"codec_saving_art": 0.7067779960707269,
+"model_gz_bytes": 725485,
+"roundtrip_fail": 0,
+"codec_chars_art": 69877
 },
 {
 "code": "mag_Deva",
@@ -6606,7 +6872,14 @@
 "seg_strip_art": 1531,
 "chars": 126665,
 "utf16": 126665,
-"utf8": 326592
+"utf8": 326592,
+"seg_codec_art": 525,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.49065420560747663,
+"codec_saving_art": 0.7421414538310412,
+"model_gz_bytes": 616556,
+"roundtrip_fail": 0,
+"codec_chars_art": 61696
 },
 {
 "code": "wol_Latn",
@@ -7783,7 +8056,14 @@
 "seg_strip_art": 984,
 "chars": 128369,
 "utf16": 128369,
-"utf8": 133343
+"utf8": 133343,
+"seg_codec_art": 466,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4355140186915888,
+"codec_saving_art": 0.7534391534391535,
+"model_gz_bytes": 855936,
+"roundtrip_fail": 0,
+"codec_chars_art": 52595
 },
 {
 "code": "fuv_Latn",
@@ -7908,7 +8188,14 @@
 "seg_strip_art": 1441,
 "chars": 116021,
 "utf16": 116021,
-"utf8": 211266
+"utf8": 211266,
+"seg_codec_art": 522,
+"seg_codec_sent": 1021,
+"ratio_codec_art": 0.48785046728971965,
+"codec_saving_art": 0.7221926556679085,
+"model_gz_bytes": 766132,
+"roundtrip_fail": 0,
+"codec_chars_art": 59998
 },
 {
 "code": "acq_Arab",
@@ -8619,7 +8906,14 @@
 "seg_strip_art": 1667,
 "chars": 102054,
 "utf16": 102054,
-"utf8": 183077
+"utf8": 183077,
+"seg_codec_art": 458,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4280373831775701,
+"codec_saving_art": 0.7252549490101979,
+"model_gz_bytes": 703282,
+"roundtrip_fail": 0,
+"codec_chars_art": 51802
 },
 {
 "code": "lim_Latn",
@@ -8679,7 +8973,14 @@
 "seg_strip_art": 1066,
 "chars": 137707,
 "utf16": 137707,
-"utf8": 139588
+"utf8": 139588,
+"seg_codec_art": 510,
+"seg_codec_sent": 1016,
+"ratio_codec_art": 0.4766355140186916,
+"codec_saving_art": 0.6927710843373494,
+"model_gz_bytes": 888126,
+"roundtrip_fail": 0,
+"codec_chars_art": 58600
 },
 {
 "code": "quy_Latn",
@@ -8803,7 +9104,14 @@
 "seg_strip_art": 1139,
 "chars": 145765,
 "utf16": 145765,
-"utf8": 146010
+"utf8": 146010,
+"seg_codec_art": 457,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.42710280373831777,
+"codec_saving_art": 0.718249075215783,
+"model_gz_bytes": 842463,
+"roundtrip_fail": 0,
+"codec_chars_art": 51480
 },
 {
 "code": "cjk_Latn",
@@ -8935,7 +9243,14 @@
 "seg_strip_art": 1094,
 "chars": 141697,
 "utf16": 141697,
-"utf8": 149274
+"utf8": 149274,
+"seg_codec_art": 531,
+"seg_codec_sent": 1017,
+"ratio_codec_art": 0.49626168224299066,
+"codec_saving_art": 0.657860824742268,
+"model_gz_bytes": 906115,
+"roundtrip_fail": 0,
+"codec_chars_art": 62420
 },
 {
 "code": "nld_Latn",
@@ -9115,7 +9430,14 @@
 "seg_strip_art": 1117,
 "chars": 146372,
 "utf16": 146372,
-"utf8": 146682
+"utf8": 146682,
+"seg_codec_art": 480,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4485981308411215,
+"codec_saving_art": 0.6780684104627767,
+"model_gz_bytes": 840902,
+"roundtrip_fail": 0,
+"codec_chars_art": 55209
 },
 {
 "code": "plt_Latn",
@@ -9304,7 +9626,14 @@
 "seg_strip_art": 1237,
 "chars": 162638,
 "utf16": 162638,
-"utf8": 166403
+"utf8": 166403,
+"seg_codec_art": 499,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4663551401869159,
+"codec_saving_art": 0.6532314107018763,
+"model_gz_bytes": 877684,
+"roundtrip_fail": 0,
+"codec_chars_art": 57816
 },
 {
 "code": "srd_Latn",
@@ -9610,7 +9939,14 @@
 "seg_strip_art": 1179,
 "chars": 156146,
 "utf16": 156146,
-"utf8": 157181
+"utf8": 157181,
+"seg_codec_art": 502,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4691588785046729,
+"codec_saving_art": 0.6126543209876543,
+"model_gz_bytes": 876337,
+"roundtrip_fail": 0,
+"codec_chars_art": 58416
 },
 {
 "code": "war_Latn",
@@ -9715,7 +10051,14 @@
 "seg_strip_art": 1266,
 "chars": 169953,
 "utf16": 169953,
-"utf8": 169967
+"utf8": 169967,
+"seg_codec_art": 474,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.44299065420560746,
+"codec_saving_art": 0.6293979671618453,
+"model_gz_bytes": 775769,
+"roundtrip_fail": 0,
+"codec_chars_art": 53301
 },
 {
 "code": "nob_Latn",
@@ -10028,7 +10371,14 @@
 "seg_strip_art": 1209,
 "chars": 159688,
 "utf16": 159688,
-"utf8": 159713
+"utf8": 159713,
+"seg_codec_art": 485,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4532710280373832,
+"codec_saving_art": 0.6076051779935275,
+"model_gz_bytes": 860785,
+"roundtrip_fail": 0,
+"codec_chars_art": 55698
 },
 {
 "code": "tso_Latn",
@@ -10289,7 +10639,14 @@
 "seg_strip_art": 1135,
 "chars": 149936,
 "utf16": 149936,
-"utf8": 150100
+"utf8": 150100,
+"seg_codec_art": 425,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.397196261682243,
+"codec_saving_art": 0.6499176276771005,
+"model_gz_bytes": 797394,
+"roundtrip_fail": 0,
+"codec_chars_art": 47014
 },
 {
 "code": "gaz_Latn",
@@ -10541,7 +10898,14 @@
 "seg_strip_art": 1131,
 "chars": 142404,
 "utf16": 142404,
-"utf8": 142501
+"utf8": 142501,
+"seg_codec_art": 461,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4308411214953271,
+"codec_saving_art": 0.6164725457570716,
+"model_gz_bytes": 856982,
+"roundtrip_fail": 0,
+"codec_chars_art": 51364
 },
 {
 "code": "lin_Latn",
@@ -10603,7 +10967,14 @@
 "seg_strip_art": 1097,
 "chars": 142197,
 "utf16": 142197,
-"utf8": 142351
+"utf8": 142351,
+"seg_codec_art": 403,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.3766355140186916,
+"codec_saving_art": 0.6596283783783784,
+"model_gz_bytes": 787549,
+"roundtrip_fail": 0,
+"codec_chars_art": 43691
 },
 {
 "code": "nno_Latn",
@@ -10665,7 +11036,14 @@
 "seg_strip_art": 1043,
 "chars": 133462,
 "utf16": 133462,
-"utf8": 136208
+"utf8": 136208,
+"seg_codec_art": 485,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4532710280373832,
+"codec_saving_art": 0.5900253592561284,
+"model_gz_bytes": 878976,
+"roundtrip_fail": 0,
+"codec_chars_art": 55529
 },
 {
 "code": "som_Latn",
@@ -10902,7 +11280,14 @@
 "seg_strip_art": 1118,
 "chars": 143004,
 "utf16": 143004,
-"utf8": 143045
+"utf8": 143045,
+"seg_codec_art": 456,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4261682242990654,
+"codec_saving_art": 0.6082474226804124,
+"model_gz_bytes": 834507,
+"roundtrip_fail": 0,
+"codec_chars_art": 51719
 },
 {
 "code": "fin_Latn",
@@ -10963,7 +11348,14 @@
 "seg_strip_art": 1100,
 "chars": 140141,
 "utf16": 140141,
-"utf8": 145750
+"utf8": 145750,
+"seg_codec_art": 497,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.46448598130841123,
+"codec_saving_art": 0.5719207579672696,
+"model_gz_bytes": 894715,
+"roundtrip_fail": 0,
+"codec_chars_art": 57690
 },
 {
 "code": "ssw_Latn",
@@ -11204,7 +11596,14 @@
 "seg_strip_art": 1116,
 "chars": 145875,
 "utf16": 145875,
-"utf8": 145899
+"utf8": 145899,
+"seg_codec_art": 472,
+"seg_codec_sent": 1014,
+"ratio_codec_art": 0.4411214953271028,
+"codec_saving_art": 0.5870516185476815,
+"model_gz_bytes": 863422,
+"roundtrip_fail": 0,
+"codec_chars_art": 53431
 },
 {
 "code": "min_Latn",
@@ -11266,7 +11665,14 @@
 "seg_strip_art": 1095,
 "chars": 141184,
 "utf16": 141184,
-"utf8": 141213
+"utf8": 141213,
+"seg_codec_art": 464,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4336448598130841,
+"codec_saving_art": 0.5922671353251319,
+"model_gz_bytes": 845014,
+"roundtrip_fail": 0,
+"codec_chars_art": 51949
 },
 {
 "code": "kor_Hang",
@@ -11324,7 +11730,14 @@
 "seg_strip_art": 1131,
 "chars": 65971,
 "utf16": 65971,
-"utf8": 157795
+"utf8": 157795,
+"seg_codec_art": 472,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4411214953271028,
+"codec_saving_art": 0.5826702033598585,
+"model_gz_bytes": 928461,
+"roundtrip_fail": 0,
+"codec_chars_art": 53872
 },
 {
 "code": "sna_Latn",
@@ -11832,7 +12245,14 @@
 "seg_strip_art": 1063,
 "chars": 137546,
 "utf16": 137546,
-"utf8": 137569
+"utf8": 137569,
+"seg_codec_art": 454,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.42429906542056073,
+"codec_saving_art": 0.5815668202764976,
+"model_gz_bytes": 838398,
+"roundtrip_fail": 0,
+"codec_chars_art": 51371
 },
 {
 "code": "jav_Latn",
@@ -11893,7 +12313,14 @@
 "seg_strip_art": 1068,
 "chars": 136928,
 "utf16": 136928,
-"utf8": 136959
+"utf8": 136959,
+"seg_codec_art": 455,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4252336448598131,
+"codec_saving_art": 0.5802583025830259,
+"model_gz_bytes": 850723,
+"roundtrip_fail": 0,
+"codec_chars_art": 51060
 },
 {
 "code": "sun_Latn",
@@ -12015,7 +12442,14 @@
 "seg_strip_art": 1052,
 "chars": 135108,
 "utf16": 135108,
-"utf8": 135132
+"utf8": 135132,
+"seg_codec_art": 475,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.4439252336448598,
+"codec_saving_art": 0.5597775718257646,
+"model_gz_bytes": 858125,
+"roundtrip_fail": 0,
+"codec_chars_art": 53738
 },
 {
 "code": "eng_Latn",
@@ -12317,7 +12751,14 @@
 "seg_strip_art": 997,
 "chars": 56947,
 "utf16": 56947,
-"utf8": 167109
+"utf8": 167109,
+"seg_codec_art": 509,
+"seg_codec_sent": 1013,
+"ratio_codec_art": 0.47570093457943924,
+"codec_saving_art": 0.48946840521564694,
+"model_gz_bytes": 938998,
+"roundtrip_fail": 0,
+"codec_chars_art": 58890
 },
 {
 "code": "hat_Latn",
@@ -12378,7 +12819,14 @@
 "seg_strip_art": 950,
 "chars": 121286,
 "utf16": 121286,
-"utf8": 124624
+"utf8": 124624,
+"seg_codec_art": 436,
+"seg_codec_sent": 1012,
+"ratio_codec_art": 0.4074766355140187,
+"codec_saving_art": 0.5613682092555332,
+"model_gz_bytes": 841096,
+"roundtrip_fail": 0,
+"codec_chars_art": 47892
 },
 {
 "code": "zho_Hans",

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fairsms"
+version = "1.0.0"
+description = "Bit-exact pure-Python port of the fairsms SMS codec and GSM-7/UCS-2 segment counter"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Communications :: Telephony",
+    "Topic :: System :: Archiving :: Compression",
+]
+
+[project.scripts]
+fairsms = "fairsms.__main__:main"
+
+[tool.setuptools]
+packages = ["fairsms"]
+
+[tool.setuptools.package-data]
+fairsms = ["langs.txt"]

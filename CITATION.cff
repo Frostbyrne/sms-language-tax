@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this data or the fairsms codec, please cite it as below."
+title: "The SMS Language Tax: measuring and closing the per-language cost of text messaging across 204 languages"
+type: software
+authors:
+  - family-names: Byrne
+    given-names: James
+repository-code: "https://github.com/Frostbyrne/sms-language-tax"
+url: "https://frostbyrne.github.io/sms-language-tax/"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-07
+keywords: [SMS, GSM-7, UCS-2, multilingual, digital inclusion, FLORES-200, text compression, low-resource languages]
