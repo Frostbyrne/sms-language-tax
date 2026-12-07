@@ -14,7 +14,7 @@ function shortName(r) { return r.name.replace(/ \(.*\)$/, ''); }
 function fillHero(rows) {
   const taxed = rows.filter(r => isNum(r.ratio_art) && r.ratio_art >= THRESHOLD && r.code !== 'eng_Latn');
   const dbl = rows.filter(r => isNum(r.ratio_art) && r.ratio_art >= 2);
-  const speakers = taxed.reduce((a, r) => a + (isNum(r.speakers) ? r.speakers : 0), 0);
+  const speakers = taxed.reduce((a, r) => a + (isNum(r.weight) ? r.weight : (isNum(r.speakers) ? r.speakers : 0)), 0);
   const top = [...rows].filter(r => isNum(r.ratio_art)).sort((a, b) => b.ratio_art - a.ratio_art)[0];
   const others = rows.filter(r => r.code !== 'eng_Latn');
   const med = median(others.map(r => r.ratio_art));
@@ -26,7 +26,7 @@ function fillHero(rows) {
   const tiles = [
     { label: 'Typical language pays', value: fmtRatio(med, 2), note: `median across ${others.length} non-English languages` },
     { label: 'Pay double or more', value: `${dbl.length}`, note: `languages at ≥2× the English cost` },
-    { label: `Speakers paying ≥${THRESHOLD}×`, value: fmtCompact(speakers), note: 'combined, from per-language speaker estimates' },
+    { label: `Speakers paying ≥${THRESHOLD}×`, value: fmtCompact(speakers), note: 'L1+L2 speaker estimates (CLDR); multilinguals counted per language' },
     { label: 'Highest tax', value: fmtRatio(top.ratio_art, 2), note: `${shortName(top)} (${top.code})` },
   ];
   const withCodec = others.filter(r => isNum(r.ratio_codec_art));

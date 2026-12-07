@@ -8,7 +8,7 @@ E = by['eng_Latn']
 n = len(R)
 pay15 = [r for r in R if r['ratio_art'] >= 1.5]
 pay2 = [r for r in R if r['ratio_art'] >= 2.0]
-med = statistics.median(r['ratio_art'] for r in R)
+med = statistics.median(r['ratio_art'] for r in R if r['code'] != 'eng_Latn')
 has_codec = all('ratio_codec_art' in r for r in R)
 big = sorted([r for r in pay15 if r['weight'] > 0], key=lambda r: -r['speakers'])[:14]
 
